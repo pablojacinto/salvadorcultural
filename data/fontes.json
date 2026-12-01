@@ -9,7 +9,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -21,7 +21,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T07:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -33,7 +33,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -45,7 +45,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -57,7 +57,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "bloqueou acesso automático (HTTP 429)"
    }
   },
@@ -69,7 +69,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "bloqueou acesso automático (HTTP 429)"
    }
   },
@@ -81,8 +81,8 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
-    "resultado": "bloqueou acesso automático (HTTP 403)"
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -93,7 +93,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -105,7 +105,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -117,7 +117,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "sem resposta em 20s"
    }
   },
@@ -129,7 +129,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -141,7 +141,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -153,7 +153,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -165,7 +165,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -177,7 +177,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -189,7 +189,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -201,7 +201,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -213,7 +213,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -225,7 +225,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -237,7 +237,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -249,7 +249,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -261,7 +261,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -273,7 +273,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -285,7 +285,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -297,7 +297,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -309,7 +309,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -321,7 +321,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -333,7 +333,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -345,7 +345,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -357,7 +357,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -369,7 +369,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -381,7 +381,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -393,7 +393,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -405,7 +405,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -417,8 +417,8 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
-    "resultado": "respondeu"
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
   {
@@ -429,7 +429,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -441,7 +441,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -453,7 +453,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -465,7 +465,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -477,7 +477,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -489,7 +489,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -501,7 +501,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -513,7 +513,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -525,7 +525,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -537,7 +537,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -549,7 +549,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "respondeu"
    }
   },
@@ -561,7 +561,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -573,7 +573,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -585,7 +585,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -597,7 +597,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -609,7 +609,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -621,7 +621,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -633,7 +633,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -645,7 +645,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -657,7 +657,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-11-25T10:19:28.136Z",
+    "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -667,7 +667,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Ingra Tickets",
@@ -675,7 +679,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Uhuu",
@@ -683,7 +691,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Guichê Web",
@@ -691,7 +703,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Zig Tickets",
@@ -699,7 +715,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "AppTicket — Bahia",
@@ -707,7 +727,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Eventbrite — Salvador",
@@ -715,7 +739,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "erro HTTP 405"
+   }
   },
   {
    "source_name": "Ticket360",
@@ -723,7 +751,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Outgo",
@@ -731,7 +763,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Blueticket",
@@ -739,7 +775,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "IPAC — notícias (museus estaduais)",
@@ -747,7 +787,11 @@
    "cidade": "Salvador",
    "tipo": "agenda",
    "status_acesso": "acessível (consulta manual pelo navegador)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "O Que Fazer em Salvador — Instagram",
@@ -755,7 +799,11 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "lida como pista (perfil público; eventos confirmados na fonte oficial)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   },
   {
    "source_name": "Salvador Agenda — Instagram",
@@ -763,8 +811,12 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "lida como pista (perfil público; eventos confirmados na fonte oficial)",
-   "ultima_consulta": "2026-11-25T11:20:00-03:00"
+   "ultima_consulta": "2026-11-25T11:20:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-11-30T23:56:39.157Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   }
  ],
- "ultima_checagem_automatica": "2026-11-25T10:19:28.136Z"
+ "ultima_checagem_automatica": "2026-11-30T23:56:39.157Z"
 }
