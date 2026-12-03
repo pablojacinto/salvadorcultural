@@ -816,6 +816,70 @@
     "em": "2026-11-30T23:56:39.157Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
+  },
+  {
+   "source_name": "SecultBA — notícias (Pelourinho Cultural, Amô Pelo Pelô)",
+   "source_url": "https://www.ba.gov.br/cultura/noticias",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
+  },
+  {
+   "source_name": "SDR Bahia — notícias (feiras da agricultura familiar)",
+   "source_url": "https://www.ba.gov.br/sdr/noticias",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
+  },
+  {
+   "source_name": "CAR Bahia — notícias (feiras e economia solidária)",
+   "source_url": "https://www.ba.gov.br/car/noticias",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
+  },
+  {
+   "source_name": "Secom Bahia — notícias",
+   "source_url": "https://www.ba.gov.br/comunicacao/noticias",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
+  },
+  {
+   "source_name": "FUNCEB — notícias",
+   "source_url": "https://www.ba.gov.br/fundacaocultural/noticias",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
+  },
+  {
+   "source_name": "Prefeitura de Salvador — Comunicação",
+   "source_url": "https://comunicacao.salvador.ba.gov.br/",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
+  },
+  {
+   "source_name": "Salvador da Bahia — eventos gastronômicos e feiras",
+   "source_url": "https://www.salvadordabahia.com/categoria-agenda/evento-gastronomico/",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
+  },
+  {
+   "source_name": "Salvador da Bahia — eventos infantis",
+   "source_url": "https://www.salvadordabahia.com/categoria-agenda/evento-infantil/",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
+   "ultima_consulta": "2026-12-03T10:30:00-03:00"
   }
  ],
  "ultima_checagem_automatica": "2026-11-30T23:56:39.157Z"

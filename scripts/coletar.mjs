@@ -118,6 +118,16 @@ const PAGINAS = [
   ["ipac-museus", "https://www.ba.gov.br/ipac/museus-0", null],
   ["tca", "https://www.ba.gov.br/tca/eventos", /ba\.gov\.br\/tca\/eventos?\/.+/],
   ["cms-agenda", "https://www.cms.ba.gov.br/CMS/public/agenda", null],
+  // programação pública e gratuita que não passa por bilheteria (feiras, largos do Pelourinho, festas de rua)
+  // nas páginas de notícias, só seguem os links cujo título fala de evento (filtro EVENTO, abaixo)
+  ["secult-noticias", "https://www.ba.gov.br/cultura/noticias", /ba\.gov\.br\/cultura\/noticias\/20\d\d-\d\d\//, "noticia"],
+  ["sdr-noticias", "https://www.ba.gov.br/sdr/noticias", /ba\.gov\.br\/sdr\/noticias\/20\d\d-\d\d\//, "noticia"],
+  ["car-noticias", "https://www.ba.gov.br/car/noticias", /ba\.gov\.br\/car\/noticias\/20\d\d-\d\d\//, "noticia"],
+  ["secom-ba-noticias", "https://www.ba.gov.br/comunicacao/noticias", /ba\.gov\.br\/comunicacao\/noticias\/20\d\d-\d\d\//, "noticia"],
+  ["funceb-noticias", "https://www.ba.gov.br/fundacaocultural/noticias", /ba\.gov\.br\/fundacaocultural\/noticias\/20\d\d-\d\d\//, "noticia"],
+  ["pms-comunicacao", "https://comunicacao.salvador.ba.gov.br/", /comunicacao\.salvador\.ba\.gov\.br\/[a-z0-9-]{20,}\/?$/, "noticia"],
+  ["pms-gastronomia", "https://www.salvadordabahia.com/categoria-agenda/evento-gastronomico/", /salvadordabahia\.com\/eventos\//],
+  ["pms-infantil", "https://www.salvadordabahia.com/categoria-agenda/evento-infantil/", /salvadordabahia\.com\/eventos\//],
   // equipamentos
   ["caixa", "https://www.caixacultural.gov.br/Paginas/Salvador.aspx", /caixacultural\.gov\.br\/.+/],
   ["ccbb", "https://ccbb.com.br/salvador/programacao/", /ccbb\.com\.br\/salvador\/.+/],
@@ -141,15 +151,20 @@ const PAGINAS = [
   ["museucostapinto", "https://www.museucostapinto.com.br/", null],
 ];
 
+// títulos de notícia que costumam anunciar evento aberto ao público em Salvador
+const EVENTO = /feira|festival|festa|gratuit|show|programa[çc][ãa]o|exposi[çc]|mostra|cortejo|desfile|lavagem|samba|teatro|espet[áa]culo|cinema|sarau|concerto|natal|r[ée]veillon|ver[ãa]o|largo|pelourinho|apresenta[çc]|m[úu]sica|dan[çc]a|roda de|bloco|ensaio|caminhada|celebra/i;
+const FORA = /seguran[çc]a|edital|licita|inscri[çc]|curso|capacita|vacina|obra|tr[âa]nsito|pol[íi]cia|reuni[ãa]o|semin[áa]rio/i;
+
 async function paginas() {
   const resumo = [];
-  for (const [id, url, seguir] of PAGINAS) {
+  for (const [id, url, seguir, tipo] of PAGINAS) {
     const r = await baixar(url);
     if (!r) { resumo.push({ id, url, ok: false }); continue; }
     const ls = links(r.html, r.final);
     const filhos = [];
     if (seguir) {
-      const alvo = [...new Set(ls.map((l) => l.href).filter((h) => seguir.test(h) && h !== url))].slice(0, 30);
+      const ok = (l) => seguir.test(l.href) && l.href !== url && (tipo !== "noticia" || (EVENTO.test(l.txt) && !FORA.test(l.txt)));
+      const alvo = [...new Set(ls.filter(ok).map((l) => l.href))].slice(0, 30);
       for (const u of alvo) {
         const f = await baixar(u);
         if (f) filhos.push({ url: u, texto: semTags(f.html).slice(0, 8000), jsonld: jsonld(f.html) });

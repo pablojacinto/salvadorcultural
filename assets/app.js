@@ -31,6 +31,7 @@
     "Crianças e famílias": { cor: "#9fc3c0", ink: "#1b3f45", ico: "meia" },
     "Literatura e formação": { cor: "#ebe4d4", ink: "#1b3f45", ico: "estrela" },
     "Cinema e audiovisual": { cor: "#c7b28f", ink: "#1b3f45", ico: "onda" },
+    "Feiras, mercados e gastronomia": { cor: "#b9cf8f", ink: "#1b3f45", ico: "sol" },
   };
   // a cor do cartão varia; o ícone e o rótulo indicam a linguagem
   const PALETA = [
