@@ -4,7 +4,7 @@
 // Respeita bloqueios (não tenta contornar 403/429) e espera entre as requisições.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
-const UA = "salvadorcultural-conferencia/1.0 (+https://pablojacinto.github.io/salvadorcultural/)";
+const UA = "salvadorcultural-conferencia/1.0 (+https://salvadorcultural.org/)";
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 const hoje = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bahia" }).format(new Date());
 const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];

@@ -13,7 +13,7 @@ async function testar(url) {
   try {
     const r = await fetch(url, {
       redirect: "follow", signal: ctrl.signal,
-      headers: { "user-agent": "salvadorcultural-verificador/1.0 (+https://pablojacinto.github.io/salvadorcultural/)" },
+      headers: { "user-agent": "salvadorcultural-verificador/1.0 (+https://salvadorcultural.org/)" },
     });
     if (r.ok) return "respondeu";
     if (r.status === 401 || r.status === 403 || r.status === 429) return `bloqueou acesso automático (HTTP ${r.status})`;
