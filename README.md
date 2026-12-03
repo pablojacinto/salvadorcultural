@@ -1,7 +1,7 @@
 # Salvador Cultural
 
 Guia e agenda cultural independente de Salvador (BA), publicado no GitHub Pages:
-**https://pablojacinto.github.io/salvadorcultural/**
+**https://salvadorcultural.org/**
 
 ## Como o site funciona
 

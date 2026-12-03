@@ -4,7 +4,7 @@
 // Não faz login, respeita bloqueios (não tenta contornar 403/429) e espera entre as requisições.
 import { mkdir, writeFile } from "node:fs/promises";
 
-const UA = "salvadorcultural-coletor/1.0 (+https://pablojacinto.github.io/salvadorcultural/)";
+const UA = "salvadorcultural-coletor/1.0 (+https://salvadorcultural.org/)";
 const PAUSA = 400;
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = [];

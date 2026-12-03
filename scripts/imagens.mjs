@@ -5,7 +5,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const ARQ = "data/eventos.json";
-const UA = "salvadorcultural-imagens/1.0 (+https://pablojacinto.github.io/salvadorcultural/)";
+const UA = "salvadorcultural-imagens/1.0 (+https://salvadorcultural.org/)";
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 const refazer = process.argv.includes("--todas");
 
