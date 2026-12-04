@@ -1,0 +1,4198 @@
+{
+ "em": "2026-12-04T07:20:33.073Z",
+ "resumo": [
+  {
+   "id": "pms-agenda",
+   "url": "https://www.salvadordabahia.com/agenda/",
+   "ok": true,
+   "filhos": 18
+  },
+  {
+   "id": "pms-shows",
+   "url": "https://www.salvadordabahia.com/categoria-agenda/shows-e-festas/",
+   "ok": true,
+   "filhos": 12
+  },
+  {
+   "id": "pms-exposicoes",
+   "url": "https://www.salvadordabahia.com/categoria-agenda/exposicoes/",
+   "ok": true,
+   "filhos": 8
+  },
+  {
+   "id": "pms-teatro",
+   "url": "https://www.salvadordabahia.com/categoria-agenda/teatro/",
+   "ok": true,
+   "filhos": 6
+  },
+  {
+   "id": "pms-gratuitos",
+   "url": "https://www.salvadordabahia.com/categoria-agenda/gratuitos/",
+   "ok": true,
+   "filhos": 12
+  },
+  {
+   "id": "pms-danca",
+   "url": "https://www.salvadordabahia.com/categoria-agenda/danca/",
+   "ok": true,
+   "filhos": 1
+  },
+  {
+   "id": "bilheteriadigital",
+   "url": "https://www.bilheteriadigital.com/busca/salvador",
+   "ok": true,
+   "filhos": 23
+  },
+  {
+   "id": "ticketmaker",
+   "url": "https://vendas.ticketmaker.com.br/Eventos",
+   "ok": true,
+   "filhos": 30
+  },
+  {
+   "id": "boratickets",
+   "url": "https://vendas.boratickets.com.br/",
+   "ok": true,
+   "filhos": 6
+  },
+  {
+   "id": "pida",
+   "url": "https://www.pida.com.br/eventos",
+   "ok": true,
+   "filhos": 27
+  },
+  {
+   "id": "nokta",
+   "url": "https://www.noktatickets.com.br/eventos/em/salvador",
+   "ok": true,
+   "filhos": 13
+  },
+  {
+   "id": "eventim",
+   "url": "https://www.eventim.com.br/city/salvador-1143/",
+   "ok": false
+  },
+  {
+   "id": "ingresse",
+   "url": "https://www.ingresse.com/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "casarosa-bileto",
+   "url": "https://site.bileto.sympla.com.br/casarosa/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "balcao",
+   "url": "https://www.balcaodeingressos.com/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "ingra",
+   "url": "https://ingratickets.com.br/",
+   "ok": true,
+   "filhos": 30
+  },
+  {
+   "id": "uhuu",
+   "url": "https://uhuu.com/",
+   "ok": true,
+   "filhos": 1
+  },
+  {
+   "id": "guicheweb",
+   "url": "https://www.guicheweb.com.br/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "zig",
+   "url": "https://zig.tickets/",
+   "ok": true,
+   "filhos": 30
+  },
+  {
+   "id": "appticket",
+   "url": "https://appticket.com.br/estado/bahia",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "agendasalvador-musica",
+   "url": "https://agendasalvador.com.br/salvador/musica",
+   "ok": true,
+   "filhos": 30
+  },
+  {
+   "id": "agendasalvador-teatro",
+   "url": "https://agendasalvador.com.br/salvador/teatro",
+   "ok": true,
+   "filhos": 21
+  },
+  {
+   "id": "agendasalvador-exposicoes",
+   "url": "https://agendasalvador.com.br/salvador/exposicoes",
+   "ok": false
+  },
+  {
+   "id": "agendasalvador-centro",
+   "url": "https://agendasalvador.com.br/salvador/centro",
+   "ok": true,
+   "filhos": 30
+  },
+  {
+   "id": "agendasalvador-rv",
+   "url": "https://agendasalvador.com.br/salvador/rio-vermelho",
+   "ok": true,
+   "filhos": 30
+  },
+  {
+   "id": "rapana",
+   "url": "https://rapana.com.br/salvador/eventos",
+   "ok": true,
+   "filhos": 29
+  },
+  {
+   "id": "agendartecultura",
+   "url": "https://www.agendartecultura.com.br/",
+   "ok": true,
+   "filhos": 29
+  },
+  {
+   "id": "agendaculturalsalvador",
+   "url": "https://www.agendaculturalsalvador.com.br/categoria/teatro-salvador",
+   "ok": true,
+   "filhos": 7
+  },
+  {
+   "id": "elcabong",
+   "url": "https://elcabong.com.br/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "soteroteatro",
+   "url": "https://soteroteatro.com.br/",
+   "ok": true,
+   "filhos": 1
+  },
+  {
+   "id": "simbora",
+   "url": "https://simbora.net/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "batekoo",
+   "url": "https://batekoo.com/eventos/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "guiagay",
+   "url": "https://www.guiagaysalvador.com.br/roteiro/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "bocadebrasa",
+   "url": "https://www.movimentobocadebrasa.com.br/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "secult-eventos",
+   "url": "https://www.ba.gov.br/cultura/eventos",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "funceb-agenda",
+   "url": "https://www.ba.gov.br/fundacaocultural/5524/agenda-cultural-bahia",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "ipac-noticias",
+   "url": "https://www.ba.gov.br/ipac/noticias",
+   "ok": true,
+   "filhos": 24
+  },
+  {
+   "id": "ipac-museus",
+   "url": "https://www.ba.gov.br/ipac/museus-0",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "tca",
+   "url": "https://www.ba.gov.br/tca/eventos",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "cms-agenda",
+   "url": "https://www.cms.ba.gov.br/CMS/public/agenda",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "secult-noticias",
+   "url": "https://www.ba.gov.br/cultura/noticias",
+   "ok": true,
+   "filhos": 15
+  },
+  {
+   "id": "sdr-noticias",
+   "url": "https://www.ba.gov.br/sdr/noticias",
+   "ok": true,
+   "filhos": 15
+  },
+  {
+   "id": "car-noticias",
+   "url": "https://www.ba.gov.br/car/noticias",
+   "ok": true,
+   "filhos": 14
+  },
+  {
+   "id": "secom-ba-noticias",
+   "url": "https://www.ba.gov.br/comunicacao/noticias",
+   "ok": true,
+   "filhos": 3
+  },
+  {
+   "id": "funceb-noticias",
+   "url": "https://www.ba.gov.br/fundacaocultural/noticias",
+   "ok": true,
+   "filhos": 14
+  },
+  {
+   "id": "pms-comunicacao",
+   "url": "https://comunicacao.salvador.ba.gov.br/",
+   "ok": false
+  },
+  {
+   "id": "pms-gastronomia",
+   "url": "https://www.salvadordabahia.com/categoria-agenda/evento-gastronomico/",
+   "ok": true,
+   "filhos": 3
+  },
+  {
+   "id": "pms-infantil",
+   "url": "https://www.salvadordabahia.com/categoria-agenda/evento-infantil/",
+   "ok": true,
+   "filhos": 1
+  },
+  {
+   "id": "caixa",
+   "url": "https://www.caixacultural.gov.br/Paginas/Salvador.aspx",
+   "ok": false
+  },
+  {
+   "id": "ccbb",
+   "url": "https://ccbb.com.br/salvador/programacao/",
+   "ok": true,
+   "filhos": 9
+  },
+  {
+   "id": "vilavelha",
+   "url": "https://teatrovilavelha.com.br/tempo/",
+   "ok": true,
+   "filhos": 17
+  },
+  {
+   "id": "gamboa",
+   "url": "https://teatrogamboa.com.br/agenda/",
+   "ok": true,
+   "filhos": 9
+  },
+  {
+   "id": "modulo",
+   "url": "https://teatromodulo.com.br/programacao",
+   "ok": true,
+   "filhos": 10
+  },
+  {
+   "id": "sesc",
+   "url": "https://www.sescbahia.com.br/programacao",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "martim",
+   "url": "https://teatro.ufba.br/agenda/",
+   "ok": true,
+   "filhos": 30
+  },
+  {
+   "id": "casarosa",
+   "url": "https://casarosasalvador.com.br/programacao/mes/",
+   "ok": true,
+   "filhos": 24
+  },
+  {
+   "id": "jorgeamado-fund",
+   "url": "https://jorgeamado.org.br/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "nautico",
+   "url": "https://www.museunauticodabahia.org.br/eventos/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "muncab",
+   "url": "https://muncab.com.br/",
+   "ok": false
+  },
+  {
+   "id": "goethe",
+   "url": "https://www.goethe.de/ins/br/pt/sta/sal/ver.cfm",
+   "ok": false
+  },
+  {
+   "id": "saladearte",
+   "url": "https://www.saladearte.art.br/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "teatrojorgeamado",
+   "url": "https://www.teatrojorgeamado.com.br/",
+   "ok": false
+  },
+  {
+   "id": "pierreverger",
+   "url": "https://www.pierreverger.org/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "mafro",
+   "url": "https://mafro.ceao.ufba.br/",
+   "ok": false
+  },
+  {
+   "id": "galatea",
+   "url": "https://galatea.art/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "alianca",
+   "url": "https://www.afsalvador.org.br/",
+   "ok": false
+  },
+  {
+   "id": "icba",
+   "url": "https://www.icba.com.br/",
+   "ok": true,
+   "filhos": 0
+  },
+  {
+   "id": "museucostapinto",
+   "url": "https://www.museucostapinto.com.br/",
+   "ok": true,
+   "filhos": 0
+  }
+ ],
+ "requisicoes": [
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=1",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=2",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=3",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=4",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=5",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=6",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=7",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=8",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=9",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=10",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=11",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=12",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=13",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=14",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=15",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=16",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=17",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=18",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=19",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=20",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=21",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/eventos/salvador-ba?page=22",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/11-26-gm-visita-de-grupos-01-12-a-31-12-dezembro/3673897",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/12-26-chs-visita-de-grupos-01-12-a-31-12-dezembro/3673889",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/12-26-galeria-mercado-de-01-12-a-06-12/3669480",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/12-26-casa-das-historias-de-salvador-de-01-12-a-06-12/3669458",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/bahia-tech-experience-btx26/3579757",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/festival-sesi-de-ciencia-tecnologia-e-inovacao-2026/3654698",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/angela-velloso-em-que-insights-de-verao/3675299",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/furduncinho-salvador-3a-edicao/3658138",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/patricia-gomes-em-som-dos-tribais/3649524",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/terreiro-de-crioulo-salvador/3650520",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/quarta-jazz-com-leo-brasileiro-na-casa-da-mae/3669453",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sandra-simoes-em-rita-in-roll/3670855",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/brina-costa-no-show-chico-eu/3666296",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/quarta-jazz-com-tarcisio-santos/3669299",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/quarta-jazz-com-agatha-macedo-na-casa-da-mae/3669456",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/quarta-jazz-com-jordi-amorim-na-casa-da-mae/3669634",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/baterista-da-los-hermanos-em-salvador-ba-rodrigo-barba-apresenta-25-anos-do-bloco-do-eu-sozinho/3663429",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/atualiza-telecom-6deg-edicao-2027-o-futuro-da-telecom/2541830",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/universidade-da-vida-junior-2026/3587047",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/tom-ribeira-na-casa-da-mae/3609930",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/julia-branco-e-uyara-torrente-em-mensagem-de-amor/3675324",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/dois-sois-em-salvador-ba/3624513",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/skincare-de-produtos-coreanos-salvador-ba-05-12-2026/3607057",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/salvador-em-movimento-resultados-conexoes-e-oportunidades/3673389",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/10o-cafe-com-energia-2026-com-enerflex-e-bahiainveste/3674502",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cafe-e-prosa-de-produtividade/3673283",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/gamelab-agentes-de-ia-e-produtividade/3621668",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/a-casa-e-sua-novos-associados/3259077",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/curso-cps-casados-para-sempre-min-casais-pib-do-brasil-2026-2/3480237",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/djamila-ribeiro-em-salvador-palestra-lugar-de-fala/3615946",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ana-claudia-quintana-arantes-em-salvador-palestra-faca-a-sua-vida-valer-a-pena/3623539",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/lucia-helena-galvao-em-salvador-palestra-ansiedade-um-olhar-a-partir-da-filosofia/3623497",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cafe-com-turismo-turismo-em-transformacao-tres-mudancas-que-podem-redefinir-seus-resultados/3663311",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ctb-associados/3334623",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/semana-do-arquiteto-e-urbanista-2026-saberes-de-casa-a-arquitetura-nasce-do-que-ja-temos/3665420",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/clovis-de-barros-filho-em-salvador-palestra-etica-e-vergonha-na-cara/3631906",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/axe-conexoes-alegria/3667026",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/confraternizacao-assoveba-2026/3653928",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/treinamento-tecnico-casa-inteligente/3666683",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/hoymiles-capacita-salvador-em-parceria-com-a-amara/3672495",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/jornada-pedagogica-bernoulli-2027/3663500",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-pratica-prevencao-gestao-e-resolucao-de-conflitos-nos-pequenos-negocios/3674642",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cuuc-gira-04-12/3666953",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cuuc-gira-09-12/3673955",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-campus-iii-3-2027-1-i-e-ii-bimestre/3620611",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-campus-ii-2-2027-1-para-o-i-e-ii-bimestres/3620636",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/projeto-estudar-comunidades-com-tenis-de-mesa-thales-2026-quinta-sexta-sabado/3343972",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-a-arte-a-servico-do-espirito-2027-1/3601577",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/a-livraria-cpad-salvador-convida-voce/3660752",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-campus-iv-4-2027-1-i-bimestre/3620596",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/dani-cup-brasil-salvador-2026/3603568",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-grupo-de-estudos-em-desdobramento-2027-1/3601664",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/conquistando-clientes-utilizando-as-redes-sociais/3674719",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/grupo-de-estudos-junguianos-2027-1/3657516",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-grupo-autoiluminacao-2027-1/3601638",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cuuc-gira-09-12-suplentes/3673961",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cuuc-gira-04-12-suplentes/3666959",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-campus-v-5-2027-1-1a-turma/3620569",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/engenharia-em-foco-edicao-salvador/3664730",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cafe-com-a-direcao-na-guri-federacao/3674828",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/instituto-ceon/3673276",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/rosa-de-saron/3673267",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-grupo-sentindo-o-divino-2027-1/3603312",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-ciclo-a-da-ule-2027-1/3624605",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/inscricao-para-o-ciclo-i-curso-basico-de-espiritismo-2027-1/3618689",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cidem-2027-congresso-internacional-de-desastres-em-massa/3527743",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pre-inscricao-para-o-grupo-despertar-do-espirito-2027-1/3601251",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/harry-s-club-2a-ed-forever-young-party/3569998",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sustentacao-oral-simulada/3656000",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ensaios-de-verao-pre-carnaval/3667273",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/abpbe-bahia-convida-presencial-breves-contribuicoes-da-visao-medica-sobre-o-suicidio/3667688",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/abpbe-bahia-convida-presencial-breves-contribuicoes-da-visao-medica-sobre-o-suicidio/3667823",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/abpbe-bahia-convida-presencial-breves-contribuicoes-da-visao-medica-sobre-o-suicidio-copia/3667770",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/boas-praticas-de-instalacao-de-carregadores-veiculares/3628591",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/mentoring-connection-edicao-dezembro-de-2026/3665885",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/matricula-tec-enfermagem/3087163",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/breaklog-happy-hour-do-pmi-ba-edicao-dezembro-de-2026/3666306",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/zoo-noturno-da-bahia/3674442",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cafe-com-cultura-existir-permanecer-criar-e-transformar/3672206",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/12o-treinao-solidario-supere-doando/3666347",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/gabor-pelo-brasil-1a-edicao-salvador-ba/3656586",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/roda-de-samba-do-grupo-botequim-ultima-do-ano/3664291",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/revisao-de-vespera-pc-ba-delegado-de-policia-presencial-em-salvador/3630009",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/e-se-fosse-pagode/3672788",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sambajazz-08-e-22-dez/3669511",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/brega-a-dois-5-e-26-dez/3669547",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/subh-com-mano-parras-e-convidados/3652582",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/samba-deloya-2-9-16-e-30-dez/3669519",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/noite-de-forro-1-e-15-dez/3669502",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ai-de-mim-que-sou-romantica-11-e-25-dez/3669541",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/el-club-de-reggaeton-4-e-18-dez/3669534",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/samba-de-terreiro-3-10-17-e-23-dez/3669530",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/novawork-day-1a-edicao/3606102",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/segredo-de-mulheres/3674819",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/salceruh/3659735",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/festa-de-encerramento-dlf26-bigshake/3673925",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/celebrando-a-recuperacao-ciclo-26-27/3542740",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ssa-treinamento-rossi-day-mao-na-massa/3661311",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/kms-pela-vida-salvador-ba-atleta-por-proposito-nao-desista/3675179",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sexta-hot-noite-dos-indecentes/3671637",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/36deg-lavagem-da-adelba-2027/3662354",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/blitz-nice/3654545",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ssa-venda-solucoes-intelbras-para-condominios-e-solucoes-360o/3659881",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ensaios-de-tatau/3662122",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/5deg-culto-presencial-unidas-com-proposito-26-12/3643245",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/13o-congresso-vitafor-science-salvador-2027/3650906",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/jam-no-mam-12-de-dezembro-de-2026/3667724",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/workshop-2-meses-de-ingles-em-2-horas-05-12/3674817",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/imersao-gerenciamento-de-crises/3674060",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/festival-pagode-por-elas-ano-3/3591860",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/encontro-para-mulheres-fiat-faca-se-de-deus/3647584",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-da-baia-2027/3521775",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/festa-preciosa/3649768",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-beach-farol-2027/3627227",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-alerta-praia-2027/3599370",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-villa-bahiana-2027/3595207",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/blackout-reveillon/3661520",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/22o-bahiarh/3657235",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/noite-freak-verao-eletronico-aniversario-4-anos-freak/3640244",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/insistentes-10-12/3663672",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/1798-lucas-dantas-um-heroi-de-buzios-05-12/3663589",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/armengue-stand-up-comedy-especial-comedia-na-boca-do-rio-casa-29-de-marco-retrospectiva/3646541",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/arquitetonicamente-stand-up-comedy-com-lucas-dumas/3625674",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/fuego-comedy-night-stand-up-comedy-show-de-humor-ultima-do-ano/3661760",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ploc/3664724",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cia-geringonca-os-miseraveis-mudanca-de-habito/3637186",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/lancamento-8o-congresso-harmoniza-brasil/3589134",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-05-12/3580046",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ii-forum-de-especialistas-em-radiologia-salvador-ba/3434943",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-12-12/3580157",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-19-12/3580162",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/exu-do-amor-11-12/3663652",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/arte-pizza-i-pintura-de-pratos-com-rodizio-no-patroni/3662030",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/natal-pincele-pintura-de-enfeites-e-velas-natalinas/3671854",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/minicurso-introducao-a-analise-de-materiais-arqueologicos/3661946",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/piratas-do-caribe-turma-19h/3669467",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sarau-sintonia/3669893",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/encanto-das-aguas-teatro-musical/3669459",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/misterio-em-alto-mar-turma-08h/3669446",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/aventura-debaixo-dagua-turma-infantil/3669450",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/mar-das-sete-turma-15h/3669454",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/atlantida-entre-o-mar-e-a-cidade-turma-15-30h/3669462",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/show-magnetica-mar/3672288",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/um-conto-de-natal/3664659",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/escuna-do-almirante-bonfim-2027/3669217",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/nullbyte-security-conference-2027/3648357",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/astoria-pink-floyd-cover-a-essencia-do-pink-floyd-ao-vivo/3644665",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/jornada-na-casa/3656291",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sunset-circuito-estacoes-dos-vinhos/3654154",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/falcons-geek-fest-2027/3663031",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/guga-canta-gil-vila-da-praia-hotel/3654583",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/espetaculo-a-vida-como-ela-e-comedia/3670046",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/espetaculo-e-de-quem-quiser-quem-vier/3670039",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-30-01/3611955",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-23-01/3611961",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-09-01/3611933",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/turne-cortes-do-nosso-brasil-salvador-bahia/3592271",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-02-01/3611922",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-16-01/3611948",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/formacao-analista-comportamental-profiler-presencial-salvador/3646230",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-de-dramaturgia-audiovisual-com-lula-oliveira/3657124",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/receita-teatral-pizza-palco-e-historias-oficina-de-teatro-para-criancas/3658428",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/percussao-afro-brasileira-com-bira-monteiro/3657063",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/entre-estruturas-oficina-de-instalacao-performatica-com-erick-saboya/3657091",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/corpovoz-oficina-de-canto-com-marcelo-jardim/3659697",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/jogos-teatrais-para-criancas-com-laili-florez/3659872",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/praticas-de-atuacao-do-gesto-ao-verbo-com-lucio-tranchesi/3657006",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/foi-por-esse-amor/3665010",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/improvisacao-teatral-teatro-esporte-com-celso-junior/3656487",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/criacao-dramaturgica-com-claudio-simoes/3656512",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/danca-afroverao-com-negrizu/3657030",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/teatro-para-iniciantes-com-chica-carelli/3656412",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/tecnica-silvestre-com-rosangela-silvestre/3657044",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/processos-criativos-do-jogo-fisico-a-corporeidade-na-cena/3656987",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/zootomia-com-ariel-ribeiro/3657023",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/simbologia-de-orixa-com-rosangela-silvestre/3657053",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/4o-cafe-sistemico-por-que-voce-continua-repetindo-os-mesmos-padroes-sabado-das-8-30-as-12-30h/3650732",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/21o-edicao-do-cafe-com-rh-salvador/3636645",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/deixa-eu-dancar-6a-edicao-especial-de-verao/3655081",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/workshops-do-pmi-ba-da-competencia-tecnica-a-atuacao-como-lider/3635598",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cis-cor-de-rosa-experience-edicao-beneficente/3636914",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/doroteia-vai-a-guerra/3655811",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/doroteia-vai-a-guerra/3655793",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/doroteia-vai-a-guerra/3655798",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/doroteia-vai-a-guerra/3655802",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/jantar-de-natal-hotel-deville-prime-salvador-2026/3635031",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/1-aniversario-samba-mussurunga/3614299",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/show-cara-pulsa-coragem-com-a-cantora-dora-goritzki/3665658",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/guri-baby-desenvolvimento-integral-na-primeira-infancia-guri-pituba/3650326",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/imersao-lideranca-360o-conectando-relacoes-humanas-digitais-e-negocios/3585168",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/comedia-de-segunda/3670162",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/humor-goela-abaixo/3627670",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/guri-baby-desenvolvimento-integral-na-primeira-infancia/3565631",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/congresso-autismo-em-evidencias/3620827",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/imersao-ia-para-negocios/3673697",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/mulheres-que-movimentam/3662261",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/curso-de-extensao-em-teologia-matricula/3547557",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/leiziane-barros-vaz/3650102",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/escuna-green-2026-o-verao-comeca-antes/3629943",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sambaile-do-raffa-edicao-aniversario/3609693",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/samba-do-carongonde/3654247",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/seminario-ramatis-mudanca-de-era-ancestralidade-e-espiritualidade/3654950",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/atendimento-gratuito-caboclo-girassol-toda-quarta-feira-as-19-horas/3270068",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/espetaculo-carta-a-mae/3673798",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reuniao-de-cura-online-passes-a-distancia/3162984",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/porque-e-tao-dificil-guardar-dinheiro/3641795",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/curso-presencial-lideranca-e-gestao-de-equipes-salvador/3625396",
+   "status": 404
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/bahiacal-40a-edicao/3655073",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/nova-turma-curso-de-cuidador-da-pessoa-idosa/3611904",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/100o-encontro-de-multicolecionismo-da-bahia/3475042",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cafe-do-futuro-salvador-4a-edicao/3654562",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/conecta-hub-negocios-territorios-e-impacto/3672298",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/forum-da-circularidade-e-inovacao-na-industria-plastica-da-bahia/3619044",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/planet-room-festival-sesi/3666355",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-casa-castro-alves-2a-edicao/3667365",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/aloha-verao-2026/3455228",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/curso-de-massagem-tantrica-em-salvador-na-bahia-ba/3662408",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/cimatec-business-arena-edicao-especial/3656005",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/festa-de-final-de-ano-2026-netra-tecnologia/3644928",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/encontro-de-corais-a-igeja-de-jesus-cristo-dos-santos-dos-ultimos-dias/3536975",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/iv-forum-baiano-de-energia-solar-2026/3641084",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/evento-bolsa-atleta-na-pratica/3649972",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/mostra-territorios-1a-jau-jornada-de-audiovisual-da-ufba/3667716",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/3o-seminario-de-desenvolvimento-imobiliario/3673957",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/40-anos-da-abenc-lancamento-do-livro-elas-no-poder-elas-na-engenharia/3655661",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/2o-createch-2026/3651040",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/run-t-festival-de-wellness/3570428",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/seguranca-das-criancas-no-meio-digital-oficina-de-ferramentas-de-combate-aos-riscos-de-aliciamento/3636711",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/da-meditacao-ao-pagodao/3673764",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/se-for-pra-ser-vote-em-mim/3635940",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/skincare-coreano-em-salvador-experiencia-de-beleza-gratuita/3672237",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/conecta-salvador-medplant/3673762",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/atividade-da-musica-peixe-vivo/3669978",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ravi-lobo-convida-edi-rock-racionais-mcs-em-salvador/3605228",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/colado-terceira-edicao/3642584",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/todos-os-sambas/3673406",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/antifa-zone-invade-upico-bem-vindo-natal-trap-hit/3667078",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/sofia-pitta-pureza-selvagem/3662026",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/visgueira-do-tonhao/3651641",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/grandes-sucessos-na-voz-e-alma-de-ze-roberto-e-sua-banda/3674952",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/treinamento-de-refrigeracao-e-climatizacao-profissao-sem-crise-copia/3618642",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pilates-brunch-mavie-club/3663103",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-mercure-salvador-rio-vermelho/3618795",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-de-iluminacao-wooow-creative-studios/3666191",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/atelie-livre/3655500",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-alambic-praia-2027/3594895",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/camarote-cabana-da-barra-carnaval-2027/3621562",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ciranda-da-vida/3666139",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/mar-de-retalhos-pre-estreia/3672615",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/safras-leitura-dramatica-de-nodoas/3667827",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-de-croche-enfeites-natalinos-201-estudio-criativo/3656036",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-casinha-de-biscoito-natalina/3652576",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-de-velas-aromaticas-natalinas-em-salvador-201-estudio-criativo/3633944",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/q-mov-o-que-te-movimenta/3606008",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/2a-corrida-conexao/3662307",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/imersao-p2-prsperando-a-dois/3639872",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-vision-board-2027-um-ano-para-criar/3648064",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-baluarte/3527985",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-de-artesanato-decoupage-prato-porta-bolo-de-natal/3674247",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-de-artesanato-pintura-em-madeira-escova-de-cabelo/3671641",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pintura-tecido-totebag-studio-oficina-criativa-papelote/3674040",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/oficina-criativa-visual-board-2027-scrap-colagem/3671646",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/marcha-para-jesus/3652729",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ii-conexoes-de-negocios-networking-business-bahia/3640633",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/colonia-de-ferias-papelote-4-dias-oficinas-infantis/3674306",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/fabrica-de-slime-oficina-criativa-papelote/3674289",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pintura-em-vidro-oficina-espaco-criativo-papelote/3673642",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/pintura-tecido-totebag-studio-oficina-criativa-papelote/3674304",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/colagem-e-customizacao-caderno-de-disco-oficinas-papelote/3673571",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/plant-paint-infantil-oficina-criativa/3674279",
+   "status": 200
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-2027-luau-da-virada-a-bordo-de-uma-escuna-de-luxo/3392324",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/agenda/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/o-que-ta-rolando-em-salvador-de-04-a-06-de-dezembro-de-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-pade-ona-encontrar-caminhos/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/calendario-nautico-de-salvador-2026-programacao-de-dezembro/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/bando-de-teatro-olodum-em-oficina-de-performance-negra-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-3-obas-de-xango/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/copa-salvador-interbairros-de-futebol-amador-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/orgulho-de-viver-salvador-guia-de-eventos-lgbtqia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-atlantico-sertao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/ensaios-de-verao-da-timbalada-2027-confira-programacao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-narrativas-da-beleza/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-o-reinado-do-riso/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festa-de-iansa-na-casa-rosa-ana-mametto-e-convidados/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/casa-do-benin-recebe-exposicao-ntangulumeso/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/lavagem-do-bonfim/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/lavagem-de-itapua/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festa-de-santa-barbara/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/pre-carnaval-fuzue/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/categoria-agenda/shows-e-festas/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/orgulho-de-viver-salvador-guia-de-eventos-lgbtqia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/ensaios-de-verao-da-timbalada-2027-confira-programacao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festa-de-iansa-na-casa-rosa-ana-mametto-e-convidados/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festival-na-rota-do-roteiro-edicao-economia-criativa/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/o-que-ta-rolando-em-salvador-de-04-a-06-de-dezembro-de-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/quintal-em-brasa/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festival-hit-salvador-2026-matue-duquesa-e-muito-mais/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/ensaio-do-pagodart-2a-edicao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/patricia-gomes-apresenta-som-dos-tribais/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festa-feeling-recebe-tilia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/alexandre-pires-apresenta-pagonejo-bao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/categoria-agenda/exposicoes/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-pade-ona-encontrar-caminhos/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-3-obas-de-xango/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-atlantico-sertao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-narrativas-da-beleza/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-o-reinado-do-riso/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/casa-do-benin-recebe-exposicao-ntangulumeso/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-encontro-com-o-tempo/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/arte-em-cartaz-guia-de-exposicoes-em-salvador/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/categoria-agenda/teatro/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/espetaculo-arrocha-aceita-esse-musical-que-doi-menos/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/espetaculo-musgo-a-vida-que-insiste/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/o-que-ta-rolando-em-salvador-de-04-a-06-de-dezembro-de-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/espetaculo-hello-adele-tribute/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/espetaculo-chame-gente-um-carnaval-em-cada-esquina-temporada-2027/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/espetaculo-o-ceu-da-lingua-de-volta-a-salvador/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/categoria-agenda/gratuitos/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/bando-de-teatro-olodum-em-oficina-de-performance-negra-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-3-obas-de-xango/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/copa-salvador-interbairros-de-futebol-amador-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-atlantico-sertao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-narrativas-da-beleza/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-o-reinado-do-riso/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/casa-do-benin-recebe-exposicao-ntangulumeso/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-encontro-com-o-tempo/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festa-de-santa-barbara-2026-confira-programacao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festa-de-nossa-senhora-da-conceicao-da-praia-2026-confira-programacao/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/salon-du-chocolat-brasil/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/festival-paisagem-sonora-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/categoria-agenda/danca/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/bando-de-teatro-olodum-em-oficina-de-performance-negra-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/busca/salvador",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/produtor",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/atendimento",
+   "status": 403
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/bailaum-black-bang-04-de-dezembro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/wine-nights-experience-05-de-dezembro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/festinha-massa-08-de-dezembro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/pagodiggo-19-de-dezembro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/som-de-jorge-25-de-dezembro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/TransferUP",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/reveillon-vira-salvador-2027",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/canto-da-sereiona-09-de-janeiro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/bloco-chuveirao-2027-03-de-fevereiro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/camarote-baiano-2027",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/bloco-uau-cha-da-alice-04-de-fevereiro",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/emicida-racional-15-de-maio",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/quem-somos",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/nova-marca",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/nossas-lojas",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/politica-privacidade",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/termos-uso",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/assessoria",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/trabalhe-conosco",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/app",
+   "status": 200
+  },
+  {
+   "url": "https://bd.bilheteriadigital.com/midia-kit",
+   "status": 200
+  },
+  {
+   "url": "https://www.bilheteriadigital.com/assessoria-imprensa",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/Eventos",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/MinhaConta/Pedidos",
+   "status": 200
+  },
+  {
+   "url": "https://ticketmaker.com.br/central-de-ajuda/",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/Login",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-da-resenha/29738-100",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-inimigos-do-fim-2027/29704-691",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-varanda-da-barra-2027/6693-29",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-da-quinta-2027/6700-3",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/carnaval-2027/6716-3",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-uau-cha-da-alice-2027/6721-177",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-baiano-2027/6992-217",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-da-barra-2027/7340-850",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-harem-soho-2027/6728-217",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-club-2027/6749-273",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-brahma-salvador-2027/6835-31",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-brahma-salvador-2027-double/29511-31",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-brahma-salvador-2027-triple/29512-31",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-cabana-da-barra-2027/6768-1127",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-villa-2027/6754-210",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-salvador-2027/6867-240",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-salvador-2027-special-pass/6868-240",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-salvador-2027-full-pass/6725-240",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-alerta-geral-2027/7011-205",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-amor-paixao-2027/6696-296",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-alvorada-2027/6695-290",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-do-vumbora-2027/6698-3",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/vem-com-o-gigante-bloco-do-nana-2027/6699-3",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-fissura-2027/7339-435",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/camarote-glamour-2027/7188-188",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-cheiro-2027/6850-29",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.ticketmaker.com.br/evento/bloco-coruja-2027/7282-686",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.boratickets.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.boratickets.com.br/quem-somos",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.boratickets.com.br/central-de-ajuda",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.boratickets.com.br/eventos",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.boratickets.com.br/evento/385/camarote-glamour-2027",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.boratickets.com.br/evento/386/bloco-timbalada-2027",
+   "status": 200
+  },
+  {
+   "url": "https://vendas.boratickets.com.br/legal/politica-privacidade",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/eventos",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/ensaios-do-pagod-art",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/samba-do-setor",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/festival-hit",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/alexandre-pires-pagonejo-bao",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/jau-na-concha-40-anos-de-carreira",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/alo-saudade",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/silvanno-das-antigas",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/dvd-intensidade-no-resenha-do-boca",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/sarau-du-brown",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/liniker-bye-bye-caju",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/ensaio-de-verao-de-tatau",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/o-maior-encontro-do-samba-alcione-jorge-aragao-e-zeca-pagodinho",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/cpm-22-turne-30-anos",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/e-a-bahia-vida-baco-exu-do-blues-e-o-kannalha",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/ensaio-de-verao-timbalada",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/reveillon-banjo-novo-o-nosso-reveillon",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/reveillon-patamares",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/reveillon-baluarte",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/baile-da-santinha-2027",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/por-do-jau-2027",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/churrasquinho-menos-e-mais",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/ensaio-do-pai",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/a-melhor-segunda-2027",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/xande-and-jau",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/muquisamba-2027",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/isso-e-calypso-tour",
+   "status": 200
+  },
+  {
+   "url": "https://www.pida.com.br/evento/turne-vice-versa-arnaldo-antunes-e-adriana-calcanhotto",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/salvador",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/rio-de-janeiro",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/sao-paulo",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/belo-horizonte",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/brasilia",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/porto-seguro",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/florianopolis",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/porto-alegre",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/juiz-de-fora",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/curitiba",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/maua",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/maceio",
+   "status": 200
+  },
+  {
+   "url": "https://www.noktatickets.com.br/eventos/em/armacao-dos-buzios",
+   "status": 200
+  },
+  {
+   "url": "https://www.eventim.com.br/city/salvador-1143/",
+   "status": "timeout"
+  },
+  {
+   "url": "https://www.ingresse.com/",
+   "status": 200
+  },
+  {
+   "url": "https://site.bileto.sympla.com.br/casarosa/",
+   "status": 200
+  },
+  {
+   "url": "https://www.balcaodeingressos.com/",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/reveillon-exclusive-morro/708",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/so-toca-funk-retro/880",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/dj-clayton-rasta/952",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/reveillon-do-sotero-2027/886",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/reveillon-das-patroas/786",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/12h-de-samba-sotero-06-12/950",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/baile-de-favela/877",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/minha-segunda-de-vespera-07-12/964",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/1a-corrida-de-itaparica/926",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/escuna-rave/804",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/bailim-anjinhas-diabinhas/938",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/fica-vai-ter-funk-na-eco/937",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/analagia-2-0/945",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/pre-carna-da-carisma/928",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/retorno-da-walvula/934",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/pre-sambinho/955",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/fusion-horto-lounge/954",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/aulao-pmba-operacao-peto/951",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/mitie-a-festa-2/963",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/meu-samba-sotero-04-12/960",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/aquecimento/956",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/alo-ferias/959",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/nossa-revoada/957",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/festa-da-taylor-salvador/967",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/deu-match-no-point-do-japa/966",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/after-festival/961",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/chama-as-bombeiras/965",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/sexta-no-lounge-do-japa/969",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/sabado-no-lounge-do-japa/970",
+   "status": 200
+  },
+  {
+   "url": "https://ingratickets.com.br/evento/bloquinho-da-space-5/968",
+   "status": 200
+  },
+  {
+   "url": "https://uhuu.com/",
+   "status": 200
+  },
+  {
+   "url": "https://uhuu.com/evento/ba/salvador/cpm-22-16918",
+   "status": 200
+  },
+  {
+   "url": "https://www.guicheweb.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/hybrid-theory-maceio",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/mariscada-dezembro",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/a-eco-parque-arraial-dajuda-dezembro-2026",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/p7-summer",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/natal-area-beach-2026",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/auge-by-p3",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/arrocha-a-vontade",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/aniversario-do-morocha",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/samba-do-piramba",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/jantar-beneficente-filhos-do-ceu",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/pagode-360-cabana-area-beach-0512",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/reveillon-maravilha-2027",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/hybrid-theory-fortaleza",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/4-anos-nossa-resenha",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/tudo-vira-forro0412",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/surto",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/the-plane-janeiro-new-york-0801",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/the-plane-janeiro-new-york-0901",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/the-plane-janeiro-new-york-1601",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/the-plane-janeiro-new-york-2301",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/the-plane-janeiro-new-york-3001",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/coffee-music-and-christmas",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/matheus-e-kauan-na-praia",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/toda-hora-alfredo-chaves",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/sunsetfelipeerodrigocafedelamusique",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/vibrarock-2027",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/cdv-club-5",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/leo-lima-na-doma",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/ultimate-sessions-2-edicao",
+   "status": 200
+  },
+  {
+   "url": "https://zig.tickets/evento/sulbmundo-028",
+   "status": 200
+  },
+  {
+   "url": "https://appticket.com.br/estado/bahia",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/salvador/musica",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/61266538-78d8-48fb-8131-b2ac0198619a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c0d78edd-93d4-46de-ba7e-368f985b9a84",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/8726b1eb-9926-48e8-b5ad-511a595a7d53",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/bee8d1f9-8198-4813-8123-7a642fce6440",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/d53798df-e61b-4de3-ba5e-2c5b00e77b3f",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/4e7dd696-f466-4ddb-a7fb-83335356d3fc",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/f72896d1-6730-4392-94a1-7cff02d3071c",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/5937afbc-39f5-4399-9798-8e77ca146382",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/ad8a2329-4d97-4734-8d3f-fb3ed73f9a58",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/e76954d7-3d99-445b-b5ab-96560dc153cb",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/4a35ad4f-4c77-42ee-81e6-273c61fb606c",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/4e22c7a3-a0fc-454e-800f-000e27edb309",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/f68e625d-b6b7-4368-8070-5210ab564034",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/28dc3c69-9fbc-4979-825b-57b4c620e9ff",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/151336a9-9a86-4b9e-b767-0850c2c64143",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/8dc7d77d-1704-4027-bba6-fe56665581bf",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/e3f642bd-b039-42fc-bbeb-fed1e8d3ed2d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/616bb713-847e-4678-a387-82ad697bb8ef",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/443c8f2f-f0cb-4f84-ba17-6fc6d751422d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/72283a03-79b0-4a21-a541-8107e1c16374",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c0b4b9ae-7b77-4b16-ba51-8e4f8418b11f",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/ead81792-b82d-4b64-8518-7cdee069401b",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/5ee4d99e-5af6-4c87-87a3-1218e7cbd917",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/7eed9f0b-6aa7-4ec9-bdea-db487abd44a4",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/adcc86a3-cf22-4f1c-8d6e-ad70b8959d4a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/0de06d46-7e1e-416d-829d-0982a17940b2",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/3db1a02e-c668-4904-a82b-6c86868b7ce3",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c8812ad2-344c-45e7-be53-d53148bb8963",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/74e99e07-0201-418a-8776-64951c7954c9",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/96660e72-be5b-44aa-be44-cf53f19ef335",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/salvador/teatro",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/f9444dcd-d2c3-4654-9253-90ce753b813d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/922b867a-4aec-4c96-9c12-20891280d71d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/3ea9049b-c0e0-4c6a-977b-9eb40e283d3d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/037daddb-1edf-454b-b5a1-723573686e74",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c5f1c288-047b-4b41-9c2e-256072cc9e57",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c0adaeec-3b1a-4b75-86ad-bc3161f8d07c",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/d9771ee0-1b91-4b75-830c-413299ed5633",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/54288761-0408-4594-9a10-1cf79097e150",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/e8b71be8-0a35-4260-9471-3461c08834fc",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/f009a9f6-4be2-4ba6-8a60-3a0c9d525996",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/1cd5f7da-cb04-4ffc-a300-eab7ee984919",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/345a0a89-69cf-4f43-8f8c-71bf28371fdc",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c30fce94-712d-4bc4-9e16-053e233a5055",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/28900616-65dd-41ac-967d-74dce6f0d5b9",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/e0977254-b08d-4b81-9d43-f7493a6ab83c",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/a5b447b4-1f84-4232-a5c0-baf9c7ee625a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/181830e6-27ef-4746-bc21-26dc66dbdad5",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/fbb425ae-5a2a-4d9f-a57f-15d4a39194af",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/9d1e01a3-e2a1-4f17-a565-4a6b6f369c6f",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/a4807a35-b182-41d0-a293-ee274bd50146",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c4d5c0db-4f52-48de-bea4-ede37bd6c95b",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/salvador/exposicoes",
+   "status": 404
+  },
+  {
+   "url": "https://agendasalvador.com.br/salvador/centro",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/d53798df-e61b-4de3-ba5e-2c5b00e77b3f",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/4a35ad4f-4c77-42ee-81e6-273c61fb606c",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/e76954d7-3d99-445b-b5ab-96560dc153cb",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/28dc3c69-9fbc-4979-825b-57b4c620e9ff",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/151336a9-9a86-4b9e-b767-0850c2c64143",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/616bb713-847e-4678-a387-82ad697bb8ef",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/ead81792-b82d-4b64-8518-7cdee069401b",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/7fc9a15e-2d46-43e4-a993-4a8bf34e4190",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c8812ad2-344c-45e7-be53-d53148bb8963",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/a2ebc967-6dfa-4284-90c6-7c0fda06e5cb",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/a459329c-1699-495c-aeee-0068ac2be2fe",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/fa7620e7-d7aa-40f7-bd75-f07ebca02a70",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/922b867a-4aec-4c96-9c12-20891280d71d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/3ea9049b-c0e0-4c6a-977b-9eb40e283d3d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/7eed9f0b-6aa7-4ec9-bdea-db487abd44a4",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/adcc86a3-cf22-4f1c-8d6e-ad70b8959d4a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/0de06d46-7e1e-416d-829d-0982a17940b2",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/5937afbc-39f5-4399-9798-8e77ca146382",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/e0c4b321-9a41-4bfa-aab8-a587f124c6a6",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/ac155212-4ebe-4fb8-a5eb-d83a9dc5a374",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/37c44af1-55a5-4155-a483-1c4455c3a4c2",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/3cbe3616-a4a8-4b8e-9bba-0686940e8444",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/443c8f2f-f0cb-4f84-ba17-6fc6d751422d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/3db1a02e-c668-4904-a82b-6c86868b7ce3",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/4f241b9c-d989-4d57-b5c7-66b61d549bb5",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/0442be74-599e-4ba6-b75b-1f6196c6d4ed",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/29cbc871-976c-4f2a-8666-6e96a8afe144",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/1dce3246-7b60-49f8-97cf-b3c92c7b56f1",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/54c5540b-37f8-46bf-b996-b1ede09db744",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/284eb96c-4dae-4400-bdff-f8682d7a478a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/salvador/rio-vermelho",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/bee8d1f9-8198-4813-8123-7a642fce6440",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/f72896d1-6730-4392-94a1-7cff02d3071c",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/8726b1eb-9926-48e8-b5ad-511a595a7d53",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/c0d78edd-93d4-46de-ba7e-368f985b9a84",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/8dc7d77d-1704-4027-bba6-fe56665581bf",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/5ee4d99e-5af6-4c87-87a3-1218e7cbd917",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/74e99e07-0201-418a-8776-64951c7954c9",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/5304cad5-d478-4a1b-b688-8fdc8decd8cb",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/17ea5bc2-0616-4986-8038-f3a3108a4f6a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/a44fe4b1-fc55-46b1-81fb-9ae83160a989",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/5e171f49-2cf1-44c8-b368-44757f38c3e9",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/2a7b5035-5d08-4154-96ed-89c110fe0e3a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/cbc2a9b6-d00f-4f54-a0ee-20794d1573f7",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/bc08202f-9f29-4974-a5c6-fed8a1bbcf01",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/0e411d04-1fd6-4195-9dde-db590854e4e4",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/4633da82-00fb-4c7f-b271-f6a729bc835d",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/bd08ffc1-e227-4a9a-9ea9-b6e78821cead",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/5466f50d-5f62-4af9-a53b-caf390a7dbc7",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/057e5ab3-ae04-4f4c-ab39-2da52a51cb1f",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/1e5aadb6-ec71-485d-ab5c-d07d9826f0ee",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/997a5372-9604-4698-b2ad-4ff2a76af23f",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/919b7a35-dfae-4cce-92c6-3bf8a27be233",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/54288761-0408-4594-9a10-1cf79097e150",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/d829e298-7514-48b7-95cc-8261912dc0b8",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/e8b71be8-0a35-4260-9471-3461c08834fc",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/65126cb4-d8b6-40bd-8e0b-37c398b8071a",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/bfd54007-bf34-4974-bdc7-8859fad82055",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/19c37a4d-c2b3-470b-bfac-781d05ce5da5",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/42693939-02e8-4679-94b9-913640635da6",
+   "status": 200
+  },
+  {
+   "url": "https://agendasalvador.com.br/evento/34716588-ef68-4753-936e-3f7b378dc2b2",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-05",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-06",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-07",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-08",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-09",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-10",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-11",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-12",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-13",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-14",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-15",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-16",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?when=data&amp;date=2026-12-17",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?view=list",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/2062-mostra-territorios-1-jau-jornada-de-audiovisual-da-ufba-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/2103-festival-na-rota-do-roteiro-edicao-economia-criativa-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/1787-festa-de-iansa-na-casa-rosa-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/2040-40-anos-da-abenc-lancamento-do-livro-elas-no-poder-elas-na-engenharia-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/1970-confuzo-esta-escurecendo-dentro-de-mim-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/1510-dois-sois-em-salvador-ba-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/2035-doroteia-vai-a-guerra-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/2111-alice-caymmi-para-minha-tia-nana-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/2088-circo-portugal-sexta-04-dez-as-20h-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/2091-el-club-de-reggaeton-4-e-18-dez-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/1942-memorias-em-movimento-concerto-dancado-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos/1947-arca-2026-12-04",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?page=2",
+   "status": 200
+  },
+  {
+   "url": "https://rapana.com.br/salvador/eventos?page=23",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/audiovisual-2/nordestelab-aposta-diversidade-forca-audiovisual-brasileiro-reune-grandes-players-salvador/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/danca/intervencao-urbana-leva-danca-comicidade-ruas-salvador/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/eventos/encontro-corais-abrigo-salvador-reune-idosos-diferentes-geracoes-celebracao-marcada-memorias-afeto-cancoes-natalinas/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/musica/theo-bial-apresenta-show-homenagem-chico-buarque-palacete-tirachapeu/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/eventos/forum-pensamento-critico-volta-cena-debates-desafios-democracia-era-digital/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/agendartecultura",
+   "status": 404
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/sobre/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/artes-visuais/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/audiovisual-2/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/danca/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/entrevistas/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/eventos/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/fotografia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/livro-e-leitura/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/musica/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/noticias/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/patrimonio/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/teatro/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/materias-especiais-2/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/category/equipamentos-culturais/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/centro-de-estudos-afro-orientais/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/galeria-canizares/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/museu-afro-brasileiro/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/museu-de-anatomia-comparada/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/museu-de-arqueologia-e-etnologia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/museu-de-arte-sacra-da-bahia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/museu-de-zoologia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/sala-de-arte-cinema-da-ufba/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/teatro-martim-goncalves/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendartecultura.com.br/teatro-do-movimento/",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/categoria/teatro-salvador",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/event/b53c8604-b428-4521-9a0f-7df4ffa766fa",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/event/27e7007a-b106-4c96-8149-9aa2e3bde0a8",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/eventos-salvador-hoje",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/mapa",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/roteiros",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/distrito-comercio",
+   "status": 500
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/sobre",
+   "status": 200
+  },
+  {
+   "url": "https://www.agendaculturalsalvador.com.br/api/events",
+   "status": 200
+  },
+  {
+   "url": "https://elcabong.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://soteroteatro.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://soteroteatro.com.br/evento/a9c63904-304b-4221-9809-340343fef701",
+   "status": 200
+  },
+  {
+   "url": "https://simbora.net/",
+   "status": 200
+  },
+  {
+   "url": "https://batekoo.com/eventos/",
+   "status": 200
+  },
+  {
+   "url": "https://www.guiagaysalvador.com.br/roteiro/",
+   "status": 200
+  },
+  {
+   "url": "https://www.movimentobocadebrasa.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/cultura/eventos",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/fundacaocultural/5524/agenda-cultural-bahia",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10144/documentario-produzido-pelo-mab-aborda-acessibilidade-e-protagonismo-de",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-12/10144/documentario-produzido-pelo-mab-aborda-acessibilidade-e-protagonismo-de",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10143/residencia-artistica-transforma-memorias-negras-e-indigenas-em-obras-no",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-12/10143/residencia-artistica-transforma-memorias-negras-e-indigenas-em-obras-no",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10142/festa-de-santa-barbara-reune-fe-e-tradicao-no-centro-historico-de-salvador",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10142/festa-de-santa-barbara-reune-fe-e-tradicao-no-centro-historico-de-salvador",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10141/memorial-das-matriarcas-ode-kayode-completa-um-ano-preservando-memoria-de",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10141/memorial-das-matriarcas-ode-kayode-completa-um-ano-preservando-memoria-de",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10140/centenario-de-genaro-de-carvalho-inspira-doacao-de-matriz-de-xilogravura-de",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10140/centenario-de-genaro-de-carvalho-inspira-doacao-de-matriz-de-xilogravura-de",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10139/xilogravura-de-hansen-bahia-presenteada-genaro-e-nair-de-carvalho-sera-doada",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10139/xilogravura-de-hansen-bahia-presenteada-genaro-e-nair-de-carvalho-sera-doada",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10138/terno-da-saudade-encerra-festa-dajuda-em-cachoeira-patrimonio-imaterial-da",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10138/terno-da-saudade-encerra-festa-dajuda-em-cachoeira-patrimonio-imaterial-da",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10137/mam-ba-inaugura-espaco-solar-e-celebra-centenario-de-genaro-de-carvalho",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10137/mam-ba-inaugura-espaco-solar-e-celebra-centenario-de-genaro-de-carvalho",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10136/grupo-garagem-comemora-seus-45-anos-na-edicao-de-sabado-da-jam-no-mam-no",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10136/grupo-garagem-comemora-seus-45-anos-na-edicao-de-sabado-da-jam-no-mam-no",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10135/museus-do-ipac-inauguram-tres-novas-exposicoes-neste-fim-de-semana",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10135/museus-do-ipac-inauguram-tres-novas-exposicoes-neste-fim-de-semana",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10134/flica-tera-jogos-interativos-sobre-patrimonio-cultural-e-museus-baianos",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10134/flica-tera-jogos-interativos-sobre-patrimonio-cultural-e-museus-baianos",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/noticias/2026-11/10133/centro-cultural-solar-ferrao-sedia-i-simposio-internacional-de-museus-e",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/ipac/noticias/2026-11/10133/centro-cultural-solar-ferrao-sedia-i-simposio-internacional-de-museus-e",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/ipac/museus-0",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/tca/eventos",
+   "status": 200
+  },
+  {
+   "url": "https://www.cms.ba.gov.br/CMS/public/agenda",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/cultura/noticias",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-12/64162/show-de-juliana-ribeiro-festa-de-santa-barbara-sambaiana-e-ensaio-de-verao",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-12/64161/festa-de-santa-barbara-reune-atracoes-musicais-gratuitas-nos-largos",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-12/64160/festa-de-santa-barbara-reune-fe-e-tradicao-no-centro-historico-de-salvador",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64159/dia-do-samba-reune-mais-de-20-atracoes-em-programacao-gratuita-no-largo",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64151/festival-de-samba-tributo-alcione-show-de-sofia-pitta-e-axe-dos-afoxes",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64149/bahia-ganha-primeira-unidade-do-ccbb-no-nordeste-com-exposicao-em-homenagem",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64148/governo-da-bahia-consolida-valorizacao-da-cultura-durante-micareta-de-feira",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64146/banda-conect-o-pagode-que-embalou-festa-no-pranchao-na-micareta-de-feira",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64147/micareta-de-feira-chega-ao-fim-em-grande-estilo-com-o-axe-e-o-samba-de-carol",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64145/ouro-negro-valoriza-cultura-popular-com-asa-filho-e-reisado-de-sao-vicente",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64144/ouro-negro-na-micareta-sob-influencia-da-percussao-afro-brasileira-banda",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64143/ed-segredo-embala-publico-do-pranchao-nilton-rasta-com-pagode-e-brega-no",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64142/quixabeira-da-matinha-celebra-o-samba-de-roda-e-historia-quilombola-no",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64141/banda-camutie-abre-programacao-do-domingo-no-pranchao-com-mistura-de-samba",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-11/64140/resistencia-na-avenida-bloco-os-nagos-capoeira-dois-antonios-leva-muito",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/sdr/noticias",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-12/11752/producao-de-queijos-artesanais-ganha-destaque-na-feira-da-agricultura",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-12/11750/17a-feira-baiana-da-agricultura-familiar-e-economia-solidaria-tem-abertura",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-12/11749/17a-feira-baiana-da-agricultura-familiar-esta-pronta-para-receber-o-publico",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-12/11748/do-sorvete-de-aipim-ao-chopp-de-caju-feira-baiana-da-agricultura-familiar",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-12/11746/e-amanha-17a-feira-baiana-da-agricultura-familiar-e-economia-solidaria",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11745/salvador-recebe-partir-desta-terca-feira-1o-o-11o-encontro-estadual-de",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11743/pracas-gastronomicas-da-feira-baiana-da-agricultura-familiar-reunem-sabores",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11740/programacao-musical-da-17a-feira-baiana-da-agricultura-familiar-reune-samba",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11739/tenda-das-flores-e-da-economia-solidaria-destacam-diversidade-e-potencial",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11738/coleta-seletiva-solidaria-amplia-acoes-ambientais-e-preve-recolher-23",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11737/tendas-indigena-e-quilombola-celebram-arte-cultura-e-tradicao-na-17a-feira",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11736/17a-feira-da-agricultura-familiar-da-visibilidade-ao-protagonismo-dos-jovens",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11735/queijo-artesanal-amplia-participacao-na-17a-feira-da-agricultura-familiar-e",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11732/17a-feira-baiana-da-agricultura-familiar-destaca-producao-organica-e",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/sdr/noticias/2026-11/11729/agroindustrias-familiares-mostram-forca-da-producao-de-alimentos-na-17a",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/car/noticias",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-12/17687/producao-de-queijos-artesanais-ganha-destaque-na-feira-da-agricultura",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-12/17686/17a-feira-baiana-da-agricultura-familiar-e-economia-solidaria-tem-abertura",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-12/17685/17a-feira-baiana-da-agricultura-familiar-esta-pronta-para-receber-o-publico",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-12/17684/do-sorvete-de-aipim-ao-chopp-de-caju-feira-baiana-da-agricultura-familiar",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-12/17683/e-amanha-17a-feira-baiana-da-agricultura-familiar-e-economia-solidaria",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17682/pracas-gastronomicas-da-feira-baiana-da-agricultura-familiar-reunem-sabores",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17680/programacao-musical-da-17a-feira-baiana-da-agricultura-familiar-reune-samba",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17679/tenda-das-flores-e-da-economia-solidaria-destacam-diversidade-e-potencial",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17678/coleta-seletiva-solidaria-amplia-acoes-ambientais-e-preve-recolher-23",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17677/tendas-indigena-e-quilombola-celebram-arte-cultura-e-tradicao-na-17a-feira",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17676/organizacoes-produtivas-selecionadas-em-editais-da-car-participam-de",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17675/17a-feira-da-agricultura-familiar-da-visibilidade-ao-protagonismo-dos-jovens",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17672/queijo-artesanal-amplia-participacao-na-17a-feira-da-agricultura-familiar-e",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/car/noticias/2026-11/17667/17a-feira-baiana-da-agricultura-familiar-destaca-producao-organica-e",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/comunicacao/noticias",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/comunicacao/noticias/2026-12/386207/adolescencias-negras-em-movimento-reune-jovens-em-oficinas-e-cortejo-no",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/comunicacao/noticias/2026-12/386171/paulo-afonso-recebe-10a-edicao-do-festival-remo-de-ouro-de-dragon-boat",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/comunicacao/noticias/2026-12/386168/feira-da-agricultura-familiar-movimenta-economia-do-campo-e-amplia",
+   "status": 200
+  },
+  {
+   "url": "https://www.ba.gov.br/fundacaocultural/noticias",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-12/40195/btca-e-osba-estreiam-memorias-em-movimento-concerto-dancado-neste-fim-de",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-12/40194/escola-de-danca-da-funceb-realiza-avaliacoes-praticas-de-processo-seletivo",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-12/40193/funceb-promove-imersao-em-danca-no-vale-do-capao",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-12/40192/ultimas-sessoes-da-mostra-wajda-romantico-no-brasil-celebram-o-cinema",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40190/funceb-apresenta-mostra-de-musica-brasilidades-com-diversidade-de-ritmos",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40189/escola-livre-de-teatro-da-funceb-estreia-musgo-vida-que-insiste-na-sala-do",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40188/apos-temporada-em-salvador-idas-e-vindas-secas-leva-apresentacoes-gratuitas",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40186/contemplados-do-projeto-circulacoes-literarias-da-bahia-ano-iii-marcam",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40184/btca-e-osba-unem-danca-e-musica-sinfonica-no-espetaculo-memorias-em",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40181/osba-promove-festival-de-musica-inedito-na-chapada-diamantina",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40177/lab-btca-encerra-temporada-com-mostra-artistica-na-proxima-terca-feira-10-no",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-11/40176/teatro-castro-alves-abre-convocatoria-para-ocupacao-gratuita-da-sala-do-coro",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-10/40172/exposicao-reune-figurinos-historicos-do-teatro-baiano-no-forte-do-barbalho",
+   "status": 200
+  },
+  {
+   "url": "http://www.ba.gov.br/fundacaocultural/noticias/2026-10/40169/cineclube-bahia-pela-paz-exibe-o-filme-deixa-na-regua-e-amplia-acesso-de",
+   "status": 200
+  },
+  {
+   "url": "https://comunicacao.salvador.ba.gov.br/",
+   "status": "erro"
+  },
+  {
+   "url": "https://www.salvadordabahia.com/categoria-agenda/evento-gastronomico/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/quintal-em-brasa/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/salon-du-chocolat-brasil/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/a-ultima-culinaria-musical-de-2026/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/categoria-agenda/evento-infantil/",
+   "status": 200
+  },
+  {
+   "url": "https://www.salvadordabahia.com/eventos/programacao-infantil-em-salvador-experiencias-para-toda-familia/",
+   "status": 200
+  },
+  {
+   "url": "https://www.caixacultural.gov.br/Paginas/Salvador.aspx",
+   "status": 403
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao/",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/sobre-o-ccbb",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao/?cartaz=hoje",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao/?cartaz=semana",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao/?cartaz=mes",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao/atlantico-sertao/",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao/nacao-ile/",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/programacao/confuzo-esta-escurecendo-dentro-de-mim/",
+   "status": 200
+  },
+  {
+   "url": "https://ccbb.com.br/salvador/sobre-o-ccbb/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/tempo/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/sobre/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/falavila/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/projetos/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/vila-danca/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/pe-de-feijao-2/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/mostra-teatro-de-cabo-a-rabo/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/meia-noite-se-improvisa/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/vila-verao/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/vilere/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/espacos/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/palco-principal/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/cabare-dos-novos/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/sala-joao-augusto-multiuso/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/sala-mario-gusmao/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/foyer/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/amigos-da-vila/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrovilavelha.com.br/contato/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/agenda/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/o-teatro-gamboa/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/sua-arte-no-gamboa/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/transparencia/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/eventos/lista/?shortcode=90bcba70",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/eventos/mes/?shortcode=90bcba70",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/evento/memoriasdelcarmen/2026-12-04/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/series/a-fala-do-santo/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/evento/andarilho/",
+   "status": 200
+  },
+  {
+   "url": "https://teatrogamboa.com.br/evento/pupurriacu/",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/programacao",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/Sobre",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/Apresentese",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/Bilheteria",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/contato",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/evento/saudades-joao",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/evento/fanta-pandora-uma-folia-no-inverno-",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/evento/r-1-99---um-espetaculo-de-ricardo-castro-k",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/sobre",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/bilheteria",
+   "status": 200
+  },
+  {
+   "url": "https://teatromodulo.com.br/apresentese",
+   "status": 200
+  },
+  {
+   "url": "https://www.sescbahia.com.br/programacao",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/escola/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/ensino/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/extensao/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/espacos/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/noticias/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/galeria/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/manutencao-2024-2026quatro/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/escola-de-teatro/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/lancamento-pretamorphosis/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/de-3108-a-0309-quinta-a-domingo-no-teatro-martim/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/teatro-martim-goncalves1/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/novas-apresentacoes-do-espetaculo-agora-no-teatro/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/a-escola-de-teatro-da-ufba-apresenta-roda-viva-/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/malasombra/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/oficina-teatro-do-oprimido-e-palhacaria-na-educacao/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/defesa-de-dissertacao-de-fabricio-castello-branco/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/mostra-cenica-de-processos-de-encenacao/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/o-jogo-da-improvisacao-corporal-e-o-eixo-principal/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/coisar-coisas/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/jacinto-morto/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/o-bom-lugar-mostra-cena-aberta/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/defesa-de-tese-de-fernanda-beltrao/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/defesa-de-tese-de-taina-assim/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/rainhas/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/ifigenia-agamemnon-electra/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/mostra-do-laboratorio-de-direcao---a-cena-aberta/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/mostra-de-processos-de-encenacao-2023.1",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/abcdafome/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/por-uma-universidade-contemporanea---desafios/",
+   "status": 200
+  },
+  {
+   "url": "https://teatro.ufba.br/agenda/conversas-de-teatro-o-que-e-uma-aula-negra-de-teatro/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/mes/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/a-casa-rosa/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/lista/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/patio-viracao/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/teatro-cambara/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/sala-rosa/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/galeria-dos-ventos/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/quinta-da-casa/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/iemanja/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/exposicao-cartas-dagua/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/institucional/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/mes/2026-11/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/2026-12-04/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/evento/festa-de-iansa-na-casa-rosa-2/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/2026-12-05/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/evento/rallie-apresenta-ecos-de-africa/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/2026-12-11/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/evento/paulinho-boca-convidados-80-anos/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/2026-12-12/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/evento/aniversario-da-sambaiana-7-anos/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/2026-12-13/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/2026-12-17/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/evento/quinta-da-casa-sete-dias-de-monique-nascimento/",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/mes/?ical=1",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/programacao/mes/?outlook-ical=1",
+   "status": 200
+  },
+  {
+   "url": "https://casarosasalvador.com.br/contato/",
+   "status": 404
+  },
+  {
+   "url": "https://jorgeamado.org.br/",
+   "status": 200
+  },
+  {
+   "url": "https://www.museunauticodabahia.org.br/eventos/",
+   "status": 200
+  },
+  {
+   "url": "https://muncab.com.br/",
+   "status": 403
+  },
+  {
+   "url": "https://www.goethe.de/ins/br/pt/sta/sal/ver.cfm",
+   "status": 403
+  },
+  {
+   "url": "https://www.saladearte.art.br/",
+   "status": 200
+  },
+  {
+   "url": "https://www.teatrojorgeamado.com.br/",
+   "status": "erro"
+  },
+  {
+   "url": "https://www.pierreverger.org/",
+   "status": 200
+  },
+  {
+   "url": "https://mafro.ceao.ufba.br/",
+   "status": "erro"
+  },
+  {
+   "url": "https://galatea.art/",
+   "status": 200
+  },
+  {
+   "url": "https://www.afsalvador.org.br/",
+   "status": "erro"
+  },
+  {
+   "url": "https://www.icba.com.br/",
+   "status": 200
+  },
+  {
+   "url": "https://www.museucostapinto.com.br/",
+   "status": 200
+  }
+ ]
+}

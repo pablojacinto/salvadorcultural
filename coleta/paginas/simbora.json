@@ -1,0 +1,280 @@
+{
+ "id": "simbora",
+ "url": "https://simbora.net/",
+ "final": "https://simbora.net/",
+ "texto": "Simbora - descubra eventos, shows e festivais na sua cidade. eventos artistas locais sua agenda \n buscar por artista, gênero, local... \n São Paulo entrar/cadastrar \n Nunca perca um show\ndo seu artista favorito \n 452 shows confirmados nos próximos dias em São Paulo . \n Descubra com a gente e simbora.\n mpb samba pop pagode rock sertanejo \n Ed Sheeran Loop Tour 2026\n Sábado, 5 de Dezembro - Nubank Parque, São Paulo\n Primavera Sound 2026\n Sábado, 5 de Dezembro - Autódromo de Interlagos, São Paulo\n Show do Belo no Arena +\n Sexta, 11 de Dezembro - Arena +, São Paulo\n Ivete Clareou - Campinas\n Sábado, 12 de Dezembro - Fazenda Santa Margarida, Campinas\n próximos eventos em São Paulo \n 4 DEZ \n Rionegro e Solimões em Nazaré Paulista\n Boteco do Porto Valente - Nazaré Paulista Rionegro & Solimões Sexta, 4 de Dezembro \n Rionegro e Solimões em Nazaré Paulista\n Boteco do Porto Valente - Nazaré Paulista Rionegro & Solimões \n 4 DEZ \n Ebony & 2ZDinizz em Campinas\n Multi Arena - Campinas 2ZDinizz, Ebony Sexta, 4 de Dezembro \n Ebony & 2ZDinizz em Campinas\n Multi Arena - Campinas 2ZDinizz, Ebony \n 4 DEZ \n Bruno Sutter Executa Iron Maiden! Comemorando 50 Anos da Banda\n Carioca Club Pinheiros - São Paulo Bruno Sutter Sexta, 4 de Dezembro \n Bruno Sutter Executa Iron Maiden! Comemorando 50 Anos da Banda\n Carioca Club Pinheiros - São Paulo Bruno Sutter \n 4 DEZ \n Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite\n CTN - Centro de Tradições Nordestinas - São Paulo Limão Com Mel, Mastruz com Leite, Banda Magníficos Sexta, 4 de Dezembro \n Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite\n CTN - Centro de Tradições Nordestinas - São Paulo Limão Com Mel, Mastruz com Leite, Banda Magníficos \n 4 DEZ \n Fresno – Sinfonia&#x27;26\n Vibra São Paulo - São Paulo Fresno Sexta, 4 de Dezembro \n Fresno – Sinfonia&#x27;26\n Vibra São Paulo - São Paulo Fresno \n 4 DEZ \n Matogrosso & Mathias celebram 50 anos de história com a turnê ...“Pedaço de Vida”\n Clube Recreativo União Sorocaba - Sorocaba Matogrosso & Mathias Sexta, 4 de Dezembro \n Matogrosso & Mathias celebram 50 anos de história com a turnê ...“Pedaço de Vida”\n Clube Recreativo União Sorocaba - Sorocaba Matogrosso & Mathias \n 4 DEZ \n Turma do Pagode + Gica no Monarca Bar\n Monarca Bar - São Paulo Turma do Pagode Sexta, 4 de Dezembro \n Turma do Pagode + Gica no Monarca Bar\n Monarca Bar - São Paulo Turma do Pagode \n 4 DEZ \n Jon Secada & Marina Elali | São José do Rio Preto\n Centro Regional de Eventos - São José do Rio Preto Jon Secada, Marina Elali Sexta, 4 de Dezembro \n Jon Secada & Marina Elali | São José do Rio Preto\n Centro Regional de Eventos - São José do Rio Preto Jon Secada, Marina Elali \n 4 DEZ \n Haras 360°\n Rancho Boipec - Franca Fred & Fabrício Sexta, 4 de Dezembro \n Haras 360°\n Rancho Boipec - Franca Fred & Fabrício \n ver todos os eventos \n locais mais populares\n Nubank Parque São Paulo · 24 shows Espaço Unimed São Paulo · 20 shows Cine Joia São Paulo · 12 shows Bar Templo São Paulo · 11 shows Sambódromo do Anhembi São Paulo · 11 shows \n todos os locais \n locais mais populares\n Nubank Parque São Paulo · 24 shows Espaço Unimed São Paulo · 20 shows Cine Joia São Paulo · 12 shows Bar Templo São Paulo · 11 shows Sambódromo do Anhembi São Paulo · 11 shows \n todos os locais \n artistas em destaque \n Belo\n Sorriso Maroto\n Péricles\n Pitty\n Sandy e Junior\n ver todos os artistas \n para produtores, artistas e bandas\n a melhor forma de divulgar sua agenda de shows \n Painel Administrativo\n Link Personalizado\n Página com todas as informações\n Responsivo e moderno\n saiba mais totalmente grátis \n gêneros musicais populares \n mpb samba pop pagode rock sertanejo rap forro trap \n eventos artistas locais entrar menu eventos artistas locais favoritos \n sobre sobre o simbora \n termos e políticas termos de uso política de privacidade denunciar conteúdo \n Simbora ® 2026 — Todos os direitos reservados",
+ "jsonld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Simbora\",\"url\":\"https://simbora.net\"}"
+ ],
+ "links": [
+  {
+   "href": "https://simbora.net/",
+   "txt": ""
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "sua agenda"
+  },
+  {
+   "href": "https://simbora.net/entrar",
+   "txt": "entrar/cadastrar"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=mpb",
+   "txt": "mpb"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=samba",
+   "txt": "samba"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pop",
+   "txt": "pop"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pagode",
+   "txt": "pagode"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rock",
+   "txt": "rock"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=sertanejo",
+   "txt": "sertanejo"
+  },
+  {
+   "href": "https://simbora.net/eventos/306/ed-sheeran-loop-tour-2026",
+   "txt": "Ed Sheeran Loop Tour 2026\n Sábado, 5 de Dezembro - Nubank Parque, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/333/primavera-sound-2026",
+   "txt": "Primavera Sound 2026\n Sábado, 5 de Dezembro - Autódromo de Interlagos, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/4384/show-do-belo-no-arena",
+   "txt": "Show do Belo no Arena +\n Sexta, 11 de Dezembro - Arena +, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/1497/ivete-clareou-campinas",
+   "txt": "Ivete Clareou - Campinas\n Sábado, 12 de Dezembro - Fazenda Santa Margarida, Campinas"
+  },
+  {
+   "href": "https://simbora.net/eventos/1126/rionegro-e-solimoes-em-nazare-paulista",
+   "txt": "4 DEZ \n Rionegro e Solimões em Nazaré Paulista\n Boteco do Porto Valente - Nazaré Paulista Rionegro & Solimões Sexta, 4 de Dezembro \n Rionegr"
+  },
+  {
+   "href": "https://simbora.net/eventos/3001/ebony-2zdinizz-em-campinas",
+   "txt": "4 DEZ \n Ebony & 2ZDinizz em Campinas\n Multi Arena - Campinas 2ZDinizz, Ebony Sexta, 4 de Dezembro \n Ebony & 2ZDinizz em Campinas\n Multi Aren"
+  },
+  {
+   "href": "https://simbora.net/eventos/3278/bruno-sutter-executa-iron-maiden-comemorando-50-anos-da-banda",
+   "txt": "4 DEZ \n Bruno Sutter Executa Iron Maiden! Comemorando 50 Anos da Banda\n Carioca Club Pinheiros - São Paulo Bruno Sutter Sexta, 4 de Dezembro"
+  },
+  {
+   "href": "https://simbora.net/eventos/3411/classicos-do-forro-limao-com-mel-magnificos-e-mastruz-com-leite",
+   "txt": "4 DEZ \n Clássicos do Forró, Limão com Mel, Magníficos e Mastruz com Leite\n CTN - Centro de Tradições Nordestinas - São Paulo Limão Com Mel, "
+  },
+  {
+   "href": "https://simbora.net/eventos/3576/fresno-sinfonia26",
+   "txt": "4 DEZ \n Fresno – Sinfonia&#x27;26\n Vibra São Paulo - São Paulo Fresno Sexta, 4 de Dezembro \n Fresno – Sinfonia&#x27;26\n Vibra São Paulo - Sã"
+  },
+  {
+   "href": "https://simbora.net/eventos/3858/matogrosso-mathias-celebram-50-anos-de-historia-com-a-turne-pedaco-de-vida",
+   "txt": "4 DEZ \n Matogrosso & Mathias celebram 50 anos de história com a turnê ...“Pedaço de Vida”\n Clube Recreativo União Sorocaba - Sorocaba Matogr"
+  },
+  {
+   "href": "https://simbora.net/eventos/3961/turma-do-pagode-gica-no-monarca-bar",
+   "txt": "4 DEZ \n Turma do Pagode + Gica no Monarca Bar\n Monarca Bar - São Paulo Turma do Pagode Sexta, 4 de Dezembro \n Turma do Pagode + Gica no Mona"
+  },
+  {
+   "href": "https://simbora.net/eventos/4046/jon-secada-marina-elali-sao-jose-do-rio-preto",
+   "txt": "4 DEZ \n Jon Secada & Marina Elali | São José do Rio Preto\n Centro Regional de Eventos - São José do Rio Preto Jon Secada, Marina Elali Sexta"
+  },
+  {
+   "href": "https://simbora.net/eventos/4137/haras-360",
+   "txt": "4 DEZ \n Haras 360°\n Rancho Boipec - Franca Fred & Fabrício Sexta, 4 de Dezembro \n Haras 360°\n Rancho Boipec - Franca Fred & Fabrício"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "ver todos os eventos"
+  },
+  {
+   "href": "https://simbora.net/locais/6/nubank-parque",
+   "txt": "Nubank Parque São Paulo · 24 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/7/espaco-unimed",
+   "txt": "Espaço Unimed São Paulo · 20 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/15/cine-joia",
+   "txt": "Cine Joia São Paulo · 12 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/28/bar-templo",
+   "txt": "Bar Templo São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/734/sambodromo-do-anhembi",
+   "txt": "Sambódromo do Anhembi São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "todos os locais"
+  },
+  {
+   "href": "https://simbora.net/locais/6/nubank-parque",
+   "txt": "Nubank Parque São Paulo · 24 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/7/espaco-unimed",
+   "txt": "Espaço Unimed São Paulo · 20 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/15/cine-joia",
+   "txt": "Cine Joia São Paulo · 12 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/28/bar-templo",
+   "txt": "Bar Templo São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/734/sambodromo-do-anhembi",
+   "txt": "Sambódromo do Anhembi São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "todos os locais"
+  },
+  {
+   "href": "https://simbora.net/artistas/4166/belo",
+   "txt": "Belo"
+  },
+  {
+   "href": "https://simbora.net/artistas/26/sorriso-maroto",
+   "txt": "Sorriso Maroto"
+  },
+  {
+   "href": "https://simbora.net/artistas/69/pericles",
+   "txt": "Péricles"
+  },
+  {
+   "href": "https://simbora.net/artistas/176/pitty",
+   "txt": "Pitty"
+  },
+  {
+   "href": "https://simbora.net/artistas/5079/sandy-e-junior",
+   "txt": "Sandy e Junior"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "ver todos os artistas"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "saiba mais"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "totalmente grátis"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=mpb",
+   "txt": "mpb"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=samba",
+   "txt": "samba"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pop",
+   "txt": "pop"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pagode",
+   "txt": "pagode"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rock",
+   "txt": "rock"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=sertanejo",
+   "txt": "sertanejo"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rap",
+   "txt": "rap"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=forro",
+   "txt": "forro"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=trap",
+   "txt": "trap"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/entrar",
+   "txt": "entrar"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/favoritos",
+   "txt": "favoritos"
+  },
+  {
+   "href": "https://simbora.net/sobre",
+   "txt": "sobre o simbora"
+  },
+  {
+   "href": "https://simbora.net/termos",
+   "txt": "termos de uso"
+  },
+  {
+   "href": "https://simbora.net/privacidade",
+   "txt": "política de privacidade"
+  },
+  {
+   "href": "https://simbora.net/denunciar",
+   "txt": "denunciar conteúdo"
+  }
+ ],
+ "filhos": []
+}
