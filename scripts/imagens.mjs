@@ -47,19 +47,23 @@ const achar = (h, base) => {
 const dados = JSON.parse(await readFile(ARQ, "utf8"));
 let novas = 0;
 // páginas que listam vários eventos (calendários, programação do mês) não dizem qual imagem é de qual evento
-const porUrl = {};
-for (const e of dados.eventos) porUrl[e.url] = (porUrl[e.url] || 0) + 1;
+// (a não ser que todos sejam o mesmo evento em datas diferentes, como uma temporada de ensaios).
+const chave = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
+const titulosPorUrl = {};
+for (const e of dados.eventos) (titulosPorUrl[e.url] ||= new Set()).add(chave(e.titulo));
+const cache = {};
 for (const e of dados.eventos) {
-  if (porUrl[e.url] > 1) { if (refazer) delete e.imagem; continue; }
+  if (titulosPorUrl[e.url].size > 1) { if (refazer) delete e.imagem; continue; }
   if (e.imagem && !refazer) continue;
-  const p = await html(e.url);
-  const img = p && achar(p.txt, p.final);
+  if (!(e.url in cache)) { const p = await html(e.url); cache[e.url] = p && achar(p.txt, p.final); }
+  const img = cache[e.url];
   if (img) { e.imagem = img; novas++; }
 }
-// descarta imagem genérica (a mesma em 3+ eventos de páginas diferentes)
+// descarta imagem genérica: a mesma em 3+ eventos de títulos diferentes (logotipo do site).
+// Uma série (ex.: Caminhada Salvador Negra, um link por sábado) pode repetir o mesmo banner.
 const conta = {};
-for (const e of dados.eventos) if (e.imagem) conta[e.imagem] = (conta[e.imagem] || 0) + 1;
-for (const e of dados.eventos) if (e.imagem && conta[e.imagem] >= 3) delete e.imagem;
+for (const e of dados.eventos) if (e.imagem) (conta[e.imagem] ||= new Set()).add(chave(e.titulo));
+for (const e of dados.eventos) if (e.imagem && conta[e.imagem].size >= 3) delete e.imagem;
 
 await writeFile(ARQ, JSON.stringify(dados, null, 1) + "\n");
 console.log(`Imagens novas: ${novas}. Eventos com imagem: ${dados.eventos.filter((e) => e.imagem).length}/${dados.eventos.length}.`);
