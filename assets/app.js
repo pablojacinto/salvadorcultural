@@ -84,6 +84,7 @@
             <button type="button" class="mini" data-ics="${esc(e.id)}" aria-label="Adicionar ${esc(e.titulo)} ao calendário">+ Calendário</button>
           </div>
           <p class="origem" style="margin:0">${icoOk}<span>Fonte: <a href="${esc(e.fonte_url)}" target="_blank" rel="noopener">${esc(e.fonte_nome)}</a> · verificado em ${esc(dataVerif(e.verificado_em))}</span></p>
+          ${e.imagem && e.imagem_credito ? `<p class="origem credito" style="margin:0"><span>${esc(e.imagem_credito)}</span></p>` : ""}
         </div>
       </div>
     </article>`;
