@@ -1,0 +1,302 @@
+{
+ "eventos": [
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-baluarte/3527985",
+   "nome": "Reveillon Baluarte",
+   "inicio": "2026-12-31 22:00:00",
+   "fim": "2027-01-01 04:00:00",
+   "local": "Chácara Baluarte",
+   "complemento": "",
+   "endereco": "Ladeira do Baluarte",
+   "bairro": "Santo antonio",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6a71f35d92a6e.png",
+   "descricao": "Réveillon Baluarte 2027: uma virada inesquecível no coração do Santo Antônio Além do CarmoNo dia 31 de dezembro, a partir das 22h, a Chácara Baluarte, um dos espaços mais charmosos e exclusivos de Salvador, recebe o Réveillon Baluarte 2027. Localizada no histórico bairro do Santo Antônio Além do Carmo, a casa oferece uma vista privilegiada da Baía de Todos-os-Santos e o cenário perfeito para celebrar a chegada do novo ano.A noite será embalada por Alinne Rosa, Bailinho de Quinta e Cortejo Afro, reunindo música, energia e a essência da cultura baiana em uma experiência única.O evento contará com Open Bar Premium, com cerveja, refrigerante, água, vodka, whisky 12 anos, gin importado e água tônica, garantindo conforto e uma celebração à altura da ocasião.Ingressos à venda pela Sympla."
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/run-t-festival-de-wellness/3570428",
+   "nome": "RUN'T FESTIVAL DE WELLNESS",
+   "inicio": "2026-12-12 06:00:00",
+   "fim": "2026-12-12 14:00:00",
+   "local": "Centro de Convenções Salvador",
+   "complemento": "",
+   "endereco": "Avenida Octávio Mangabeira, 5.490",
+   "bairro": "",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 20,
+    "name": "esportes",
+    "description": "Esportes",
+    "vertical": "ESPORTIVO",
+    "slug": "esportes"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6afb61eea3b5f.jpg",
+   "descricao": "RUN'T FESTIVAL DE WELLNESS12 de dezembro de 2026 | 6h às 14h | Centro de Convenções SalvadorUm festival que reúne corrida, +9 esportes, DJs, talks, recovery, The Market, gastronomia e muito mais. Tudo em um só lugar, do seu jeito e no seu ritmo.AFTER COM OPEN BAR DE CERVEJA PETRA ULTRA INCLUSO!MAPA DO EVENTO &nbsp; O QUE ESTÁ INCLUSO NO SEU INGRESSO Um ingresso único para aproveitar tudo o que a RUN’T tem a oferecer! AFTER&nbsp;COM OPEN BAR DE CERVEJA PETRA ULTRA INCLUSO!Corrida: circuito de 2,5 km com percursos de 2,5 km | 5 km | 7,5 km | 10 km. Você escolhe quantas voltas quer completar durante os 60 minutos da sua bateria, no seu ritmo. Kit do atleta: incluso no ingresso.Café da manhã&nbsp;com nossos parceiros (2 horas de duração). Aulões coletivos: Lapa Team (Funcional), Zeka Ramos (Mobilidade), Wesley Hayka (Ritbox) e Milla Monteiro (Yoga). Estúdios de Experiências: Yoga + Sound Healing by Vidya, HYROX Training by Alcateia, Funcional by Abitah e Flow Education. Participação mediante reserva e disponibilidade de vagas. Talks: bate-papos com nomes que estão movimentando o universo do wellness. DJs: música do primeiro ao último minuto. Área de Recovery: um espaço para desacelerar"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ciranda-da-vida/3666139",
+   "nome": "CIRANDA DA VIDA",
+   "inicio": "2026-12-10 19:00:00",
+   "fim": "2026-12-13 12:00:00",
+   "local": "Teatro Hora da Criança",
+   "complemento": "",
+   "endereco": "Avenida Juracy Magalhães Júnior, S/N",
+   "bairro": "Rio Vermelho",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 32,
+    "name": "teatro-stand-up-e-danca",
+    "description": "Teatro, stand up e dança",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "teatro-stand-up-e-danca"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b06c86b223a9.jpg",
+   "descricao": "Hora da Criança apresenta “Ciranda da Vida”, espetáculo que celebra o Natal e a cultura popular brasileiraCom cerca de 200 crianças em cena, montagem valoriza as tradições populares, a identidade brasileira e a arte-educação, em quatro apresentações no mês de dezembro, em Salvador.O Natal ganha cores, ritmos e expressões da cultura popular brasileira no espetáculo “Ciranda da Vida”, que a Hora da Criança apresenta nos dias 10, 11, 12 e 13 de dezembro de 2026, em seu teatro, no Rio Vermelho, em Salvador.Reunindo cerca de 200 crianças atendidas pela instituição, o espetáculo propõe um encontro entre a narrativa do nascimento de Jesus e as manifestações culturais que atravessam gerações, trazendo para o palco a riqueza do reisado, da burrinha, das cantigas, das danças e dos personagens que integram a memória e a identidade do povo brasileiro.A montagem reúne música, dança, teatro, canto coral e artes visuais, linguagens que integram o trabalho de arte-educação desenvolvido pela instituição. A proposta é contar, com poesia, ludicidade e encantamento, uma história sobre o nascimento de Jesus, mas também sobre a esperança, a renovação da vida e a importância de preservar as nossas raízes"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ensaios-de-tatau/3662122",
+   "nome": "ENSAIOS DE TATAU",
+   "inicio": "2026-12-18 20:00:00",
+   "fim": "2026-12-19 00:30:00",
+   "local": "Casa Rosa Salvador",
+   "complemento": "",
+   "endereco": "Praça Colombo, 106",
+   "bairro": "Rio Vermelho",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b00b5d8a4da8.png",
+   "descricao": "Ensaios de Tatau vão agitar o Rio Vermelho a partir de 18 de dezembro&nbsp;O verão de Salvador ganha ainda mais ritmo, cor e energia com a chegada dos Ensaios de Tatau. A temporada começa no dia 18 de dezembro, sexta-feira, a partir das 20 horas, na Casa Rosa, no bairro do Rio Vermelho, um dos pontos mais pulsantes e boêmios da capital baiana.&nbsp;Em clima de celebração, o anfitrião apresenta show completo, reunindo sucessos que marcaram gerações e embalaram multidões, além de novidades preparadas especialmente para a estação mais quente do ano. A noite contará ainda com show de abertura da cantora Jéssica Montez e participações especiais, prometendo encontros musicais cheios de surpresas.&nbsp;O projeto dos ensaios chega em sintonia com o verão de Salvador, período em que a cidade se transforma em um grande palco, recebendo turistas de todo o Brasil e do mundo, atraídos pela mistura única de música, sol, mar e festa que só a Bahia sabe oferecer.&nbsp;“O verão é o nosso estado de espírito. É quando Salvador vibra diferente, quando a música encontra as pessoas com mais intensidade. Esses ensaios são um convite para celebrar a vida, a alegria e a nossa história. Vamos começar o ano "
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/roda-de-samba-do-grupo-botequim-ultima-do-ano/3664291",
+   "nome": "Roda de Samba do Grupo Botequim - Última do ano!",
+   "inicio": "2026-12-11 21:00:00",
+   "fim": "2026-12-12 00:30:00",
+   "local": "Pátio da Igreja do Santo Antônio Além do Carmo",
+   "complemento": "",
+   "endereco": "Largo de Santo Antônio Além do Carmo, 6",
+   "bairro": "Santo Antônio Além do Carmo",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b04a21479b20.jpg",
+   "descricao": "A ÚLTIMA DO ANO NO PÁTIO DA IGREJA!Dia 11/12 (sexta-feira), o Grupo Botequim realiza a sua 12ª edição de 2026, marcando o encerramento de mais um ano de encontros mensais de muito samba e celebração da nossa cultura!E vai ser daquele jeitão que só dezembro tem: calor de quase verão e aquele pique de fim de ano que reúne celebração e reencontro.&nbsp;Vai ser uma edição super especial, que promete uma noite muito potente para fechar esse ciclo anual. Divulgaremos em breve os convidados especiais!Convoque sua turma, prepara o coração e vem fazer parte dessa última roda do ano. Vamos fechar 2026 com chave de ouro, com samba da melhor qualidade!Quem ainda não conhece, vai chegar em grande estilo em um dos meses mais intensos! Depois que vem uma vez, a chance de virar parte da família é grande!Esperamos vocês com os pés descansados, hein?Serviço:O que: Roda de Samba do Grupo BotequimOnde: Pátio da Igreja do Santo Antônio Além do CarmoQuando: 11/12 (sexta-feira)Horário: 21hQuanto: R$20 (1º lote)R$30 (2º lote)R$40 (3º lote)R$50 (4º lote)R$60 (5º lote)"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-da-baia-2027/3521775",
+   "nome": "Réveillon da Baía 2027",
+   "inicio": "2026-12-31 22:00:00",
+   "fim": "2027-01-01 06:00:00",
+   "local": "Igreja Santo Antônio da Barra",
+   "complemento": "",
+   "endereco": "Praça Santo Antônio da Barra, 1",
+   "bairro": "Barra",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6aca6e35bc835.jpg",
+   "descricao": "O Réveillon da Baía chega à sua 26ª edição para celebrar a chegada de 2027 em uma noite marcada por muita celebração, boas vibrações e energia lá em cima!Realizada em um dos cenários mais encantadores de Salvador, na Igreja Santo Antônio da Barra, a festa conquistou, ao longo dos anos, o reconhecimento e a fidelidade do público, tornando-se uma das celebrações de Ano Novo mais tradicionais e aguardadas da cidade.Com uma infraestrutura completa, serviços de qualidade e uma programação artística especial, o evento se destaca pela experiência All Inclusive, que reúne conforto, entretenimento e gastronomia em um dos cartões-postais mais marcantes da Barra.O cenário que dá nome à festa fica de frente para a Baía de Todos os Santos, nos jardins da Igreja Santo Antônio da Barra. Com uma estrutura ao ar livre e uma vista privilegiada para o mar, o espaço proporciona uma experiência única, conectando o público à natureza e à beleza do lugar.Para tornar a experiência ainda mais completa, o Réveillon da Baía conta com diferentes ambientes e serviços, como salão com mesas e cadeiras, palco e pista de dança, área de buffet, mirante da igreja com petiscos, Espaço Kids com brincantes e enfermaria"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-alerta-praia-2027/3599370",
+   "nome": "RÉVEILLON ALERTA PRAIA 2027",
+   "inicio": "2026-12-31 21:00:00",
+   "fim": "2027-01-01 04:00:00",
+   "local": "ALERTA PRAIA BAR",
+   "complemento": "LOJA 17",
+   "endereco": "Rua Aristídes Milton, 516",
+   "bairro": "Itapuã",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6ad76a7d4a66b.png",
+   "descricao": " RÉVEILLON 2027 – ALERTA PRAIA CAMAROTE – OPEN BAR PREMIUM:Uma experiência premium para quem quer celebrar a chegada de 2027 com mais conforto, exclusividade e serviço! Whisky 12 anos, gin, vodka e energético;Cervejas heineken e amstel; Refrigerantes, água com e sem gás; Vista para o palco principal e para o palco alternativo; Banheiros climatizados; Serviço de garçom; Acesso ao Gramado. GRAMADO – OPEN BARUma experiência à beira-mar, com localização privilegiada para curtir os shows e brindar a chegada do novo ano! Cerveja amstel; Refrigerantes, água com e sem gás; Vista privilegiada para o palco principal e para o palco alternativo; Formato pista, com espaço de descanso para maior conforto. PRAIA – OPEN BARA experiência pé na areia para quem quer começar 2027 de frente para o mar, com música, open bar e toda a energia do Réveillon Alerta Praia! Cerveja amstel; Refrigerantes, água com e sem gás; Vista para o palco principal. ACOMODAÇÃO NOS ESPAÇOS COM MESA E CADEIRA:Mesas com 4 cadeiras, de uso compartilhado.Cada ingresso individual dá direito a 1 (um) assento, não garantindo mesa exclusiva.Ocupação dos lugares por ordem de chegada.É permitido trazer espumante, taças em acrílico e "
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/bahia-acena-apresenta-maglore-ronei-jorge-e-os-ladroes-de-bicicleta/3678904",
+   "nome": "bahia ACENA apresenta: Maglore & Ronei Jorge e Os Ladrões de Bicicleta",
+   "inicio": "2027-01-17 15:00:00",
+   "fim": "2027-01-17 22:00:00",
+   "local": "Praça das Artes",
+   "complemento": "Pelourinho",
+   "endereco": "Beco do Porvir, 4",
+   "bairro": "Centro Historico",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b181f1a2173d.jpg",
+   "descricao": "Maglore e Ronei Jorge e Os Ladrões de Bicicleta se encontram após 13 anosReencontro marca o lançamento do selo “bahia ACENA”, que também aposta em novas bandas do circuito independente baianoUm encontro de titãs.&nbsp;Mais do que isso, um encontro de amigos, de referências e de gerações! As bandas baianas Maglore e Ronei Jorge e Os Ladrões de Bicicleta se apresentam juntas após 13 anos desde a primeira e última vez, em 2013, quando estrearam o projeto que deu origem à Mídia Massa Produções: o InsPire Music. No dia 17 de janeiro de 2027, fãs das bandas e da música baiana vão testemunhar este encontro, que traz também a banda conquistense cajupitanga, na Praça das Artes, em pleno verão de Salvador, e tudo isso ganha ares de celebração!&nbsp;Desde o início, a Mídia Massa está sempre realizando shows da banda Maglore em Salvador e, após reunir Ronei Jorge com Os Ladrões de Bicicleta, resgatando a banda icônica do pop-rock baiano nos anos 2000, que havia encerrado as atividades em 2010, vem realizando os últimos reencontros entre Ronei Jorge (voz e guitarra), Edson Rosa (guitarra e vocal), Sergio Kopinski (baixo e vocal) e Mauricio Pedrão (bateria). Agora elas estarão juntas no bahia AC"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/12-26-galeria-mercado-de-08-12-a-13-12/3676687",
+   "nome": "12_26 | Galeria Mercado - De 08_12 à 13_12",
+   "inicio": "2026-12-08 12:00:00",
+   "fim": "2026-12-13 14:00:00",
+   "local": "Subsolo do Mercado Modelo",
+   "complemento": "",
+   "endereco": "Praça Visconde de Cayru, s/n",
+   "bairro": "Comercio",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 31,
+    "name": "sociedade-e-cultura",
+    "description": "Sociedade e cultura",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "sociedade-e-cultura"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6997191772fe9.jpg",
+   "descricao": "A Galeria Mercado, situada no subsolo do Mercado Modelo, é dedicada à preservação da história do edifício que é tombado pelo Iphan. O espaço reúne obras de Rubem Valentim, Mario Cravo Jr. e Vinícius S.A., três artistas soteropolitanos de diferentes gerações.A galeria de arte também foi pensada como um espaço para a preservação da história de personagens de grande importância para trajetória do Mercado Modelo, como Camafeu de Oxóssi, Mãe Menininha do Gantois, Mãe Senhora, Mestre Caiçara, entre outros, homenageados por meio de um acervo fotográfico composto por obras de artistas como Amanda Tropicana, Arlete Soares, entre outros, além de parte de registros históricos do Arquivo Público de Salvador.Horário de funcionamento:De terça a sábado: Sessões a partir das 9h às 16h45. (Última entrada até às 16h00)Domingos e feriados: Sessões a partir 10h às 13h45. (Última entrada até às 13h00)Venda de Ingresso na bilheteria da Casa das Histórias de Salvador:&nbsp;De terça a sábado: 9h&nbsp;às 16hDomingos e feriados:&nbsp; 10h&nbsp;às 13hOs ingressos são vendidos por sessão com a duração de visita de 45 min, por tanto a entrada só será liberada no&nbsp;horário inicial da sessão.&nbsp;Valor do In"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/jantar-de-natal-hotel-deville-prime-salvador-2026/3635031",
+   "nome": "Jantar de Natal - Hotel Deville Prime Salvador 2026",
+   "inicio": "2026-12-24 19:30:00",
+   "fim": "2026-12-24 22:30:00",
+   "local": "Hotel Deville Prime Salvador",
+   "complemento": "",
+   "endereco": "Rua Passárgada, 0",
+   "bairro": "Itapuã",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 22,
+    "name": "gastronomia-comidas-e-bebidas",
+    "description": "Gastronomia, comidas e bebidas",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "gastronomia-comidas-e-bebidas"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6ae1e1360aba9.jpg",
+   "descricao": "Celebre o Natal com a família e amigos na Ceia de Natal do Deville Prime Salvador!Um evento inesquecível que reúne música e um delicioso buffet completo, preparado com todo o cuidado e sabor que marcam a essência Deville.Cardápio Especial:Entradas&nbsp;Quiche de bacalhau&nbsp;Bruschetta de cordeiro com pesto de hortelã&nbsp;Blini de aipim com tartar de atum&nbsp;Queijos e frios especiais&nbsp;Brie&nbsp;Parmesao&nbsp;Grana padano&nbsp;Gouda&nbsp;Gorgonzola&nbsp;Parma&nbsp;LomboSalame italiano&nbsp;Copa&nbsp;Pastas e pães&nbsp;Sushi, Sashimi, Ceviche&nbsp;Mix folhas com figos grelhados, presunto de Parma e lascas de queijo coalho&nbsp;Rúcula com castanhas de caju e lâminas de amêndoas&nbsp;Tomate ao pesto&nbsp;Tomates cerejas coloridos&nbsp;Salpicão Defumado de Peru com chips de batata roxa&nbsp;Bifum com pepinos ao molho su&nbsp;Salada Waldorf&nbsp;Tartare de pepino com hortelã, coalhada seca com azeite trufado e sementes de romã&nbsp;Repolho com gengibre agridoce&nbsp;Maionese de cenoura com ovos de codorna&nbsp;Beterraba com ervas finas e flor de sal&nbsp;Batatas com mostarda&nbsp;Tabule de Quinoa&nbsp;Salada de Grão-de-bico com lascas de bacalhau confitado&nbsp;Estação de massas "
+  }
+ ],
+ "bileto": [
+  {
+   "url": "https://bileto.sympla.com.br/event/128831",
+   "txt": "Festival de Verão de Salvador 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128560",
+   "txt": "Cartões BB Visa | Festival de Verão 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131424",
+   "txt": "Margareth Menezes: Maga Convida 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/126867",
+   "txt": "MARIA RITA: REDESCOBRIR VOL.2"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128968",
+   "txt": "Sarau Du Brown | 13 DEZ"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/115825",
+   "txt": "Visita ao Museu da Misericórdia"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131307",
+   "txt": "Sarau Du Brown | 10 JAN"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130445",
+   "txt": "Natal das Estrelas"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130856",
+   "txt": "Ensaios da Timbalada no Guetho Square | 03/01"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130559",
+   "txt": "O CÉU DA LÍNGUA COM GREGÓRIO DUVIVIER"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130692",
+   "txt": "Assucena e Catto"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/129609",
+   "txt": "STAND UP COM WÊLSON NUNES"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/127100",
+   "txt": "STAND UP DE RODRIGO MARQUES"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/129751",
+   "txt": "O Mágico de Oz: na Terra do Mandacaru"
+  }
+ ]
+}

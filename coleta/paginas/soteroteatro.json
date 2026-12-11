@@ -1,0 +1,42 @@
+{
+ "id": "soteroteatro",
+ "url": "https://soteroteatro.com.br/",
+ "final": "https://soteroteatro.com.br/",
+ "texto": "Agenda Cultural de Salvador | SoteroTeatro \n Pular para o conteúdo Programação \n Agenda Cultural de Salvador: espetáculos em cartaz\n Próximas sessões \n Uma Mulher Vestida de Sol\n Teatro Martim Gonçalves 11 de dez., 19:00 Livre \n Espetáculo de formatura em interpretação teatral da Escola de Teatro da UFBA, criado a partir da obra de Ariano Suassuna. \n Ver detalhes \n Teatro em Salvador? Tem pra todo gosto!\n Idealização e Realização\n © 2026 SoteroTeatro Feito em Salvador",
+ "jsonld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"SoteroTeatro\",\"alternateName\":\"Sotero Teatro\",\"url\":\"https://soteroteatro.com.br\",\"description\":\"Descubra espetáculos, peças, dança, circo e performances em cartaz em Salvador e na Bahia. Programação cultural completa, ingressos e informações.\",\"image\":\"https://soteroteatro.com.br/og-image.png\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://soteroteatro.com.br/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}"
+ ],
+ "links": [
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": ""
+  },
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": "Programação"
+  },
+  {
+   "href": "https://soteroteatro.com.br/evento/a9c63904-304b-4221-9809-340343fef701",
+   "txt": "Ver detalhes"
+  },
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": ""
+  },
+  {
+   "href": "https://www.instagram.com/soteroteatro",
+   "txt": ""
+  }
+ ],
+ "filhos": [
+  {
+   "url": "https://soteroteatro.com.br/evento/a9c63904-304b-4221-9809-340343fef701",
+   "texto": "Uma Mulher Vestida de Sol | SoteroTeatro \n Pular para o conteúdo Programação \n Voltar \n Livre Teatro \n Uma Mulher Vestida de Sol\n 11 de dezembro\n sexta-feira às 19:00\n Teatro Martim Gonçalves Rua Araújo Pinho, 292 - Canela - Salvador\n Compartilhar \n Sobre o espetáculo\n Espetáculo de formatura em interpretação teatral da Escola de Teatro da UFBA, criado a partir da obra de Ariano Suassuna. \n Ficha Técnica\n Direção Elisa Mendes \n Texto Ariano Suassuna \n Todas as datas\n qui., 3 de dez., 19:00 encerrado \n sex., 4 de dez., 19:00 encerrado \n sáb., 5 de dez., 19:00 encerrado \n dom., 6 de dez., 19:00 encerrado \n qui., 10 de dez., 19:00 encerrado \n sex., 11 de dez., 19:00 \n sáb., 12 de dez., 19:00 \n dom., 13 de dez., 19:00 \n Local\n Teatro Martim Gonçalves\n Rua Araújo Pinho, 292 - Canela\n Salvador , BA\n Ver no mapa (abre em nova aba) \n Ingressos\n Gratuito\n Venda física: Ingressos distribuídos 1h antes da sessão na bilheteria do teatro\n Teatro em Salvador? Tem pra todo gosto!\n Idealização e Realização\n © 2026 SoteroTeatro Feito em Salvador",
+   "jsonld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"SoteroTeatro\",\"alternateName\":\"Sotero Teatro\",\"url\":\"https://soteroteatro.com.br\",\"description\":\"Descubra espetáculos, peças, dança, circo e performances em cartaz em Salvador e na Bahia. Programação cultural completa, ingressos e informações.\",\"image\":\"https://soteroteatro.com.br/og-image.png\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://soteroteatro.com.br/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"TheaterEvent\",\"name\":\"Uma Mulher Vestida de Sol\",\"description\":\"Espetáculo de formatura em interpretação teatral da Escola de Teatro da UFBA, criado a partir da obra de Ariano Suassuna. \",\"startDate\":\"2026-12-11T22:00:00.000Z\",\"endDate\":\"2026-12-13T22:00:00.000Z\",\"eventStatus\":\"https://schema.org/EventScheduled\",\"eventAttendanceMode\":\"https://schema.org/OfflineEventAttendanceMode\",\"location\":{\"@type\":\"Place\",\"name\":\"Teatro Martim Gonçalves\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Rua Araújo Pinho, 292 - Canela\",\"addressLocality\":\"Salvador\",\"addressRegion\":\"BA\",\"addressCountry\":\"BR\"}},\"image\":\"https://cjqrpmkbxcaxebsazlvb.supabase.co/storage/v1/object/public/event-image/1796057099298.jpeg\",\"url\":\"https://soteroteatro.com.br/evento/a9c63904-304b-4221-9809-340343fef701\",\"inLanguage\":\"pt-BR\",\"typicalAgeRange\":\"Livre\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://soteroteatro.com.br/evento/a9c63904-304b-4221-9809-340343fef701\",\"price\":0,\"priceCurrency\":\"BRL\",\"availability\":\"https://schema.org/InStock\",\"validFrom\":\"2026-12-11T02:52:45.825Z\"}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Início\",\"item\":\"https://soteroteatro.com.br\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Teatro Martim Gonçalves\",\"item\":\"https://soteroteatro.com.br/teatro/teatro-martim-goncalves\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Uma Mulher Vestida de Sol\",\"item\":\"https://soteroteatro.com.br/evento/a9c63904-304b-4221-9809-340343fef701\"}]}"
+   ]
+  }
+ ]
+}

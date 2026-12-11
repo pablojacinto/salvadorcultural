@@ -1,0 +1,280 @@
+{
+ "id": "simbora",
+ "url": "https://simbora.net/",
+ "final": "https://simbora.net/",
+ "texto": "Simbora - descubra eventos, shows e festivais na sua cidade. eventos artistas locais sua agenda \n buscar por artista, gênero, local... \n São Paulo entrar/cadastrar \n Nunca perca um show\ndo seu artista favorito \n 428 shows confirmados nos próximos dias em São Paulo . \n Descubra com a gente e simbora.\n mpb samba pop pagode rock sertanejo \n Show do Belo no Arena +\n Sexta, 11 de Dezembro - Arena +, São Paulo\n Ivete Clareou - Campinas\n Sábado, 12 de Dezembro - Fazenda Santa Margarida, Campinas\n Buteco São Paulo 2026\n Sábado, 12 de Dezembro - Estádio do MorumBIS, São Paulo\n Mari Fernandez\n Sábado, 19 de Dezembro - Brasas SP, São Paulo\n próximos eventos em São Paulo \n 11 DEZ \n Criolo\n SESC Pompeia - São Paulo Criolo Sexta, 11 de Dezembro \n Criolo\n SESC Pompeia - São Paulo Criolo \n 11 DEZ \n Raça Negra\n Vibra São Paulo - São Paulo Raça Negra Sexta, 11 de Dezembro \n Raça Negra\n Vibra São Paulo - São Paulo Raça Negra \n 11 DEZ \n Fábio Jr.\n Juventus Live Hall - São Paulo Fábio Jr. Sexta, 11 de Dezembro \n Fábio Jr.\n Juventus Live Hall - São Paulo Fábio Jr. \n 11 DEZ \n Festa do Branco com Joelma\n CTN - Centro de Tradições Nordestinas - São Paulo Joelma Sexta, 11 de Dezembro \n Festa do Branco com Joelma\n CTN - Centro de Tradições Nordestinas - São Paulo Joelma \n 11 DEZ \n Nando Reis em Campinas\n Multi Arena - Campinas Nando Reis Sexta, 11 de Dezembro \n Nando Reis em Campinas\n Multi Arena - Campinas Nando Reis \n 11 DEZ \n Pixote - Palco Principal no Musta Gastro Beach Itaquera\n Musta Gastro Beach - São Paulo Pixote Sexta, 11 de Dezembro \n Pixote - Palco Principal no Musta Gastro Beach Itaquera\n Musta Gastro Beach - São Paulo Pixote \n 11 DEZ \n Sidney Magal - Me Chama Que Eu Vou!\n Teatro Bradesco - São Paulo Sidney Magal Sexta, 11 de Dezembro \n Sidney Magal - Me Chama Que Eu Vou!\n Teatro Bradesco - São Paulo Sidney Magal \n 11 DEZ \n Mato Seco No Cine Joia\n Cine Joia - São Paulo Mato Seco Sexta, 11 de Dezembro \n Mato Seco No Cine Joia\n Cine Joia - São Paulo Mato Seco \n 11 DEZ \n Liga Joe\n Fazendinha - Ribeirão Preto Liga Joe Sexta, 11 de Dezembro \n Liga Joe\n Fazendinha - Ribeirão Preto Liga Joe \n ver todos os eventos \n locais mais populares\n Nubank Parque São Paulo · 27 shows Espaço Unimed São Paulo · 21 shows Blue Note São Paulo São Paulo · 14 shows Casa Natura Musical São Paulo · 13 shows Sambódromo do Anhembi São Paulo · 11 shows \n todos os locais \n locais mais populares\n Nubank Parque São Paulo · 27 shows Espaço Unimed São Paulo · 21 shows Blue Note São Paulo São Paulo · 14 shows Casa Natura Musical São Paulo · 13 shows Sambódromo do Anhembi São Paulo · 11 shows \n todos os locais \n artistas em destaque \n Sandy e Junior\n Belo\n Sorriso Maroto\n Péricles\n Pitty\n ver todos os artistas \n para produtores, artistas e bandas\n a melhor forma de divulgar sua agenda de shows \n Painel Administrativo\n Link Personalizado\n Página com todas as informações\n Responsivo e moderno\n saiba mais totalmente grátis \n gêneros musicais populares \n mpb samba pop pagode rock sertanejo rap forro trap \n eventos artistas locais entrar menu eventos artistas locais favoritos \n sobre sobre o simbora \n termos e políticas termos de uso política de privacidade denunciar conteúdo \n Simbora ® 2026 — Todos os direitos reservados",
+ "jsonld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Simbora\",\"url\":\"https://simbora.net\"}"
+ ],
+ "links": [
+  {
+   "href": "https://simbora.net/",
+   "txt": ""
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "sua agenda"
+  },
+  {
+   "href": "https://simbora.net/entrar",
+   "txt": "entrar/cadastrar"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=mpb",
+   "txt": "mpb"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=samba",
+   "txt": "samba"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pop",
+   "txt": "pop"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pagode",
+   "txt": "pagode"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rock",
+   "txt": "rock"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=sertanejo",
+   "txt": "sertanejo"
+  },
+  {
+   "href": "https://simbora.net/eventos/4384/show-do-belo-no-arena",
+   "txt": "Show do Belo no Arena +\n Sexta, 11 de Dezembro - Arena +, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/1497/ivete-clareou-campinas",
+   "txt": "Ivete Clareou - Campinas\n Sábado, 12 de Dezembro - Fazenda Santa Margarida, Campinas"
+  },
+  {
+   "href": "https://simbora.net/eventos/2897/buteco-sao-paulo-2026",
+   "txt": "Buteco São Paulo 2026\n Sábado, 12 de Dezembro - Estádio do MorumBIS, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/4608/mari-fernandez",
+   "txt": "Mari Fernandez\n Sábado, 19 de Dezembro - Brasas SP, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/4627/criolo",
+   "txt": "11 DEZ \n Criolo\n SESC Pompeia - São Paulo Criolo Sexta, 11 de Dezembro \n Criolo\n SESC Pompeia - São Paulo Criolo"
+  },
+  {
+   "href": "https://simbora.net/eventos/2661/raca-negra",
+   "txt": "11 DEZ \n Raça Negra\n Vibra São Paulo - São Paulo Raça Negra Sexta, 11 de Dezembro \n Raça Negra\n Vibra São Paulo - São Paulo Raça Negra"
+  },
+  {
+   "href": "https://simbora.net/eventos/2753/fabio-jr",
+   "txt": "11 DEZ \n Fábio Jr.\n Juventus Live Hall - São Paulo Fábio Jr. Sexta, 11 de Dezembro \n Fábio Jr.\n Juventus Live Hall - São Paulo Fábio Jr."
+  },
+  {
+   "href": "https://simbora.net/eventos/2893/festa-do-branco-com-joelma",
+   "txt": "11 DEZ \n Festa do Branco com Joelma\n CTN - Centro de Tradições Nordestinas - São Paulo Joelma Sexta, 11 de Dezembro \n Festa do Branco com Jo"
+  },
+  {
+   "href": "https://simbora.net/eventos/2945/nando-reis-em-campinas",
+   "txt": "11 DEZ \n Nando Reis em Campinas\n Multi Arena - Campinas Nando Reis Sexta, 11 de Dezembro \n Nando Reis em Campinas\n Multi Arena - Campinas Na"
+  },
+  {
+   "href": "https://simbora.net/eventos/3553/pixote-palco-principal-no-musta-gastro-beach-itaquera",
+   "txt": "11 DEZ \n Pixote - Palco Principal no Musta Gastro Beach Itaquera\n Musta Gastro Beach - São Paulo Pixote Sexta, 11 de Dezembro \n Pixote - Pal"
+  },
+  {
+   "href": "https://simbora.net/eventos/3572/sidney-magal-me-chama-que-eu-vou",
+   "txt": "11 DEZ \n Sidney Magal - Me Chama Que Eu Vou!\n Teatro Bradesco - São Paulo Sidney Magal Sexta, 11 de Dezembro \n Sidney Magal - Me Chama Que E"
+  },
+  {
+   "href": "https://simbora.net/eventos/3583/mato-seco-no-cine-joia",
+   "txt": "11 DEZ \n Mato Seco No Cine Joia\n Cine Joia - São Paulo Mato Seco Sexta, 11 de Dezembro \n Mato Seco No Cine Joia\n Cine Joia - São Paulo Mato "
+  },
+  {
+   "href": "https://simbora.net/eventos/3676/liga-joe",
+   "txt": "11 DEZ \n Liga Joe\n Fazendinha - Ribeirão Preto Liga Joe Sexta, 11 de Dezembro \n Liga Joe\n Fazendinha - Ribeirão Preto Liga Joe"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "ver todos os eventos"
+  },
+  {
+   "href": "https://simbora.net/locais/6/nubank-parque",
+   "txt": "Nubank Parque São Paulo · 27 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/7/espaco-unimed",
+   "txt": "Espaço Unimed São Paulo · 21 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/125/blue-note-sao-paulo",
+   "txt": "Blue Note São Paulo São Paulo · 14 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/17/casa-natura-musical",
+   "txt": "Casa Natura Musical São Paulo · 13 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/734/sambodromo-do-anhembi",
+   "txt": "Sambódromo do Anhembi São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "todos os locais"
+  },
+  {
+   "href": "https://simbora.net/locais/6/nubank-parque",
+   "txt": "Nubank Parque São Paulo · 27 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/7/espaco-unimed",
+   "txt": "Espaço Unimed São Paulo · 21 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/125/blue-note-sao-paulo",
+   "txt": "Blue Note São Paulo São Paulo · 14 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/17/casa-natura-musical",
+   "txt": "Casa Natura Musical São Paulo · 13 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/734/sambodromo-do-anhembi",
+   "txt": "Sambódromo do Anhembi São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "todos os locais"
+  },
+  {
+   "href": "https://simbora.net/artistas/5079/sandy-e-junior",
+   "txt": "Sandy e Junior"
+  },
+  {
+   "href": "https://simbora.net/artistas/4166/belo",
+   "txt": "Belo"
+  },
+  {
+   "href": "https://simbora.net/artistas/26/sorriso-maroto",
+   "txt": "Sorriso Maroto"
+  },
+  {
+   "href": "https://simbora.net/artistas/69/pericles",
+   "txt": "Péricles"
+  },
+  {
+   "href": "https://simbora.net/artistas/176/pitty",
+   "txt": "Pitty"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "ver todos os artistas"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "saiba mais"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "totalmente grátis"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=mpb",
+   "txt": "mpb"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=samba",
+   "txt": "samba"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pop",
+   "txt": "pop"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pagode",
+   "txt": "pagode"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rock",
+   "txt": "rock"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=sertanejo",
+   "txt": "sertanejo"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rap",
+   "txt": "rap"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=forro",
+   "txt": "forro"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=trap",
+   "txt": "trap"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/entrar",
+   "txt": "entrar"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/favoritos",
+   "txt": "favoritos"
+  },
+  {
+   "href": "https://simbora.net/sobre",
+   "txt": "sobre o simbora"
+  },
+  {
+   "href": "https://simbora.net/termos",
+   "txt": "termos de uso"
+  },
+  {
+   "href": "https://simbora.net/privacidade",
+   "txt": "política de privacidade"
+  },
+  {
+   "href": "https://simbora.net/denunciar",
+   "txt": "denunciar conteúdo"
+  }
+ ],
+ "filhos": []
+}
