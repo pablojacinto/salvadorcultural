@@ -110,21 +110,21 @@
    "nome": "Teatro Jorge Amado",
    "bairro": "Pituba",
    "linguagem": "Teatro, humor e música",
-   "url": "",
+   "url": "https://www.instagram.com/teatrojorgeamado/",
    "descricao": ""
   },
   {
    "nome": "Teatro Faresi",
    "bairro": "Ondina",
    "linguagem": "Humor, teatro e infantil",
-   "url": "",
+   "url": "https://www.instagram.com/teatrofaresi/",
    "descricao": ""
   },
   {
    "nome": "Candyall Guetho Square",
    "bairro": "Candeal",
    "linguagem": "Música e cultura popular",
-   "url": "",
+   "url": "https://www.instagram.com/candyallguethosquare/",
    "descricao": "Espaço ligado a Carlinhos Brown e à Timbalada."
   }
  ],
@@ -157,7 +157,7 @@
    "nome": "A Marujada",
    "bairro": "Santo Antônio Além do Carmo",
    "perfil": "Festas e música",
-   "url": ""
+   "url": "https://www.instagram.com/amarujada/"
   },
   {
    "nome": "Casa da Felicidade",
@@ -199,7 +199,7 @@
    "nome": "Trapiche Barnabé",
    "bairro": "Comércio",
    "perfil": "Shows e festas",
-   "url": ""
+   "url": "https://www.instagram.com/trapichebarnabeoficial/"
   }
  ]
 }
