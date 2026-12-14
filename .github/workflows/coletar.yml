@@ -5,7 +5,7 @@ name: Coletar candidatos a evento
 # Nada entra na agenda (data/eventos.json) sem ser conferido na página oficial.
 on:
   schedule:
-    - cron: "0 10 * * 1,4"   # segundas e quintas, 7h em Salvador
+    - cron: "0 10 * * 1"   # segundas, 7h em Salvador (uma coleta por semana)
   workflow_dispatch:
 
 permissions:
