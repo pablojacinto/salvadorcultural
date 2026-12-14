@@ -1,0 +1,280 @@
+{
+ "id": "simbora",
+ "url": "https://simbora.net/",
+ "final": "https://simbora.net/",
+ "texto": "Simbora - descubra eventos, shows e festivais na sua cidade. eventos artistas locais sua agenda \n buscar por artista, gênero, local... \n São Paulo entrar/cadastrar \n Nunca perca um show\ndo seu artista favorito \n 395 shows confirmados nos próximos dias em São Paulo . \n Descubra com a gente e simbora.\n mpb samba pop pagode rock sertanejo \n Mari Fernandez\n Sábado, 19 de Dezembro - Brasas SP, São Paulo\n Sextou Bb - São José do Rio Preto\n Sábado, 16 de Janeiro - São José do Rio Preto, São José do Rio Preto\n Gaby Amarantos - Rock Doido + Doido\n Sábado, 16 de Janeiro - Casa Natura Musical, São Paulo\n Bloco do Silva\n Domingo, 17 de Janeiro - Espaço Unimed, São Paulo\n próximos eventos em São Paulo \n 14 DEZ \n Azymuth no Alma Campinas | 14.12\n Alma Campinas - Campinas Azymuth Segunda, 14 de Dezembro \n Azymuth no Alma Campinas | 14.12\n Alma Campinas - Campinas Azymuth \n 14 DEZ \n Tranquilo Apresenta Castello Branco - Santos (SP)\n Santos Castello Branco Segunda, 14 de Dezembro \n Tranquilo Apresenta Castello Branco - Santos (SP)\n Santos Castello Branco \n 14 DEZ \n ZECA BALEIRO e o FORRÓ DO SAFADINHO\n Canto da Ema - São Paulo Zeca Baleiro Segunda, 14 de Dezembro \n ZECA BALEIRO e o FORRÓ DO SAFADINHO\n Canto da Ema - São Paulo Zeca Baleiro \n 15 DEZ \n Tranquilo Apresenta Castello Branco - Campinas (SP)\n Café Maritaka - Campinas Castello Branco Terça, 15 de Dezembro \n Tranquilo Apresenta Castello Branco - Campinas (SP)\n Café Maritaka - Campinas Castello Branco \n 15 DEZ \n Juçara Marçal e Thais Nicodemo // Dessemelhantes\n Casa de Francisca - São Paulo Juçara Marçal Terça, 15 de Dezembro \n Juçara Marçal e Thais Nicodemo // Dessemelhantes\n Casa de Francisca - São Paulo Juçara Marçal \n 16 DEZ \n Zeeba no Alma Campinas | 16.12\n Alma Campinas - Campinas Zeeba Quarta, 16 de Dezembro \n Zeeba no Alma Campinas | 16.12\n Alma Campinas - Campinas Zeeba \n 16 DEZ \n Ana Gabriela - Baseado em Fatos Reais - Acústico\n Bona Casa de Música - São Paulo Ana Gabriela Quarta, 16 de Dezembro \n Ana Gabriela - Baseado em Fatos Reais - Acústico\n Bona Casa de Música - São Paulo Ana Gabriela \n 16 DEZ \n Tranquilo Apresenta Castello Branco - Santo André (SP)\n Clotilde Café Jardim - Santo André Castello Branco Quarta, 16 de Dezembro \n Tranquilo Apresenta Castello Branco - Santo André (SP)\n Clotilde Café Jardim - Santo André Castello Branco \n 16 DEZ \n Péricles na Fazenda Churrascada Água Branca\n Fazenda Churrascada - São Paulo Péricles Quarta, 16 de Dezembro \n Péricles na Fazenda Churrascada Água Branca\n Fazenda Churrascada - São Paulo Péricles \n ver todos os eventos \n locais mais populares\n Nubank Parque São Paulo · 30 shows Espaço Unimed São Paulo · 22 shows Casa Natura Musical São Paulo · 11 shows Sambódromo do Anhembi São Paulo · 11 shows Audio São Paulo · 10 shows \n todos os locais \n locais mais populares\n Nubank Parque São Paulo · 30 shows Espaço Unimed São Paulo · 22 shows Casa Natura Musical São Paulo · 11 shows Sambódromo do Anhembi São Paulo · 11 shows Audio São Paulo · 10 shows \n todos os locais \n artistas em destaque \n Sandy e Junior\n Jorge & Mateus\n Grupo Menos É Mais\n Péricles\n Pitty\n ver todos os artistas \n para produtores, artistas e bandas\n a melhor forma de divulgar sua agenda de shows \n Painel Administrativo\n Link Personalizado\n Página com todas as informações\n Responsivo e moderno\n saiba mais totalmente grátis \n gêneros musicais populares \n mpb samba pop pagode rock sertanejo rap forro trap \n eventos artistas locais entrar menu eventos artistas locais favoritos \n sobre sobre o simbora \n termos e políticas termos de uso política de privacidade denunciar conteúdo \n Simbora ® 2026 — Todos os direitos reservados",
+ "jsonld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Simbora\",\"url\":\"https://simbora.net\"}"
+ ],
+ "links": [
+  {
+   "href": "https://simbora.net/",
+   "txt": ""
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "sua agenda"
+  },
+  {
+   "href": "https://simbora.net/entrar",
+   "txt": "entrar/cadastrar"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=mpb",
+   "txt": "mpb"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=samba",
+   "txt": "samba"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pop",
+   "txt": "pop"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pagode",
+   "txt": "pagode"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rock",
+   "txt": "rock"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=sertanejo",
+   "txt": "sertanejo"
+  },
+  {
+   "href": "https://simbora.net/eventos/4608/mari-fernandez",
+   "txt": "Mari Fernandez\n Sábado, 19 de Dezembro - Brasas SP, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/4710/sextou-bb-sao-jose-do-rio-preto",
+   "txt": "Sextou Bb - São José do Rio Preto\n Sábado, 16 de Janeiro - São José do Rio Preto, São José do Rio Preto"
+  },
+  {
+   "href": "https://simbora.net/eventos/4719/gaby-amarantos-rock-doido-doido",
+   "txt": "Gaby Amarantos - Rock Doido + Doido\n Sábado, 16 de Janeiro - Casa Natura Musical, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/4623/bloco-do-silva",
+   "txt": "Bloco do Silva\n Domingo, 17 de Janeiro - Espaço Unimed, São Paulo"
+  },
+  {
+   "href": "https://simbora.net/eventos/3538/azymuth-no-alma-campinas-1412",
+   "txt": "14 DEZ \n Azymuth no Alma Campinas | 14.12\n Alma Campinas - Campinas Azymuth Segunda, 14 de Dezembro \n Azymuth no Alma Campinas | 14.12\n Alma"
+  },
+  {
+   "href": "https://simbora.net/eventos/4566/tranquilo-apresenta-castello-branco-santos-sp",
+   "txt": "14 DEZ \n Tranquilo Apresenta Castello Branco - Santos (SP)\n Santos Castello Branco Segunda, 14 de Dezembro \n Tranquilo Apresenta Castello Br"
+  },
+  {
+   "href": "https://simbora.net/eventos/4737/zeca-baleiro-e-o-forro-do-safadinho",
+   "txt": "14 DEZ \n ZECA BALEIRO e o FORRÓ DO SAFADINHO\n Canto da Ema - São Paulo Zeca Baleiro Segunda, 14 de Dezembro \n ZECA BALEIRO e o FORRÓ DO SAFA"
+  },
+  {
+   "href": "https://simbora.net/eventos/4564/tranquilo-apresenta-castello-branco-campinas-sp",
+   "txt": "15 DEZ \n Tranquilo Apresenta Castello Branco - Campinas (SP)\n Café Maritaka - Campinas Castello Branco Terça, 15 de Dezembro \n Tranquilo Apr"
+  },
+  {
+   "href": "https://simbora.net/eventos/4716/jucara-marcal-e-thais-nicodemo-dessemelhantes",
+   "txt": "15 DEZ \n Juçara Marçal e Thais Nicodemo // Dessemelhantes\n Casa de Francisca - São Paulo Juçara Marçal Terça, 15 de Dezembro \n Juçara Marçal"
+  },
+  {
+   "href": "https://simbora.net/eventos/3539/zeeba-no-alma-campinas-1612",
+   "txt": "16 DEZ \n Zeeba no Alma Campinas | 16.12\n Alma Campinas - Campinas Zeeba Quarta, 16 de Dezembro \n Zeeba no Alma Campinas | 16.12\n Alma Campin"
+  },
+  {
+   "href": "https://simbora.net/eventos/4062/ana-gabriela-baseado-em-fatos-reais-acustico",
+   "txt": "16 DEZ \n Ana Gabriela - Baseado em Fatos Reais - Acústico\n Bona Casa de Música - São Paulo Ana Gabriela Quarta, 16 de Dezembro \n Ana Gabriel"
+  },
+  {
+   "href": "https://simbora.net/eventos/4568/tranquilo-apresenta-castello-branco-santo-andre-sp",
+   "txt": "16 DEZ \n Tranquilo Apresenta Castello Branco - Santo André (SP)\n Clotilde Café Jardim - Santo André Castello Branco Quarta, 16 de Dezembro \n"
+  },
+  {
+   "href": "https://simbora.net/eventos/4711/pericles-na-fazenda-churrascada-agua-branca",
+   "txt": "16 DEZ \n Péricles na Fazenda Churrascada Água Branca\n Fazenda Churrascada - São Paulo Péricles Quarta, 16 de Dezembro \n Péricles na Fazenda "
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "ver todos os eventos"
+  },
+  {
+   "href": "https://simbora.net/locais/6/nubank-parque",
+   "txt": "Nubank Parque São Paulo · 30 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/7/espaco-unimed",
+   "txt": "Espaço Unimed São Paulo · 22 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/17/casa-natura-musical",
+   "txt": "Casa Natura Musical São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/734/sambodromo-do-anhembi",
+   "txt": "Sambódromo do Anhembi São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/11/audio",
+   "txt": "Audio São Paulo · 10 shows"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "todos os locais"
+  },
+  {
+   "href": "https://simbora.net/locais/6/nubank-parque",
+   "txt": "Nubank Parque São Paulo · 30 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/7/espaco-unimed",
+   "txt": "Espaço Unimed São Paulo · 22 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/17/casa-natura-musical",
+   "txt": "Casa Natura Musical São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/734/sambodromo-do-anhembi",
+   "txt": "Sambódromo do Anhembi São Paulo · 11 shows"
+  },
+  {
+   "href": "https://simbora.net/locais/11/audio",
+   "txt": "Audio São Paulo · 10 shows"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "todos os locais"
+  },
+  {
+   "href": "https://simbora.net/artistas/5079/sandy-e-junior",
+   "txt": "Sandy e Junior"
+  },
+  {
+   "href": "https://simbora.net/artistas/9/jorge-mateus",
+   "txt": "Jorge & Mateus"
+  },
+  {
+   "href": "https://simbora.net/artistas/3214/grupo-menos-e-mais",
+   "txt": "Grupo Menos É Mais"
+  },
+  {
+   "href": "https://simbora.net/artistas/69/pericles",
+   "txt": "Péricles"
+  },
+  {
+   "href": "https://simbora.net/artistas/176/pitty",
+   "txt": "Pitty"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "ver todos os artistas"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "saiba mais"
+  },
+  {
+   "href": "https://simbora.net/agenda",
+   "txt": "totalmente grátis"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=mpb",
+   "txt": "mpb"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=samba",
+   "txt": "samba"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pop",
+   "txt": "pop"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=pagode",
+   "txt": "pagode"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rock",
+   "txt": "rock"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=sertanejo",
+   "txt": "sertanejo"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=rap",
+   "txt": "rap"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=forro",
+   "txt": "forro"
+  },
+  {
+   "href": "https://simbora.net/eventos?q=trap",
+   "txt": "trap"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/entrar",
+   "txt": "entrar"
+  },
+  {
+   "href": "https://simbora.net/eventos",
+   "txt": "eventos"
+  },
+  {
+   "href": "https://simbora.net/artistas",
+   "txt": "artistas"
+  },
+  {
+   "href": "https://simbora.net/locais",
+   "txt": "locais"
+  },
+  {
+   "href": "https://simbora.net/favoritos",
+   "txt": "favoritos"
+  },
+  {
+   "href": "https://simbora.net/sobre",
+   "txt": "sobre o simbora"
+  },
+  {
+   "href": "https://simbora.net/termos",
+   "txt": "termos de uso"
+  },
+  {
+   "href": "https://simbora.net/privacidade",
+   "txt": "política de privacidade"
+  },
+  {
+   "href": "https://simbora.net/denunciar",
+   "txt": "denunciar conteúdo"
+  }
+ ],
+ "filhos": []
+}

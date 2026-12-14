@@ -1,0 +1,42 @@
+{
+ "id": "soteroteatro",
+ "url": "https://soteroteatro.com.br/",
+ "final": "https://soteroteatro.com.br/",
+ "texto": "Agenda Cultural de Salvador | SoteroTeatro \n Pular para o conteúdo Programação \n Agenda Cultural de Salvador: espetáculos em cartaz\n Próximas sessões \n Confuzo\n Está escurecendo dentro de mim \n Teatro Vila Velha 14 de dez., 19:00 14 anos \n Na trama, o Homem-Árvore insiste em lançar raízes sobre um solo que o rejeita. Sua existência desafia um mundo que decide quem pode ou não pertencer. Ao seu lado, o Homem-Luz pedala sem descanso uma bicicleta que produz a energia elétrica da própria cena. Cada volta mantém a luz acesa. Cada volta também o esgota. Enquanto ilumina o mundo, escurece por dentro. Sua luz torna-se, ao mesmo tempo, potência e desgaste, sobrevivência e sacrifício. CONFUZO (está escurecendo dentro de mim) é uma fábula contemporânea sobre o corpo que resiste e sobre o desejo de pertencimento em um tempo de colapso social, ambiental e emocional.\nCLIENTES BB tem 50% de desconto\n Ver detalhes \n Teatro em Salvador? Tem pra todo gosto!\n Idealização e Realização\n © 2026 SoteroTeatro Feito em Salvador",
+ "jsonld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"SoteroTeatro\",\"alternateName\":\"Sotero Teatro\",\"url\":\"https://soteroteatro.com.br\",\"description\":\"Descubra espetáculos, peças, dança, circo e performances em cartaz em Salvador e na Bahia. Programação cultural completa, ingressos e informações.\",\"image\":\"https://soteroteatro.com.br/og-image.png\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://soteroteatro.com.br/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}"
+ ],
+ "links": [
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": ""
+  },
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": "Programação"
+  },
+  {
+   "href": "https://soteroteatro.com.br/evento/d66d85e2-c961-446f-a822-83ab238c63fe",
+   "txt": "Ver detalhes"
+  },
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": ""
+  },
+  {
+   "href": "https://www.instagram.com/soteroteatro",
+   "txt": ""
+  }
+ ],
+ "filhos": [
+  {
+   "url": "https://soteroteatro.com.br/evento/d66d85e2-c961-446f-a822-83ab238c63fe",
+   "texto": "Confuzo | SoteroTeatro \n Pular para o conteúdo Programação \n Voltar \n 14 anos Teatro \n Confuzo\n Está escurecendo dentro de mim \n 14 de dezembro\n segunda-feira às 19:00\n Teatro Vila Velha Passeio Público, s/n - Campo Grande - Salvador\n Comprar no Sympla (abre em nova aba) \n Compartilhar \n Sobre o espetáculo\n Na trama, o Homem-Árvore insiste em lançar raízes sobre um solo que o rejeita. Sua existência desafia um mundo que decide quem pode ou não pertencer. Ao seu lado, o Homem-Luz pedala sem descanso uma bicicleta que produz a energia elétrica da própria cena. Cada volta mantém a luz acesa. Cada volta também o esgota. Enquanto ilumina o mundo, escurece por dentro. Sua luz torna-se, ao mesmo tempo, potência e desgaste, sobrevivência e sacrifício. CONFUZO (está escurecendo dentro de mim) é uma fábula contemporânea sobre o corpo que resiste e sobre o desejo de pertencimento em um tempo de colapso social, ambiental e emocional.\nCLIENTES BB tem 50% de desconto\n Ficha Técnica\n Direção André Curti e Artur Luanda Ribeiro | \n Texto André Curti e Artur Luanda Ribeiro | \n Elenco\n André Curti e Artur Luanda Ribeiro |\n Todas as datas\n sex., 4 de dez., 19:00 encerrado \n sáb., 5 de dez., 19:00 encerrado \n dom., 6 de dez., 19:00 encerrado \n seg., 7 de dez., 19:00 encerrado \n sex., 11 de dez., 19:00 encerrado \n sáb., 12 de dez., 19:00 encerrado \n dom., 13 de dez., 19:00 encerrado \n seg., 14 de dez., 19:00 \n sex., 18 de dez., 19:00 \n sáb., 19 de dez., 19:00 \n dom., 20 de dez., 19:00 \n seg., 21 de dez., 19:00 \n Local\n Teatro Vila Velha\n Passeio Público, s/n - Campo Grande\n Salvador , BA\n Ver no mapa (abre em nova aba) \n Ingressos\n R$30\n Meia-entrada: R$15\n Comprar no Sympla (abre em nova aba) \n Teatro em Salvador? Tem pra todo gosto!\n Idealização e Realização\n © 2026 SoteroTeatro Feito em Salvador",
+   "jsonld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"SoteroTeatro\",\"alternateName\":\"Sotero Teatro\",\"url\":\"https://soteroteatro.com.br\",\"description\":\"Descubra espetáculos, peças, dança, circo e performances em cartaz em Salvador e na Bahia. Programação cultural completa, ingressos e informações.\",\"image\":\"https://soteroteatro.com.br/og-image.png\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://soteroteatro.com.br/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"TheaterEvent\",\"name\":\"Confuzo\",\"description\":\"Na trama, o Homem-Árvore insiste em lançar raízes sobre um solo que o rejeita. Sua existência desafia um mundo que decide quem pode ou não pertencer. Ao seu lado, o Homem-Luz pedala sem descanso uma bicicleta que produz a energia elétrica da própria cena. Cada volta mantém a luz acesa. Cada volta também o esgota. Enquanto ilumina o mundo, escurece por dentro. Sua luz torna-se, ao mesmo tempo, potência e desgaste, sobrevivência e sacrifício. CONFUZO (está escurecendo dentro de mim) é uma fábula contemporânea sobre o corpo que resiste e sobre o desejo de pertencimento em um tempo de colapso social, ambiental e emocional.\\n\\nCLIENTES BB tem 50% de desconto\",\"startDate\":\"2026-12-14T22:00:00.000Z\",\"endDate\":\"2026-12-21T22:00:00.000Z\",\"eventStatus\":\"https://schema.org/EventScheduled\",\"eventAttendanceMode\":\"https://schema.org/OfflineEventAttendanceMode\",\"location\":{\"@type\":\"Place\",\"name\":\"Teatro Vila Velha\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Passeio Público, s/n - Campo Grande\",\"addressLocality\":\"Salvador\",\"addressRegion\":\"BA\",\"addressCountry\":\"BR\"}},\"image\":\"https://cjqrpmkbxcaxebsazlvb.supabase.co/storage/v1/object/public/event-image/1796125355112.jpeg\",\"url\":\"https://soteroteatro.com.br/evento/d66d85e2-c961-446f-a822-83ab238c63fe\",\"inLanguage\":\"pt-BR\",\"typicalAgeRange\":\"14 anos\",\"performer\":[{\"@type\":\"Person\",\"name\":\"André Curti e Artur Luanda Ribeiro |\"}],\"offers\":{\"@type\":\"Offer\",\"url\":\"https://bileto.sympla.com.br/event/130400?share_id=1-copiarlink\",\"price\":30,\"priceCurrency\":\"BRL\",\"availability\":\"https://schema.org/InStock\",\"validFrom\":\"2026-12-14T11:42:35.493Z\"}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Início\",\"item\":\"https://soteroteatro.com.br\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Teatro Vila Velha\",\"item\":\"https://soteroteatro.com.br/teatro/teatro-vila-velha\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Confuzo\",\"item\":\"https://soteroteatro.com.br/evento/d66d85e2-c961-446f-a822-83ab238c63fe\"}]}"
+   ]
+  }
+ ]
+}
