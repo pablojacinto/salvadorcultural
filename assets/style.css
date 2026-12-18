@@ -30,6 +30,7 @@ a{color:inherit}
 .marca .selo{width:34px;height:34px;border-radius:50%;background:var(--terracota);display:grid;place-items:center}
 .menu{display:flex;gap:4px;list-style:none;margin:0;padding:0}
 .menu a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:.92rem;color:var(--tinta-2)}
+.menu-insta{display:inline-flex!important;align-items:center;gap:6px}
 .menu a:hover{background:var(--creme-2);color:var(--tinta)}
 .menu a[aria-current="page"],.menu a.ativo{color:var(--terracota);font-weight:600}
 .menu-btn{display:none;background:none;border:1px solid var(--linha);border-radius:999px;padding:8px 14px;font:inherit;color:var(--tinta);cursor:pointer}
