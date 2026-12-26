@@ -1,0 +1,302 @@
+{
+ "eventos": [
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-baluarte/3527985",
+   "nome": "Reveillon Baluarte",
+   "inicio": "2026-12-31 22:00:00",
+   "fim": "2027-01-01 04:00:00",
+   "local": "Chácara Baluarte",
+   "complemento": "",
+   "endereco": "Ladeira do Baluarte",
+   "bairro": "Santo antonio",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6a71f35d92a6e.png",
+   "descricao": "Réveillon Baluarte 2027: uma virada inesquecível no coração do Santo Antônio Além do CarmoNo dia 31 de dezembro, a partir das 22h, a Chácara Baluarte, um dos espaços mais charmosos e exclusivos de Salvador, recebe o Réveillon Baluarte 2027. Localizada no histórico bairro do Santo Antônio Além do Carmo, a casa oferece uma vista privilegiada da Baía de Todos-os-Santos e o cenário perfeito para celebrar a chegada do novo ano.A noite será embalada por Alinne Rosa, Bailinho de Quinta e Cortejo Afro, reunindo música, energia e a essência da cultura baiana em uma experiência única.O evento contará com Open Bar Premium, com cerveja, refrigerante, água, vodka, whisky 12 anos, gin importado e água tônica, garantindo conforto e uma celebração à altura da ocasião.Ingressos à venda pela Sympla."
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/jam-no-mam-26-de-dezembro-de-2026/3681119",
+   "nome": "JAM no MAM 26 de dezembro de 2026",
+   "inicio": "2026-12-26 18:00:00",
+   "fim": "2026-12-26 21:00:00",
+   "local": "Museu de Arte Moderna da Bahia - MAM",
+   "complemento": "",
+   "endereco": "Avenida Lafayete Coutinho, s/n",
+   "bairro": "Comercio",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b212da43efc7.png",
+   "descricao": "Uma JAM no MAM para dançar e celebrar! É esse o clima da jam session de 26 de dezembro, a última de 2026, quando a Geleia Solar, banda residente do projeto, interpretará um repertório vibrante e suingado, pensado para que o público entre em clima de festa e tenha a oportunidade de dançar ao som do melhor da música instrumental brasileira e internacional.Para esquentar ainda mais a proposta, esta edição contará com o palco da “Dança na JAM”. Montado ao lado do palco onde a banda Geleia Solar toca, o espaço recebe um grupo de artistas profissionais da dança para criar movimentos a partir da música tocada ao vivo. O palco da “Dança na JAM” receberá também pessoas do público que se sintam instigadas a dançar a partir do repertório musical da noite.Tudo acontece ao pôr do sol da Praça Maestro Letieres Leite, no Solar do Unhão, cenário que há mais de duas décadas transformou a JAM no MAM em um dos eventos culturais mais longevos e consistentes de Salvador. O local possui diversas opções de comidas e bebidas para o público.Onde tem patrocínio da Petrobras, tem Governo do Brasil. A JAM no MAM tem patrocínio da Petrobras e do Governo do Brasil, através do Ministério da Cultura e da Lei de I"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-da-baia-2027/3521775",
+   "nome": "Réveillon da Baía 2027",
+   "inicio": "2026-12-31 22:00:00",
+   "fim": "2027-01-01 06:00:00",
+   "local": "Igreja Santo Antônio da Barra",
+   "complemento": "",
+   "endereco": "Praça Santo Antônio da Barra, 1",
+   "bairro": "Barra",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b1c196971597.jpg",
+   "descricao": "O Réveillon da Baía chega à sua 26ª edição para celebrar a chegada de 2027 em uma noite marcada por muita celebração, boas vibrações e energia lá em cima!Realizada em um dos cenários mais encantadores de Salvador, na Igreja Santo Antônio da Barra, a festa conquistou, ao longo dos anos, o reconhecimento e a fidelidade do público, tornando-se uma das celebrações de Ano Novo mais tradicionais e aguardadas da cidade.Com uma infraestrutura completa, serviços de qualidade e uma programação artística especial, o evento se destaca pela experiência All Inclusive, que reúne conforto, entretenimento e gastronomia em um dos cartões-postais mais marcantes da Barra.O cenário que dá nome à festa fica de frente para a Baía de Todos os Santos, nos jardins da Igreja Santo Antônio da Barra. Com uma estrutura ao ar livre e uma vista privilegiada para o mar, o espaço proporciona uma experiência única, conectando o público à natureza e à beleza do lugar.Para tornar a experiência ainda mais completa, o Réveillon da Baía conta com diferentes ambientes e serviços, como salão com mesas e cadeiras, palco e pista de dança, área de buffet, mirante da igreja com petiscos, Espaço Kids com brincantes e enfermaria"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-alerta-praia-2027/3599370",
+   "nome": "RÉVEILLON ALERTA PRAIA 2027",
+   "inicio": "2026-12-31 21:00:00",
+   "fim": "2027-01-01 04:00:00",
+   "local": "ALERTA PRAIA BAR",
+   "complemento": "LOJA 17",
+   "endereco": "Rua Aristídes Milton, 516",
+   "bairro": "Itapuã",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6ad76a7d4a66b.png",
+   "descricao": " RÉVEILLON 2027 – ALERTA PRAIA CAMAROTE – OPEN BAR PREMIUM:Uma experiência premium para quem quer celebrar a chegada de 2027 com mais conforto, exclusividade e serviço! Whisky 12 anos, gin, vodka e energético;Cervejas heineken e amstel; Refrigerantes, água com e sem gás; Vista para o palco principal e para o palco alternativo; Banheiros climatizados; Serviço de garçom; Acesso ao Gramado. GRAMADO – OPEN BARUma experiência à beira-mar, com localização privilegiada para curtir os shows e brindar a chegada do novo ano! Cerveja amstel; Refrigerantes, água com e sem gás; Vista privilegiada para o palco principal e para o palco alternativo; Formato pista, com espaço de descanso para maior conforto. PRAIA – OPEN BARA experiência pé na areia para quem quer começar 2027 de frente para o mar, com música, open bar e toda a energia do Réveillon Alerta Praia! Cerveja amstel; Refrigerantes, água com e sem gás; Vista para o palco principal. ACOMODAÇÃO NOS ESPAÇOS COM MESA E CADEIRA:Mesas com 4 cadeiras, de uso compartilhado.Cada ingresso individual dá direito a 1 (um) assento, não garantindo mesa exclusiva.Ocupação dos lugares por ordem de chegada.É permitido trazer espumante, taças em acrílico e "
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/bloco-gravata-doida-2027/3681042",
+   "nome": "BLOCO GRAVATA DOIDA 2027",
+   "inicio": "2027-02-03 17:00:00",
+   "fim": "2027-02-04 01:00:00",
+   "local": "Chácara Baluarte",
+   "complemento": "",
+   "endereco": "Ladeira do Baluarte, 20",
+   "bairro": "",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b1b0f14113fc.png",
+   "descricao": "Gravata Doida – Carnaval 2027 Gravata Doida – Carnaval 2027O Carnaval de Salvador começa oficialmente na tradicional Quarta-feira do Gravata! No dia 3 de fevereiro de 2027, o Gravata Doida ocupa o charmoso bairro do Santo Antônio Além do Carmo para celebrar a essência, a irreverência e as raízes da folia baiana.A programação começa do jeito que a gente gosta: na rua! Tio Elétrico comanda o cortejo a bordo da icônica Rural Elétrica, trazendo toda a espontaneidade e o calor do Carnaval de rua pelas ladeiras históricas do bairro.Em seguida, a festa continua com vista privilegiada na Chácara Baluarte, onde Alexandre Peixe e Filhos de Jorge assumem o palco com muito axé, percussão e grandes sucessos para não deixar ninguém parado.Realizado pela Oquei Entretenimento e pelo Gravata Doida, o evento é um encontro de amigos, gerações e apaixonados pela cultura baiana. Escolha o seu kit e venha viver essa experiência autêntica!Opções de Kits e Ingressos:GRAVATA RAIZ &nbsp; (R$ 280,00): Kit completo contendo Bermuda, Gravata e Pulseira de Acesso.GRAVATA MASCULINO&nbsp;&nbsp; (R$ 240,00): O tradicional Gravatão, contendo Gravata e Pulseira de Acesso.GRAVATA FEMININO&nbsp; (R$ 240,00): Kit femin"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/terreiro-de-crioulo-salvador/3650520",
+   "nome": "Terreiro de Crioulo - Salvador",
+   "inicio": "2027-01-30 13:00:00",
+   "fim": "2027-01-30 22:30:00",
+   "local": "Pátio da Ordem Terceira ",
+   "complemento": "",
+   "endereco": "Rua da Ordem Terceira, 2",
+   "bairro": "Centro Histórico ",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b09805f844a3.png",
+   "descricao": ""
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ensaios-de-tatau/3686987",
+   "nome": "ENSAIOS DE TATAU",
+   "inicio": "2027-01-07 20:00:00",
+   "fim": "2027-01-08 00:30:00",
+   "local": "Casa Rosa Salvador",
+   "complemento": "",
+   "endereco": "Praça Colombo, 106",
+   "bairro": "Rio Vermelho",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b269400916b6.png",
+   "descricao": "Tatau anuncia segundo Ensaio de Verão para 07 de janeiro, na Casa RosaA estação mais esperada do ano em Salvador já começa a ganhar ritmo ao som de Tatau. O cantor anunciou a segunda edição do seu Ensaio de Verão, dia 07 de janeiro (quinta-feira), às 20h, na Casa Rosa, no Rio Vermelho. A noite contará ainda com show de abertura da cantora Jéssica Montez, que será responsável por aquecer o público antes do anfitrião tomar conta do palco. A proposta é reunir os fãs em uma noite de música, dança e celebração, &nbsp;curtindo a temporada de verão com um repertório cheio de energia e sucessos que marcam a trajetória de Tatau. Conhecido pela força vocal e presença de palco, o cantor e compositor baiano prepara um show que promete reunir músicas que atravessam gerações e mantêm viva a energia do Carnaval e do verão. A proposta é transformar a estreia dos ensaios em uma celebração, com clima de festa do início ao fim. “Estou preparando uma noite especial, com um repertório cheio de músicas da minha história e que o público canta comigo por onde passo. Vai ser uma festa de muita energia, alegria e conexão, com todo mundo cantando e dançando do início ao fim. Vamos curtir o verão do jeito que"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/baterista-da-los-hermanos-em-salvador-ba-rodrigo-barba-apresenta-25-anos-do-bloco-do-eu-sozinho/3663429",
+   "nome": "Baterista da Los Hermanos em Salvador / BA |Rodrigo Barba apresenta 25 Anos do Bloco do Eu Sozinho",
+   "inicio": "2027-01-16 19:00:00",
+   "fim": "2027-01-16 23:00:00",
+   "local": "Largo Quincas Berro D'água",
+   "complemento": "",
+   "endereco": "Rua do Açouguinho, 12",
+   "bairro": "",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b0448d8628ca.jpg",
+   "descricao": "Bicicleta Produtora apresenta: Rodrigo Barba celebra 25 anos do Bloco do Eu SozinhoEm 2026, o disco \"Bloco do Eu Sozinho\" do Los Hermanos completa 25 anos.Foi o segundo álbum da banda, sucessor de \"Los Hermanos\" (1999), apontando novos caminhos sonoros e trazendo músicas como \"A Flor\", \"Todo Carnaval Tem Seu Fim\", \"Sentimental\" e \"Retrato pra Iaiá\".Para essa celebração, o baterista Rodrigo Barba reuniu uma banda com Bubu, trompetista e arranjador de algumas faixas do Bloco, e músicos que acompanharam a banda na estrada: Gabriel Bubu (guitarra), Índio (sax), Maurão (trombone) e Melvin (baixo), além de Ramon (voz, diretamente da banda cover Especial LH) e GugaBruno (guitarra).No repertório, o álbum na íntegra, na ordem, e versões que a banda tocou naquela turnê.Um show para celebrar um dos discos fundamentais e mais influentes deste século._____________________________Ingresso Meia: Estudantes, professores, idosos acima de 60 anos e PcDs têm direito ao Ingresso Meia, mediante a comprovação.Ingresso Social: Equivalente ao Inteira, necessário a doação de 1kg de alimento não-perecível, pelo caráter social.Bicicleta Produtora--------------------------------------------------------------P"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-mercure-boulevard-by-le-vin/3658256",
+   "nome": "REVEILLON MERCURE BOULEVARD BY LE VIN",
+   "inicio": "2026-12-31 19:00:00",
+   "fim": "2027-01-01 03:00:00",
+   "local": "Le Vin Mercure Salvador Boulevard",
+   "complemento": "",
+   "endereco": "Rua Ewerton Visco, 160",
+   "bairro": "Caminho das árvores",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6afc670d2db0f.png",
+   "descricao": "RÉVEILLON 2027UM NOVO TEMPOMERCURE BOULEVARD BY LE VINUma noite para celebrar novos começos, brindar a vida e receber 2027 com experiências inesquecíveis.All inclusive premium&nbsp;Atrações: Criando Caso e Thay Brava&nbsp;"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/baile-de-olhos-bem-abertos-miss-sueter-e-retrofolia/3689752",
+   "nome": "BAILE DE OLHOS BEM ABERTOS - MISS SUÉTER E RETROFOLIA",
+   "inicio": "2027-01-23 19:30:00",
+   "fim": "2027-01-23 23:45:00",
+   "local": "Gabinete Português de Leitura de Salvador, Bahia",
+   "complemento": "",
+   "endereco": "Praça da Piedade, S//N",
+   "bairro": "",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b2c505aae33f.jpg",
+   "descricao": "BAILE DE OLHOS BEM ABERTOS - RETROFOLIA E MISS SUÉTERAlô foliões! Fiquem DE OLHOS BEM ABERTOS para a novidade mais quente desse verão! Pela primeira vez a Retrofolia e a Miss Suéter se juntam em uma noite sassaricante de pura efervescência. Um encontro mais que especial da tradicional Retrofolia e o caloroso baile da Miss Suéter que celebra os sucessos carnavalescos dos antigos bailes soteropolitanos e as pérolas ensolaradas das ondas do rádio dos anos 70 e 80, em releituras surpreendentes. Anota aí! O baile acontece dia 23/01, sábado, no Gabinete Português de leitura às 19h30.É catarse coletiva, ebulição de sons e fantasias!&nbsp; "
+  }
+ ],
+ "bileto": [
+  {
+   "url": "https://bileto.sympla.com.br/event/128831",
+   "txt": "Festival de Verão de Salvador 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131971",
+   "txt": "Ballet de Kiev – World Ballet Tour apresenta O Lago dos Cisnes em Salvador"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131307",
+   "txt": "Sarau Du Brown | 10 JAN"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128560",
+   "txt": "Cartões BB Visa | Festival de Verão 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130559",
+   "txt": "O CÉU DA LÍNGUA COM GREGÓRIO DUVIVIER"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128755",
+   "txt": "João Bosco 80 Anos"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131784",
+   "txt": "OSBREGA Concerto do Amor – Volume 4"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128551",
+   "txt": "TERAPIA, com Marcelo Serrado"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/129188",
+   "txt": "Chico Chico"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131218",
+   "txt": "Parque Inflável Turma da Mônica | Salvador"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130706",
+   "txt": "VICE VERSA - ARNALDO ANTUNES E ADRIANA CALCANHOTTO"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131424",
+   "txt": "Margareth Menezes: Maga Convida 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128557",
+   "txt": "STAND UP COM JHORDAN MATHEUS - TEMPORADA DE VERÃO"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130793",
+   "txt": "MUNDO ENCANTADO"
+  }
+ ]
+}

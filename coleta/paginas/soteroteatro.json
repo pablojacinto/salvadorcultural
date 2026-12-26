@@ -1,0 +1,42 @@
+{
+ "id": "soteroteatro",
+ "url": "https://soteroteatro.com.br/",
+ "final": "https://soteroteatro.com.br/",
+ "texto": "Agenda Cultural de Salvador | SoteroTeatro \n Pular para o conteúdo Programação \n Agenda Cultural de Salvador: espetáculos em cartaz\n Próximas sessões \n A Igreja da Fran\n Teatro Jorge Amado 10 de jan., 20:00 18 anos \n Com humor ácido e olhar crítico, a peça propõe uma reflexão sobre misoginia, hipocrisia e as estruturas de poder presentes na doutrinação religiosa, abordando temas como abuso da fé, violência de gênero e idolatria.\nSegundo Rafaela Azevedo, intérprete idealizadora do projeto , A Igreja da Fran nasce do desejo de investigar como as crenças socialmente construídas influenciam diretamente a manutenção do sistema patriarcal. “Olhei para toda essa construção histórica e, com humor, questiono narrativas religiosas que endossam a violência que o patriarcado exerce sobre as mulheres e a comunidade LGBTQIAPN+”, explica a atriz, que também assina a dramaturgia e a direção do espetáculo.\n Ver detalhes \n Teatro em Salvador? Tem pra todo gosto!\n Idealização e Realização\n © 2026 SoteroTeatro Feito em Salvador",
+ "jsonld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"SoteroTeatro\",\"alternateName\":\"Sotero Teatro\",\"url\":\"https://soteroteatro.com.br\",\"description\":\"Descubra espetáculos, peças, dança, circo e performances em cartaz em Salvador e na Bahia. Programação cultural completa, ingressos e informações.\",\"image\":\"https://soteroteatro.com.br/og-image.png\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://soteroteatro.com.br/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}"
+ ],
+ "links": [
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": ""
+  },
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": "Programação"
+  },
+  {
+   "href": "https://soteroteatro.com.br/evento/39af46b7-0b73-4477-a150-b93cbca9a9ed",
+   "txt": "Ver detalhes"
+  },
+  {
+   "href": "https://soteroteatro.com.br/",
+   "txt": ""
+  },
+  {
+   "href": "https://www.instagram.com/soteroteatro",
+   "txt": ""
+  }
+ ],
+ "filhos": [
+  {
+   "url": "https://soteroteatro.com.br/evento/39af46b7-0b73-4477-a150-b93cbca9a9ed",
+   "texto": "A Igreja da Fran | SoteroTeatro \n Pular para o conteúdo Programação \n Voltar \n 18 anos Teatro \n A Igreja da Fran\n 10 de janeiro\n domingo às 20:00\n Teatro Jorge Amado Av. Manoel Dias da Silva, 2177 - Pituba - Salvador\n Comprar no Sympla (abre em nova aba) \n Compartilhar \n Sobre o espetáculo\n Com humor ácido e olhar crítico, a peça propõe uma reflexão sobre misoginia, hipocrisia e as estruturas de poder presentes na doutrinação religiosa, abordando temas como abuso da fé, violência de gênero e idolatria.\nSegundo Rafaela Azevedo, intérprete idealizadora do projeto , A Igreja da Fran nasce do desejo de investigar como as crenças socialmente construídas influenciam diretamente a manutenção do sistema patriarcal. “Olhei para toda essa construção histórica e, com humor, questiono narrativas religiosas que endossam a violência que o patriarcado exerce sobre as mulheres e a comunidade LGBTQIAPN+”, explica a atriz, que também assina a dramaturgia e a direção do espetáculo.\n Ficha Técnica\n Direção Rafaela Azevedo \n Texto Rafaela Azevedo \n Elenco\n Rafaela Azevedo\n Todas as datas\n dom., 10 de jan., 20:00 \n Local\n Teatro Jorge Amado\n Av. Manoel Dias da Silva, 2177 - Pituba\n Salvador , BA\n Ver no mapa (abre em nova aba) \n Ingressos\n R$140\n Meia-entrada: R$70\n Comprar no Sympla (abre em nova aba) Venda física: Ingresso solidário R$80+1kg de alimento\n Teatro em Salvador? Tem pra todo gosto!\n Idealização e Realização\n © 2026 SoteroTeatro Feito em Salvador",
+   "jsonld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"SoteroTeatro\",\"alternateName\":\"Sotero Teatro\",\"url\":\"https://soteroteatro.com.br\",\"description\":\"Descubra espetáculos, peças, dança, circo e performances em cartaz em Salvador e na Bahia. Programação cultural completa, ingressos e informações.\",\"image\":\"https://soteroteatro.com.br/og-image.png\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://soteroteatro.com.br/?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"TheaterEvent\",\"name\":\"A Igreja da Fran\",\"description\":\"Com humor ácido e olhar crítico, a peça propõe uma reflexão sobre misoginia, hipocrisia e as estruturas de poder presentes na doutrinação religiosa, abordando temas como abuso da fé, violência de gênero e idolatria.\\nSegundo Rafaela Azevedo, intérprete idealizadora do projeto , A Igreja da Fran nasce do desejo de investigar como as crenças socialmente construídas influenciam diretamente a manutenção do sistema patriarcal. “Olhei para toda essa construção histórica e, com humor, questiono narrativas religiosas que endossam a violência que o patriarcado exerce sobre as mulheres e a comunidade LGBTQIAPN+”, explica a atriz, que também assina a dramaturgia e a direção do espetáculo.\",\"startDate\":\"2027-01-10T23:00:00.000Z\",\"endDate\":\"2027-01-10T23:00:00.000Z\",\"eventStatus\":\"https://schema.org/EventScheduled\",\"eventAttendanceMode\":\"https://schema.org/OfflineEventAttendanceMode\",\"location\":{\"@type\":\"Place\",\"name\":\"Teatro Jorge Amado\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Av. Manoel Dias da Silva, 2177 - Pituba\",\"addressLocality\":\"Salvador\",\"addressRegion\":\"BA\",\"addressCountry\":\"BR\"}},\"image\":\"https://cjqrpmkbxcaxebsazlvb.supabase.co/storage/v1/object/public/event-image/1796124908103.jpeg\",\"url\":\"https://soteroteatro.com.br/evento/39af46b7-0b73-4477-a150-b93cbca9a9ed\",\"inLanguage\":\"pt-BR\",\"typicalAgeRange\":\"18 anos\",\"performer\":[{\"@type\":\"Person\",\"name\":\"Rafaela Azevedo\"}],\"offers\":{\"@type\":\"Offer\",\"url\":\"https://bileto.sympla.com.br/event/130605?share_id=1-copiarlink\",\"price\":140,\"priceCurrency\":\"BRL\",\"availability\":\"https://schema.org/InStock\",\"validFrom\":\"2026-12-26T12:07:54.251Z\"}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Início\",\"item\":\"https://soteroteatro.com.br\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Teatro Jorge Amado\",\"item\":\"https://soteroteatro.com.br/teatro/teatro-jorge-amado\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"A Igreja da Fran\",\"item\":\"https://soteroteatro.com.br/evento/39af46b7-0b73-4477-a150-b93cbca9a9ed\"}]}"
+   ]
+  }
+ ]
+}
