@@ -1,0 +1,2500 @@
+{
+ "data": "2026-12-26",
+ "resultado": [
+  {
+   "id": "2026-09-29-atlantico-sertao",
+   "titulo": "Atlântico Sertão",
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-atlantico-sertao/",
+   "agenda": {
+    "data": "2026-09-29",
+    "data_fim": "2027-01-29",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-11-04-o-reinado-do-riso",
+   "titulo": "O Reinado do Riso",
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-o-reinado-do-riso/",
+   "agenda": {
+    "data": "2026-11-04",
+    "data_fim": "2027-01-17",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-11-05-narrativas-da-beleza-acervo-da-laje",
+   "titulo": "Narrativas da Beleza — Acervo da Laje",
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-narrativas-da-beleza/",
+   "agenda": {
+    "data": "2026-11-05",
+    "data_fim": "2027-01-17",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-festival-virada-salvador-2027",
+   "titulo": "Festival Virada Salvador 2027",
+   "url": "https://www.salvadordabahia.com/eventos/festival-virada-salvador-2027-confira-programacao-completa/",
+   "agenda": {
+    "data": "2026-12-30",
+    "data_fim": "2027-01-03",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-festa-de-bom-jesus-dos-navegantes",
+   "titulo": "Festa de Bom Jesus dos Navegantes",
+   "url": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": "2027-01-01",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-alerta-praia-2027",
+   "titulo": "Réveillon Alerta Praia 2027",
+   "url": "https://www.sympla.com.br/evento/reveillon-alerta-praia-2027/3599370",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-villa-bahiana-2027",
+   "titulo": "Réveillon Villa Bahiana 2027",
+   "url": "https://www.sympla.com.br/evento/reveillon-villa-bahiana-2027/3595207",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-da-baia-2027",
+   "titulo": "Réveillon da Baía 2027",
+   "url": "https://www.sympla.com.br/evento/reveillon-da-baia-2027/3521775",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-03-ensaio-de-verao-da-timbalada",
+   "titulo": "Ensaio de verão da Timbalada",
+   "url": "https://www.salvadordabahia.com/eventos/ensaios-de-verao-da-timbalada-2027-confira-programacao/",
+   "agenda": {
+    "data": "2027-01-03",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-05-bencao-do-olodum-2027",
+   "titulo": "Bênção do Olodum 2027",
+   "url": "https://www.salvadordabahia.com/eventos/bencao-do-olodum-2027/",
+   "agenda": {
+    "data": "2027-01-05",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-06-shakira-las-mujeres-ya-no-lloran",
+   "titulo": "Shakira — Las Mujeres Ya No Lloran",
+   "url": "https://www.salvadordabahia.com/eventos/shakira-turne-las-mujeres-ya-no-lloran/",
+   "agenda": {
+    "data": "2027-01-06",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-08-baile-da-santinha",
+   "titulo": "Baile da Santinha",
+   "url": "https://www.balcaodeingressos.com/evento/61c9b5d4-2ed8-4fb2-8de1-16eee94bd370",
+   "agenda": {
+    "data": "2027-01-08",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-09-canto-da-sereiona",
+   "titulo": "Canto da Sereiona",
+   "url": "https://www.salvadordabahia.com/eventos/rachel-reis-apresenta-canto-da-sereiona/",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-09-churrasquinho-menos-e-mais",
+   "titulo": "Churrasquinho Menos é Mais",
+   "url": "https://www.balcaodeingressos.com/evento/d57209a5-0729-4f7c-a8f4-84512de11220",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-09-o-sitio-do-picapau-amarelo",
+   "titulo": "O Sítio do Picapau Amarelo",
+   "url": "https://bileto.sympla.com.br/event/129378",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": "2027-01-10",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-09-por-do-jau-jau-e-nando-reis",
+   "titulo": "Pôr do Jau — Jau e Nando Reis",
+   "url": "https://www.salvadordabahia.com/eventos/por-do-jau-jau-e-nando-reis/",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-10-sarau-du-brown",
+   "titulo": "Sarau du Brown",
+   "url": "https://www.salvadordabahia.com/eventos/sarau-du-brown-temporada-de-verao/",
+   "agenda": {
+    "data": "2027-01-10",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-11-a-melhor-segunda-xanddy-harmonia-e-tony-salles",
+   "titulo": "A Melhor Segunda — Xanddy Harmonia e Tony Salles",
+   "url": "https://www.salvadordabahia.com/eventos/a-melhor-segunda-2027-xanddy-harmonia-e-tony-salles/",
+   "agenda": {
+    "data": "2027-01-11",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-12-bencao-do-olodum-2027",
+   "titulo": "Bênção do Olodum 2027",
+   "url": "https://www.salvadordabahia.com/eventos/bencao-do-olodum-2027/",
+   "agenda": {
+    "data": "2027-01-12",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-14-ensaio-de-verao-raizes-alex-maxx-patrulha-do-samba-e-lu-cost",
+   "titulo": "Ensaio de Verão Raízes — Alex Maxx, Patrulha do Samba e Lu Costa",
+   "url": "https://www.salvadordabahia.com/eventos/ensaios-de-verao-raizes-alex-maxx-patrulha-do-samba-e-lu-costa/",
+   "agenda": {
+    "data": "2027-01-14",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-14-lavagem-do-bonfim",
+   "titulo": "Lavagem do Bonfim",
+   "url": "https://www.salvadordabahia.com/eventos/lavagem-do-bonfim/",
+   "agenda": {
+    "data": "2027-01-14",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-15-chame-gente-um-carnaval-em-cada-esquina",
+   "titulo": "Chame Gente — Um Carnaval em Cada Esquina",
+   "url": "https://bileto.sympla.com.br/event/128658",
+   "agenda": {
+    "data": "2027-01-15",
+    "data_fim": null,
+    "datas": [
+     "2027-01-15",
+     "2027-01-16",
+     "2027-01-22",
+     "2027-01-23"
+    ]
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-15-joao-bosco-80-anos",
+   "titulo": "João Bosco 80 Anos",
+   "url": "https://bileto.sympla.com.br/event/128755",
+   "agenda": {
+    "data": "2027-01-15",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-16-rodrigo-barba-25-anos-do-bloco-do-eu-sozinho",
+   "titulo": "Rodrigo Barba — 25 anos do Bloco do Eu Sozinho",
+   "url": "https://www.sympla.com.br/evento/baterista-da-los-hermanos-em-salvador-ba-rodrigo-barba-apresenta-25-anos-do-bloco-do-eu-sozinho/3663429",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-16",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-17-ensaio-de-verao-da-timbalada",
+   "titulo": "Ensaio de verão da Timbalada",
+   "url": "https://www.salvadordabahia.com/eventos/ensaios-de-verao-da-timbalada-2027-confira-programacao/",
+   "agenda": {
+    "data": "2027-01-17",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-19-bencao-do-olodum-2027",
+   "titulo": "Bênção do Olodum 2027",
+   "url": "https://www.salvadordabahia.com/eventos/bencao-do-olodum-2027/",
+   "agenda": {
+    "data": "2027-01-19",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-22-ensaio-de-verao-raizes-alex-maxx-patrulha-do-samba-e-lu-cost",
+   "titulo": "Ensaio de Verão Raízes — Alex Maxx, Patrulha do Samba e Lu Costa",
+   "url": "https://www.salvadordabahia.com/eventos/ensaios-de-verao-raizes-alex-maxx-patrulha-do-samba-e-lu-costa/",
+   "agenda": {
+    "data": "2027-01-22",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-22-o-ceu-da-lingua-gregorio-duvivier",
+   "titulo": "O Céu da Língua — Gregorio Duvivier",
+   "url": "https://bileto.sympla.com.br/event/130559",
+   "agenda": {
+    "data": "2027-01-22",
+    "data_fim": "2027-01-23",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-23-festival-de-verao-salvador-2027",
+   "titulo": "Festival de Verão Salvador 2027",
+   "url": "https://bileto.sympla.com.br/event/128831",
+   "agenda": {
+    "data": "2027-01-23",
+    "data_fim": "2027-01-24",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-23-xande-jau",
+   "titulo": "Xande & Jau",
+   "url": "https://www.salvadordabahia.com/eventos/xande-jau/",
+   "agenda": {
+    "data": "2027-01-23",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-24-chico-chico-let-it-burn",
+   "titulo": "Chico Chico — Let It Burn",
+   "url": "https://bileto.sympla.com.br/event/129188",
+   "agenda": {
+    "data": "2027-01-24",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2026-12-31-reveillon-da-piramide-2027",
+   "titulo": "Réveillon da Pirâmide 2027",
+   "url": "https://www.ingresse.com/reveillondapiramide2027/",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2026-12-31-reveillon-7-mares-2027",
+   "titulo": "Réveillon 7 Mares 2027",
+   "url": "https://www.balcaodeingressos.com/evento/462a97e8-a8f2-44c8-8ada-d520bf3d13f1",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-09-ensaio-do-pai",
+   "titulo": "Ensaio do Pai",
+   "url": "https://www.balcaodeingressos.com/evento/aeff864d-9fe9-48d5-b1e3-b7cf5ab9760f",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-17-pra-encher-derramar",
+   "titulo": "Pra Encher & Derramar",
+   "url": "https://www.balcaodeingressos.com/evento/c2890973-b409-4f19-9561-ec417f2b23cc",
+   "agenda": {
+    "data": "2027-01-17",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-02-02-samba-saboeiro-no-yemanja",
+   "titulo": "Samba Saboeiro no Yemanjá",
+   "url": "https://www.balcaodeingressos.com/evento/03dcc781-df8e-4042-b0ae-35c1db48f404",
+   "agenda": {
+    "data": "2027-02-02",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2026-12-31-reveillon-ayo",
+   "titulo": "Réveillon Ayó",
+   "url": "https://www.balcaodeingressos.com/evento/ed0b2b96-25e5-4639-9360-ee754d07b774",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2026-12-31-reveillon-das-patroas",
+   "titulo": "Réveillon das Patroas",
+   "url": "https://ingratickets.com.br/evento/reveillon-das-patroas/786",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [
+      "2026-12-31"
+     ],
+     "fim": [
+      "2027-01-01"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-do-sotero-2027",
+   "titulo": "Réveillon do Sotero 2027",
+   "url": "https://ingratickets.com.br/evento/reveillon-do-sotero-2027/886",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [
+      "2026-12-31"
+     ],
+     "fim": [
+      "2027-01-01"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2027-01-30-pre-carna-da-carisma",
+   "titulo": "Pré-Carna da Carisma",
+   "url": "https://ingratickets.com.br/evento/pre-carna-da-carisma/928",
+   "agenda": {
+    "data": "2027-01-30",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [
+      "2027-01-30"
+     ],
+     "fim": [
+      "2027-01-31"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-11-13-encontro-com-o-tempo-augusto-leal",
+   "titulo": "Encontro com o Tempo — Augusto Leal",
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-encontro-com-o-tempo/",
+   "agenda": {
+    "data": "2026-11-13",
+    "data_fim": "2027-01-17",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-11-21-nacao-ile",
+   "titulo": "Nação Ilê",
+   "url": "https://ccbb.com.br/salvador/programacao/nacao-ile/",
+   "agenda": {
+    "data": "2026-11-21",
+    "data_fim": "2027-03-29",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-beach-farol-2027",
+   "titulo": "Réveillon Beach Farol 2027",
+   "url": "https://www.sympla.com.br/evento/reveillon-beach-farol-2027/3627227",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-blackout-reveillon",
+   "titulo": "Blackout Réveillon",
+   "url": "https://www.sympla.com.br/evento/blackout-reveillon/3661520",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-alambic-praia-2027",
+   "titulo": "Réveillon Alambic Praia 2027",
+   "url": "https://www.sympla.com.br/evento/reveillon-alambic-praia-2027/3594895",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-baluarte",
+   "titulo": "Réveillon Baluarte",
+   "url": "https://www.sympla.com.br/evento/reveillon-baluarte/3527985",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-02-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-02-01/3611922",
+   "agenda": {
+    "data": "2027-01-02",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-02",
+     "fim": "2027-01-02",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-09-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-09-01/3611933",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-09",
+     "fim": "2027-01-09",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-16-01/3611948",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-16",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-tom-ribeira-na-casa-da-mae",
+   "titulo": "Tom Ribeira na Casa da Mãe",
+   "url": "https://www.sympla.com.br/evento/tom-ribeira-na-casa-da-mae/3609930",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-16",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-deixa-eu-dancar-6-edicao",
+   "titulo": "Deixa Eu Dançar — 6ª edição",
+   "url": "https://www.sympla.com.br/evento/deixa-eu-dancar-6a-edicao-especial-de-verao/3655081",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-16",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-23-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-23-01/3611961",
+   "agenda": {
+    "data": "2027-01-23",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-23",
+     "fim": "2027-01-23",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-30-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-30-01/3611955",
+   "agenda": {
+    "data": "2027-01-30",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-30",
+     "fim": "2027-01-30",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-23-desfile-dos-palhacos-do-rio-vermelho-2027",
+   "titulo": "Desfile dos Palhaços do Rio Vermelho 2027",
+   "url": "https://www.salvadordabahia.com/eventos/desfile-dos-palhacos-do-rio-vermelho-2027/",
+   "agenda": {
+    "data": "2027-01-23",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-10-natal-de-salvador-2026",
+   "titulo": "Natal de Salvador 2026",
+   "url": "https://www.salvadordabahia.com/eventos/natal-de-salvador-2026-confira-programacao/",
+   "agenda": {
+    "data": "2026-12-10",
+    "data_fim": "2027-01-06",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-07-o-molho-ensaio-do-maridao",
+   "titulo": "O Molho — O Ensaio do Maridão 2027",
+   "url": "https://www.salvadordabahia.com/eventos/o-molho-o-ensaio-do-maridao-2027/",
+   "agenda": {
+    "data": "2027-01-07",
+    "data_fim": null,
+    "datas": [
+     "2027-01-07",
+     "2027-01-21"
+    ]
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-14-viva-bonfim-2027-bell-marques-e-tuca-fernandes",
+   "titulo": "Viva Bonfim 2027 — Bell Marques e Tuca Fernandes",
+   "url": "https://www.salvadordabahia.com/eventos/viva-bonfim-2027-recebe-bell-marques-e-tuca-fernandes/",
+   "agenda": {
+    "data": "2027-01-14",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-17-luiz-caldas-magia",
+   "titulo": "Luiz Caldas apresenta Magia",
+   "url": "https://www.salvadordabahia.com/eventos/luiz-caldas-apresenta-magia/",
+   "agenda": {
+    "data": "2027-01-17",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-30-maga-convida-2027-margareth-menezes-40-anos",
+   "titulo": "Maga Convida 2027 — Margareth Menezes, 40 anos de carreira",
+   "url": "https://www.salvadordabahia.com/eventos/maga-convida-2027-margareth-menezes-celebra-40-anos-de-carreira/",
+   "agenda": {
+    "data": "2027-01-30",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-02-02-enxaguada-de-yemanja-2027-carlinhos-brown",
+   "titulo": "Enxaguada de Yemanjá 2027 — Carlinhos Brown e convidados",
+   "url": "https://www.salvadordabahia.com/eventos/enxaguada-de-yemanja-2027-carlinhos-brown-e-convidados/",
+   "agenda": {
+    "data": "2027-02-02",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-vira-salvador-2027",
+   "titulo": "Réveillon Vira Salvador 2027",
+   "url": "https://www.bilheteriadigital.com/reveillon-vira-salvador-2027",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-suco-de-bahia",
+   "titulo": "Suco de Bahia",
+   "url": "https://www.bilheteriadigital.com/suco-de-bahia-16-de-janeiro",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-27-sarajane-bailinho-axe-pra-voce",
+   "titulo": "Sarajane — Bailinho Axé Pra Você",
+   "url": "https://www.salvadordabahia.com/eventos/sarajane-apresenta-bailinho-axe-pra-voce/",
+   "agenda": {
+    "data": "2026-12-27",
+    "data_fim": null,
+    "datas": [
+     "2026-12-27",
+     "2027-01-10"
+    ]
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-27-jammil-vamos-ver-o-por-do-sol",
+   "titulo": "Jammil e Uma Noites — Vamos Ver o Pôr do Sol (última edição de 2026)",
+   "url": "https://www.salvadordabahia.com/eventos/jammil-e-uma-noites-apresenta-vamos-ver-o-por-do-sol-ultima-edicao-de-2026/",
+   "agenda": {
+    "data": "2026-12-27",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-09-mudando-de-pele-tais-araujo",
+   "titulo": "Mudando de Pele — Taís Araujo",
+   "url": "https://www.salvadordabahia.com/eventos/tais-araujo-apresenta-espetaculo-mudando-de-pele/",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": "2027-01-24",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-17-milton-santos-imagem-e-pensamento",
+   "titulo": "Milton Santos: Imagem e Pensamento",
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-milton-santos-imagem-e-pensamento/",
+   "agenda": {
+    "data": "2026-12-17",
+    "data_fim": "2027-05-30",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-18-desvio-poetico-juca-goncalves",
+   "titulo": "Desvio Poético — O percurso fotográfico de Juca Gonçalves",
+   "url": "https://www.salvadordabahia.com/eventos/exposicao-desvio-poetico-o-percurso-fotografico-de-juca-goncalves/",
+   "agenda": {
+    "data": "2026-12-18",
+    "data_fim": "2027-01-16",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-09-osbrega-concerto-do-amor-vol-4",
+   "titulo": "OSBREGA Concerto do Amor — Volume 4",
+   "url": "http://www.ba.gov.br/cultura/noticias/2026-12/64174/osbrega-vol-4-chega-celebrando-o-amor-e-os-grandes-sucessos-da-musica",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-banjo-novo",
+   "titulo": "Réveillon Banjo Novo — O Nosso Réveillon",
+   "url": "https://www.pida.com.br/evento/reveillon-banjo-novo-o-nosso-reveillon",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-patamares",
+   "titulo": "Réveillon Patamares — Jau, Filhos de Jorge e Banda Êta",
+   "url": "https://www.pida.com.br/evento/reveillon-patamares",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-02-02-pagodiggo-yemanja",
+   "titulo": "Pagodiggo — Yemanjá",
+   "url": "https://www.bilheteriadigital.com/pagodiggo-yemanja-02-de-fevereiro",
+   "agenda": {
+    "data": "2027-02-02",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [
+    "a data 02/02 não aparece escrita na página do evento nem na da fonte"
+   ],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-05-15-emicida-racional",
+   "titulo": "Emicida — Racional",
+   "url": "https://www.bilheteriadigital.com/emicida-racional-15-de-maio",
+   "agenda": {
+    "data": "2027-05-15",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-15-bailaum-black-bang",
+   "titulo": "Bailaum Black Bang",
+   "url": "https://www.bilheteriadigital.com/bailaum-black-bang-15-de-janeiro",
+   "agenda": {
+    "data": "2027-01-15",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [
+    "a data 15/01 não aparece escrita na página do evento nem na da fonte"
+   ],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-07-ensaios-de-verao-embrazza",
+   "titulo": "Ensaios de Verão da Embrazza",
+   "url": "https://ingratickets.com.br/evento/ensaios-de-verao-da-embrazza/1010",
+   "agenda": {
+    "data": "2027-01-07",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [
+      "2027-01-07"
+     ],
+     "fim": [
+      "2027-01-08"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-26-jam-no-mam-26-de-dezembro",
+   "titulo": "JAM no MAM — 26 de dezembro",
+   "url": "https://www.sympla.com.br/evento/jam-no-mam-26-de-dezembro-de-2026/3681119",
+   "agenda": {
+    "data": "2026-12-26",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-26",
+     "fim": "2026-12-26",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-30-terreiro-de-crioulo",
+   "titulo": "Terreiro de Crioulo",
+   "url": "https://www.sympla.com.br/evento/terreiro-de-crioulo-salvador/3650520",
+   "agenda": {
+    "data": "2027-01-30",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-30",
+     "fim": "2027-01-30",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-07-ensaios-de-tatau",
+   "titulo": "Ensaios de Tatau",
+   "url": "https://www.sympla.com.br/evento/ensaios-de-tatau/3686987",
+   "agenda": {
+    "data": "2027-01-07",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-07",
+     "fim": "2027-01-08",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-23-baile-de-olhos-bem-abertos-miss-sueter-e-retrofolia",
+   "titulo": "Baile de Olhos Bem Abertos — Miss Suéter e Retrofolia",
+   "url": "https://www.sympla.com.br/evento/baile-de-olhos-bem-abertos-miss-sueter-e-retrofolia/3689752",
+   "agenda": {
+    "data": "2027-01-23",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-23",
+     "fim": "2027-01-23",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-22-moreno-veloso",
+   "titulo": "Moreno Veloso",
+   "url": "https://www.sympla.com.br/evento/moreno-veloso/3689569",
+   "agenda": {
+    "data": "2027-01-22",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-22",
+     "fim": "2027-01-22",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-leticia-fialho-na-casa-da-mae",
+   "titulo": "Letícia Fialho na Casa da Mãe",
+   "url": "https://www.sympla.com.br/evento/leticia-fialho-na-casa-da-mae/3684168",
+   "agenda": {
+    "data": "2026-12-28",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-28",
+     "fim": "2026-12-28",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-17-bahia-acena-maglore-e-ronei-jorge-e-os-ladroes-de-bicicleta",
+   "titulo": "Bahia Acena — Maglore e Ronei Jorge e Os Ladrões de Bicicleta",
+   "url": "https://www.sympla.com.br/evento/bahia-acena-apresenta-maglore-ronei-jorge-e-os-ladroes-de-bicicleta/3678904",
+   "agenda": {
+    "data": "2027-01-17",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-17",
+     "fim": "2027-01-17",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-04-amendoada-do-buja",
+   "titulo": "Amendoada do Buja",
+   "url": "https://www.sympla.com.br/evento/amendoada-do-buja/3685970",
+   "agenda": {
+    "data": "2027-01-04",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-04",
+     "fim": "2027-01-04",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-bailinho-de-quinta-a-fantasia",
+   "titulo": "Bailinho de Quinta à Fantasia",
+   "url": "https://www.sympla.com.br/evento/bailinho-de-quinta-a-fantasia/3686951",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-16",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-22-the-dead-billies-vivendo-do-ocio-dia-quente",
+   "titulo": "The Dead Billies + Vivendo do Ócio — Dia Quente",
+   "url": "https://www.sympla.com.br/evento/the-dead-billies-vivendo-do-ocio-dia-quente/3682183",
+   "agenda": {
+    "data": "2027-01-22",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-22",
+     "fim": "2027-01-22",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-08-roda-de-samba-do-grupo-botequim-primeira-do-ano",
+   "titulo": "Roda de Samba do Grupo Botequim — primeira do ano",
+   "url": "https://www.sympla.com.br/evento/roda-de-samba-do-grupo-botequim-primeira-do-ano/3686296",
+   "agenda": {
+    "data": "2027-01-08",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-08",
+     "fim": "2027-01-09",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-29-tyler-night",
+   "titulo": "Tyler Night",
+   "url": "https://www.sympla.com.br/evento/tyler-night-salvador-ba/3687308",
+   "agenda": {
+    "data": "2027-01-29",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-29",
+     "fim": "2027-01-30",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-10-lavagem-do-horto",
+   "titulo": "Lavagem do Horto",
+   "url": "https://www.sympla.com.br/evento/lavagem-do-horto/3683995",
+   "agenda": {
+    "data": "2027-01-10",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-10",
+     "fim": "2027-01-10",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-08-sofia-pitta-pureza-selvagem",
+   "titulo": "Sofia Pitta — Pureza Selvagem",
+   "url": "https://www.sympla.com.br/evento/sofia-pitta-pureza-selvagem/3686980",
+   "agenda": {
+    "data": "2027-01-08",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-08",
+     "fim": "2027-01-08",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-samba-deloya",
+   "titulo": "Samba Deloyá",
+   "url": "https://www.sympla.com.br/evento/samba-deloya-2-9-16-e-30-dez/3669519",
+   "agenda": {
+    "data": "2026-12-30",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [
+    "a página diz que começa em 02/12; a agenda diz 30/12"
+   ],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-02",
+     "fim": "2026-12-31",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-sad-girls-especial-lana-del-rey-billie-eilish-e-taylor-swift",
+   "titulo": "Sad Girls — Especial Lana Del Rey, Billie Eilish e Taylor Swift",
+   "url": "https://www.sympla.com.br/evento/sad-girls-especial-lana-del-rey-billie-eilish-e-taylor-swift-salvador-ba/3686067",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-17",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-09-daniel-ferreira-em-uma-noite-de-comedia-de-verao",
+   "titulo": "Daniel Ferreira em: Uma Noite de Comédia de Verão",
+   "url": "https://www.sympla.com.br/evento/daniel-ferreira-em-uma-noite-de-comedia-de-verao-09jan/3682077",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": [
+     "2027-01-09",
+     "2027-01-10",
+     "2027-01-22",
+     "2027-01-24",
+     "2027-01-31"
+    ]
+   },
+   "problemas": [],
+   "aviso": [
+    "os dias 10/01, 22/01, 24/01, 31/01 não aparecem escritos na página"
+   ],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-09",
+     "fim": "2027-01-09",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-07-julia-branco-e-uyara-torrente-em-mensagem-de-amor",
+   "titulo": "Julia Branco e Uyara Torrente em \"Mensagem de Amor\"",
+   "url": "https://www.sympla.com.br/evento/julia-branco-e-uyara-torrente-em-mensagem-de-amor/3675324",
+   "agenda": {
+    "data": "2027-01-07",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-07",
+     "fim": "2027-01-07",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-08-frank-menezes-em-aleluia",
+   "titulo": "Frank Menezes em Aleluia",
+   "url": "https://www.sympla.com.br/evento/frank-menezes-em-aleluia/3688344",
+   "agenda": {
+    "data": "2027-01-08",
+    "data_fim": null,
+    "datas": [
+     "2027-01-08",
+     "2027-01-15",
+     "2027-01-22",
+     "2027-01-29"
+    ]
+   },
+   "problemas": [],
+   "aviso": [
+    "os dias 15/01, 22/01 não aparecem escritos na página"
+   ],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-08",
+     "fim": "2027-01-29",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-23-seu-pereira",
+   "titulo": "Seu Pereira",
+   "url": "https://www.sympla.com.br/evento/seu-pereira-em-salvador-ba/3686799",
+   "agenda": {
+    "data": "2027-01-23",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-23",
+     "fim": "2027-01-23",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-29-bate-lata",
+   "titulo": "Bate Lata",
+   "url": "https://www.sympla.com.br/evento/bate-lata-29-12/3688566",
+   "agenda": {
+    "data": "2026-12-29",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-29",
+     "fim": "2026-12-30",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-sem-fronteiras-2027",
+   "titulo": "Réveillon Sem Fronteiras 2027",
+   "url": "https://www.sympla.com.br/evento/reveillon-sem-fronteiras-2027/3687543",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-reveillon-casa-de-castro-alves-2a-edicao",
+   "titulo": "Réveillon Casa de Castro Alves — 2ª edição",
+   "url": "https://www.sympla.com.br/evento/reveillon-casa-castro-alves-2a-edicao/3667365",
+   "agenda": {
+    "data": "2026-12-31",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-31",
+     "fim": "2027-01-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-10-resenha-do-samba",
+   "titulo": "Resenha do Samba",
+   "url": "https://www.sympla.com.br/evento/resenha-do-samba/3676177",
+   "agenda": {
+    "data": "2027-01-10",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-10",
+     "fim": "2027-01-10",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-noite-freak-verao-eletronico-aniversario-de-4-anos",
+   "titulo": "Noite Freak — Verão Eletrônico (aniversário de 4 anos)",
+   "url": "https://www.sympla.com.br/evento/noite-freak-verao-eletronico-aniversario-4-anos-freak/3640244",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-17",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-03-06-festival-pagode-por-elas-ano-3",
+   "titulo": "Festival Pagode Por Elas — Ano 3",
+   "url": "https://www.sympla.com.br/evento/festival-pagode-por-elas-ano-3/3591860",
+   "agenda": {
+    "data": "2027-03-06",
+    "data_fim": "2027-03-07",
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-03-06",
+     "fim": "2027-03-07",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-26-ultima-revoada-do-ano",
+   "titulo": "Última Revoada do Ano",
+   "url": "https://www.sympla.com.br/evento/ultima-revoada-do-ano/3681280",
+   "agenda": {
+    "data": "2026-12-26",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-26",
+     "fim": "2026-12-27",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-16-break-de-verao-8a-edicao",
+   "titulo": "Break de Verão — 8ª edição",
+   "url": "https://www.sympla.com.br/evento/break-de-verao-8a-edicao/3675567",
+   "agenda": {
+    "data": "2027-01-16",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-16",
+     "fim": "2027-01-16",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-quarta-jazz-com-jordi-amorim",
+   "titulo": "Quarta-Jazz com Jordi Amorim",
+   "url": "https://www.sympla.com.br/evento/quarta-jazz-com-jordi-amorim-na-casa-da-mae/3669634",
+   "agenda": {
+    "data": "2026-12-30",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2026-12-30",
+     "fim": "2026-12-30",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-02-bia-ferreira-e-ellen-oleria",
+   "titulo": "Bia Ferreira e Ellen Oléria",
+   "url": "https://www.sympla.com.br/evento/bia-ferreira-e-ellen-oleria/3690163",
+   "agenda": {
+    "data": "2027-01-02",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-02",
+     "fim": "2027-01-02",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-08-cheiro-de-couro",
+   "titulo": "Cheiro de Couro",
+   "url": "https://www.sympla.com.br/evento/cheiro-de-couro/3689533",
+   "agenda": {
+    "data": "2027-01-08",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-08",
+     "fim": "2027-01-08",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-12-jarbas-bittencourt",
+   "titulo": "Jarbas Bittencourt",
+   "url": "https://www.sympla.com.br/evento/jarbas-bittencourt-12-01-27/3689550",
+   "agenda": {
+    "data": "2027-01-12",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-12",
+     "fim": "2027-01-12",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-17-sambaile-do-raffa-2027",
+   "titulo": "Sambaile do Raffa 2027",
+   "url": "https://www.sympla.com.br/evento/sambaile-do-raffa-2027-chegou/3688019",
+   "agenda": {
+    "data": "2027-01-17",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-17",
+     "fim": "2027-01-17",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-29-bumbum-astral",
+   "titulo": "Bumbum Astral",
+   "url": "https://www.sympla.com.br/evento/bumbum-astral/3689581",
+   "agenda": {
+    "data": "2027-01-29",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-29",
+     "fim": "2027-01-29",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-02-13-let-s-go-indies",
+   "titulo": "Let's Go Indies",
+   "url": "https://www.sympla.com.br/evento/let-s-go-indies-salvador-ba/3689669",
+   "agenda": {
+    "data": "2027-02-13",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-02-13",
+     "fim": "2027-02-14",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-02-20-doroteia-vai-a-guerra",
+   "titulo": "Dorotéia Vai à Guerra",
+   "url": "https://www.sympla.com.br/evento/doroteia-vai-a-guerra/3683181",
+   "agenda": {
+    "data": "2027-02-20",
+    "data_fim": null,
+    "datas": [
+     "2027-02-20",
+     "2027-02-27",
+     "2027-03-06",
+     "2027-03-13"
+    ]
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-02-20",
+     "fim": "2027-03-13",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-03-14-ballet-de-kiev-o-lago-dos-cisnes",
+   "titulo": "Ballet de Kiev — O Lago dos Cisnes",
+   "url": "https://bileto.sympla.com.br/event/131971",
+   "agenda": {
+    "data": "2027-03-14",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-04-11-vice-versa-arnaldo-antunes-e-adriana-calcanhotto",
+   "titulo": "Vice Versa — Arnaldo Antunes e Adriana Calcanhotto",
+   "url": "https://bileto.sympla.com.br/event/130706",
+   "agenda": {
+    "data": "2027-04-11",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-02-28-yamandu-costa",
+   "titulo": "Yamandu Costa",
+   "url": "https://bileto.sympla.com.br/event/129400",
+   "agenda": {
+    "data": "2027-02-28",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-02-26-beatles-abbey-road-the-ultimate-tribute",
+   "titulo": "Beatles Abbey Road — The Ultimate Tribute",
+   "url": "https://bileto.sympla.com.br/event/129732",
+   "agenda": {
+    "data": "2027-02-26",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-02-26-stand-up-com-welson-nunes",
+   "titulo": "Stand Up com Wêlson Nunes",
+   "url": "https://bileto.sympla.com.br/event/129609",
+   "agenda": {
+    "data": "2027-02-26",
+    "data_fim": null,
+    "datas": [
+     "2027-02-26",
+     "2027-02-27"
+    ]
+   },
+   "problemas": [],
+   "aviso": [],
+   "manual": true
+  },
+  {
+   "id": "2027-01-06-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-06-01/3677885",
+   "agenda": {
+    "data": "2027-01-06",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-06",
+     "fim": "2027-01-06",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-13-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-13-01/3677888",
+   "agenda": {
+    "data": "2027-01-13",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-13",
+     "fim": "2027-01-13",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-20-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-20-01/3677892",
+   "agenda": {
+    "data": "2027-01-20",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-20",
+     "fim": "2027-01-20",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-27-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra-27-01/3677898",
+   "agenda": {
+    "data": "2027-01-27",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-01-27",
+     "fim": "2027-01-27",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-02-01-caminhada-salvador-negra",
+   "titulo": "Caminhada Salvador Negra",
+   "url": "https://www.sympla.com.br/evento/caminhada-salvador-negra/3677904",
+   "agenda": {
+    "data": "2027-02-01",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": {
+     "ini": "2027-02-01",
+     "fim": "2027-02-01",
+     "cancelado": false
+    },
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2026-12-26-baile-de-todas-as-cores-aila-menezes",
+   "titulo": "Baile de Todas as Cores — Aila Menezes",
+   "url": "https://www.ba.gov.br/cultura/noticias/2026-12/64176/verao-no-pelo-aila-menezes-sarajane-luciano-calazans-e-gabriel-mercury",
+   "agenda": {
+    "data": "2026-12-26",
+    "data_fim": null,
+    "datas": null
+   },
+   "problemas": [],
+   "aviso": [],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  },
+  {
+   "id": "2027-01-09-a-vida-e-um-cabare",
+   "titulo": "A Vida é um Cabaré — Cia. Baiana de Patifaria",
+   "url": "https://www.salvadordabahia.com/eventos/espetaculo-a-vida-e-um-cabare-temporada-de-verao-2027/",
+   "agenda": {
+    "data": "2027-01-09",
+    "data_fim": null,
+    "datas": [
+     "2027-01-09",
+     "2027-01-16",
+     "2027-01-23",
+     "2027-01-30",
+     "2027-02-06",
+     "2027-02-13",
+     "2027-02-20",
+     "2027-02-27"
+    ]
+   },
+   "problemas": [],
+   "aviso": [
+    "os dias 16/01, 23/01, 30/01, 06/02, 13/02, 20/02 não aparecem escritos na página"
+   ],
+   "fonte": {
+    "sympla": null,
+    "jsonld": {
+     "ini": [],
+     "fim": []
+    }
+   }
+  }
+ ]
+}
