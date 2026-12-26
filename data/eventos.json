@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T10:30:00-03:00",
+ "atualizado_em": "2026-12-26T11:00:00-03:00",
  "cidade": "Salvador, BA",
  "eventos": [
   {
@@ -5007,18 +5007,18 @@
    "categoria": "Música e cultura popular",
    "data": "2026-12-27",
    "data_fim": null,
-   "horario": "Consulte a fonte",
+   "horario": "27/12 às 17h; 10/01 consulte a fonte",
    "local": "Largo Tereza Batista",
    "bairro": "Pelourinho",
    "cidade": "Salvador",
-   "descricao": "Sarajane apresenta o Bailinho Axé Pra Você no Centro Histórico, em dois dias: 27 de dezembro e 10 de janeiro.",
+   "descricao": "Sarajane apresenta o Bailinho Axé Pra Você no Centro Histórico, em 27 de dezembro (com participações de Tais Nader, Luciano Calazans e Gabriel Mercury) e 10 de janeiro.",
    "preco": "Gratuito",
    "gratuito": true,
    "noite": false,
    "url": "https://www.salvadordabahia.com/eventos/sarajane-apresenta-bailinho-axe-pra-voce/",
    "fonte_nome": "Salvador da Bahia — agenda oficial",
    "fonte_url": "https://www.salvadordabahia.com/eventos/sarajane-apresenta-bailinho-axe-pra-voce/",
-   "verificado_em": "2026-12-21T09:40:00-03:00",
+   "verificado_em": "2026-12-26T11:00:00-03:00",
    "imagem": "https://www.salvadordabahia.com/wp-content/uploads/2026/12/sarajane_divulgacao-4.jpeg",
    "datas": [
     "2026-12-27",
@@ -6207,6 +6207,56 @@
    "fonte_url": "https://www.sympla.com.br/eventos/salvador-ba",
    "verificado_em": "2026-12-26T10:30:00-03:00",
    "imagem": "https://images.sympla.com.br/69652a82905c0-lg.jpg"
+  },
+  {
+   "id": "2026-12-26-baile-de-todas-as-cores-aila-menezes",
+   "titulo": "Baile de Todas as Cores — Aila Menezes",
+   "categoria": "Música e cultura popular",
+   "data": "2026-12-26",
+   "data_fim": null,
+   "horario": "A partir das 19h",
+   "local": "Largo Quincas Berro d'Água",
+   "bairro": "Pelourinho",
+   "cidade": "Salvador",
+   "descricao": "Show de Aila Menezes na programação Verão no Pelô.",
+   "preco": "Contribuição espontânea, a partir de R$ 20",
+   "gratuito": false,
+   "noite": false,
+   "url": "https://www.ba.gov.br/cultura/noticias/2026-12/64176/verao-no-pelo-aila-menezes-sarajane-luciano-calazans-e-gabriel-mercury",
+   "fonte_nome": "SecultBA — notícias",
+   "fonte_url": "https://www.ba.gov.br/cultura/noticias",
+   "verificado_em": "2026-12-26T11:00:00-03:00",
+   "imagem": "https://www.ba.gov.br/cultura/sites/site-secult/files/2026-12/Topo_Site.png"
+  },
+  {
+   "id": "2027-01-09-a-vida-e-um-cabare",
+   "titulo": "A Vida é um Cabaré — Cia. Baiana de Patifaria",
+   "categoria": "Teatro, dança e humor",
+   "data": "2027-01-09",
+   "data_fim": null,
+   "datas": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13",
+    "2027-02-20",
+    "2027-02-27"
+   ],
+   "horario": "Sábados, 19h",
+   "local": "Teatro Módulo",
+   "bairro": "Pituba",
+   "cidade": "Salvador",
+   "descricao": "Temporada de verão do espetáculo da Cia. Baiana de Patifaria, aos sábados.",
+   "preco": "Consulte a fonte",
+   "gratuito": false,
+   "noite": false,
+   "url": "https://www.salvadordabahia.com/eventos/espetaculo-a-vida-e-um-cabare-temporada-de-verao-2027/",
+   "fonte_nome": "Salvador da Bahia — agenda oficial",
+   "fonte_url": "https://www.salvadordabahia.com/eventos/espetaculo-a-vida-e-um-cabare-temporada-de-verao-2027/",
+   "verificado_em": "2026-12-26T11:00:00-03:00",
+   "imagem": "https://www.salvadordabahia.com/wp-content/uploads/2026/12/a-vida-e-um-cabare-2027.jpeg"
   }
  ]
 }
