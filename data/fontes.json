@@ -1064,6 +1064,14 @@
    "tipo": "rede social",
    "status_acesso": "consulta manual (página pública do Instagram)",
    "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Meu Bilhete",
+   "source_url": "https://www.meubilhete.com.br/",
+   "cidade": "Salvador",
+   "tipo": "bilheteria",
+   "status_acesso": "consulta pelo navegador (página montada no navegador)",
+   "ultima_consulta": "2026-12-28T13:40:00-03:00"
   }
  ],
  "ultima_checagem_automatica": "2026-12-21T20:06:11.101Z"

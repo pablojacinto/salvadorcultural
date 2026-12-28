@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T11:30:00-03:00",
+ "atualizado_em": "2026-12-28T13:40:00-03:00",
  "cidade": "Salvador, BA",
  "eventos": [
   {
@@ -6366,6 +6366,26 @@
     "2027-01-10",
     "2027-01-17"
    ]
+  },
+  {
+   "id": "2026-12-28-pre-reveillon-cortejo-afro",
+   "titulo": "Pré-Réveillon do Cortejo Afro, com Márcio Victor",
+   "categoria": "Música e cultura popular",
+   "data": "2026-12-28",
+   "data_fim": null,
+   "horario": "A partir das 20h",
+   "local": "Praça Tieta",
+   "bairro": "Pelourinho",
+   "cidade": "Salvador",
+   "descricao": "Edição especial dos Ensaios de Verão do Cortejo Afro, com participação de Márcio Victor. O grupo convida o público a ir de branco. Classificação 18 anos.",
+   "preco": "R$ 100 (meia) e R$ 200 (inteira), mais taxa",
+   "gratuito": false,
+   "noite": true,
+   "url": "https://www.meubilhete.com.br/pre-reveillon-cortejo-afro-2026",
+   "fonte_nome": "Meu Bilhete",
+   "fonte_url": "https://www.meubilhete.com.br/",
+   "verificado_em": "2026-12-28T13:40:00-03:00",
+   "imagem": "https://static-meubilhete.s3.dualstack.us-east-1.amazonaws.com/event/78d16fd4-fc4e-4b42-bb93-1bf68759c097-imageWeb.jpg"
   }
  ]
 }
