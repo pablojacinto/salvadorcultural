@@ -1,0 +1,262 @@
+{
+ "eventos": [
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-baluarte/3527985",
+   "nome": "Reveillon Baluarte",
+   "inicio": "2026-12-31 22:00:00",
+   "fim": "2027-01-01 04:00:00",
+   "local": "Chácara Baluarte",
+   "complemento": "",
+   "endereco": "Ladeira do Baluarte",
+   "bairro": "Santo antonio",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6a71f35d92a6e.png",
+   "descricao": "Réveillon Baluarte 2027: uma virada inesquecível no coração do Santo Antônio Além do CarmoNo dia 31 de dezembro, a partir das 22h, a Chácara Baluarte, um dos espaços mais charmosos e exclusivos de Salvador, recebe o Réveillon Baluarte 2027. Localizada no histórico bairro do Santo Antônio Além do Carmo, a casa oferece uma vista privilegiada da Baía de Todos-os-Santos e o cenário perfeito para celebrar a chegada do novo ano.A noite será embalada por Alinne Rosa, Bailinho de Quinta e Cortejo Afro, reunindo música, energia e a essência da cultura baiana em uma experiência única.O evento contará com Open Bar Premium, com cerveja, refrigerante, água, vodka, whisky 12 anos, gin importado e água tônica, garantindo conforto e uma celebração à altura da ocasião.Ingressos à venda pela Sympla."
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-da-baia-2027/3521775",
+   "nome": "Réveillon da Baía 2027",
+   "inicio": "2026-12-31 22:00:00",
+   "fim": "2027-01-01 06:00:00",
+   "local": "Igreja Santo Antônio da Barra",
+   "complemento": "",
+   "endereco": "Praça Santo Antônio da Barra, 1",
+   "bairro": "Barra",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b1c196971597.jpg",
+   "descricao": "O Réveillon da Baía chega à sua 26ª edição para celebrar a chegada de 2027 em uma noite marcada por muita celebração, boas vibrações e energia lá em cima!Realizada em um dos cenários mais encantadores de Salvador, na Igreja Santo Antônio da Barra, a festa conquistou, ao longo dos anos, o reconhecimento e a fidelidade do público, tornando-se uma das celebrações de Ano Novo mais tradicionais e aguardadas da cidade.Com uma infraestrutura completa, serviços de qualidade e uma programação artística especial, o evento se destaca pela experiência All Inclusive, que reúne conforto, entretenimento e gastronomia em um dos cartões-postais mais marcantes da Barra.O cenário que dá nome à festa fica de frente para a Baía de Todos os Santos, nos jardins da Igreja Santo Antônio da Barra. Com uma estrutura ao ar livre e uma vista privilegiada para o mar, o espaço proporciona uma experiência única, conectando o público à natureza e à beleza do lugar.Para tornar a experiência ainda mais completa, o Réveillon da Baía conta com diferentes ambientes e serviços, como salão com mesas e cadeiras, palco e pista de dança, área de buffet, mirante da igreja com petiscos, Espaço Kids com brincantes e enfermaria"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/bia-ferreira-e-ellen-oleria/3690163",
+   "nome": "BIA FERREIRA E ELLEN OLÉRIA",
+   "inicio": "2027-01-02 21:00:00",
+   "fim": "2027-01-02 23:30:00",
+   "local": "Casa da Mãe",
+   "complemento": "",
+   "endereco": "Rua Guedes Cabral, 81",
+   "bairro": "Rio Vermelho",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b2eda1282e3c.jpg",
+   "descricao": "SOBRE BIA FERREIRA E ELLEN OLÉRIA JUNTASQuando duas das vozes mais potentes da música brasileira contemporânea dividem o mesmopalco, o encontro deixa de ser um show e se transforma em um acontecimento.Bia Ferreira e Ellen Oléria reúnem suas trajetórias em uma apresentação inédita que celebra aforça da música como espaço de afeto, liberdade e conexão.Juntas, elas constroem um espetáculo raro: duas artistas de enorme potência criativa e vocalcompartilhando repertórios, violões, harmonias e histórias em um encontro que celebra a músicabrasileira em toda a sua diversidade. Um show emocionante, intenso e inesquecível. Daquelesraros que ficam para sempre na memória de quem presencial ."
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-alerta-praia-2027/3599370",
+   "nome": "RÉVEILLON ALERTA PRAIA 2027",
+   "inicio": "2026-12-31 21:00:00",
+   "fim": "2027-01-01 04:00:00",
+   "local": "ALERTA PRAIA BAR",
+   "complemento": "LOJA 17",
+   "endereco": "Rua Aristídes Milton, 516",
+   "bairro": "Itapuã",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6ad76a7d4a66b.png",
+   "descricao": " RÉVEILLON 2027 – ALERTA PRAIA CAMAROTE – OPEN BAR PREMIUM:Uma experiência premium para quem quer celebrar a chegada de 2027 com mais conforto, exclusividade e serviço! Whisky 12 anos, gin, vodka e energético;Cervejas heineken e amstel; Refrigerantes, água com e sem gás; Vista para o palco principal e para o palco alternativo; Banheiros climatizados; Serviço de garçom; Acesso ao Gramado. GRAMADO – OPEN BARUma experiência à beira-mar, com localização privilegiada para curtir os shows e brindar a chegada do novo ano! Cerveja amstel; Refrigerantes, água com e sem gás; Vista privilegiada para o palco principal e para o palco alternativo; Formato pista, com espaço de descanso para maior conforto. PRAIA – OPEN BARA experiência pé na areia para quem quer começar 2027 de frente para o mar, com música, open bar e toda a energia do Réveillon Alerta Praia! Cerveja amstel; Refrigerantes, água com e sem gás; Vista para o palco principal. ACOMODAÇÃO NOS ESPAÇOS COM MESA E CADEIRA:Mesas com 4 cadeiras, de uso compartilhado.Cada ingresso individual dá direito a 1 (um) assento, não garantindo mesa exclusiva.Ocupação dos lugares por ordem de chegada.É permitido trazer espumante, taças em acrílico e "
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/ensaios-de-tatau/3686987",
+   "nome": "ENSAIOS DE TATAU",
+   "inicio": "2027-01-07 20:00:00",
+   "fim": "2027-01-08 00:30:00",
+   "local": "Casa Rosa Salvador",
+   "complemento": "",
+   "endereco": "Praça Colombo, 106",
+   "bairro": "Rio Vermelho",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b269400916b6.png",
+   "descricao": "Tatau anuncia segundo Ensaio de Verão para 07 de janeiro, na Casa RosaA estação mais esperada do ano em Salvador já começa a ganhar ritmo ao som de Tatau. O cantor anunciou a segunda edição do seu Ensaio de Verão, dia 07 de janeiro (quinta-feira), às 20h, na Casa Rosa, no Rio Vermelho. A noite contará ainda com show de abertura da cantora Jéssica Montez, que será responsável por aquecer o público antes do anfitrião tomar conta do palco. A proposta é reunir os fãs em uma noite de música, dança e celebração, &nbsp;curtindo a temporada de verão com um repertório cheio de energia e sucessos que marcam a trajetória de Tatau. Conhecido pela força vocal e presença de palco, o cantor e compositor baiano prepara um show que promete reunir músicas que atravessam gerações e mantêm viva a energia do Carnaval e do verão. A proposta é transformar a estreia dos ensaios em uma celebração, com clima de festa do início ao fim. “Estou preparando uma noite especial, com um repertório cheio de músicas da minha história e que o público canta comigo por onde passo. Vai ser uma festa de muita energia, alegria e conexão, com todo mundo cantando e dançando do início ao fim. Vamos curtir o verão do jeito que"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/reveillon-mercure-boulevard-by-le-vin/3658256",
+   "nome": "REVEILLON MERCURE BOULEVARD BY LE VIN",
+   "inicio": "2026-12-31 19:00:00",
+   "fim": "2027-01-01 03:00:00",
+   "local": "Le Vin Mercure Salvador Boulevard",
+   "complemento": "",
+   "endereco": "Rua Ewerton Visco, 160",
+   "bairro": "Caminho das árvores",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6afc670d2db0f.png",
+   "descricao": "RÉVEILLON 2027UM NOVO TEMPOMERCURE BOULEVARD BY LE VINUma noite para celebrar novos começos, brindar a vida e receber 2027 com experiências inesquecíveis.All inclusive premium&nbsp;Atrações: Criando Caso e Thay Brava&nbsp;"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/carnadom-2027/3685602",
+   "nome": "CarnaDOM 2027",
+   "inicio": "2027-01-31 12:00:00",
+   "fim": "2027-01-31 21:00:00",
+   "local": "Dom Lambão Restaurante",
+   "complemento": "",
+   "endereco": "Alameda Pádua, 302",
+   "bairro": "Pituba",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 31,
+    "name": "sociedade-e-cultura",
+    "description": "Sociedade e cultura",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "sociedade-e-cultura"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b2adc8725acb.png",
+   "descricao": "CARNADOM 2027 | O Carnaval começa no Dom! O nosso encontro mais esperado do verão está de volta!Depois de uma edição com ingressos esgotados, o Carnadom chega à sua quarta edição, celebrando a alegria do Carnaval de Salvador e o encanto da Festa de Iemanjá.No domingo, 31 de janeiro, o Dom Lambão da Pituba será novamente o ponto de encontro de amigos, famílias e foliões apaixonados pelo verão baiano.Uma festa que nasceu entre amigos, cresceu e se tornou uma das tradições mais especiais da família Dom Lambão.E PREPARE-SE PARA MUITA FOLIA! Nossa concentração começa com DJ, drinks de boas-vindas, aquele caldinho de sururu que não pode faltar e muita energia para aquecer os motores.Depois, é hora de caprichar no brilho e ocupar as ruas da Pituba ao som da fanfarra. Música, dança, encontros e boas histórias, do jeito que só Salvador sabe proporcionar.OLHA QUEM VAI ANIMAR NOSSA FESTA!FanfarraDJ FrancazTiri de CastroE uma atração surpresa!QUAL É A SUA VIBE NO CARNADOM? SOU CERVEJEIRO!1 abadá exclusivo1 copo personalizado1 caldo de sururu5 cervejas Amstel1 água mineral SOU DOS DRINKS!1 abadá exclusivo1 copo personalizado1 caldo de sururu3 drinks de gin ou vodka1 água mineral KIT INFANTIL1 a"
+  },
+  {
+   "url": "https://www.sympla.com.br/evento/terreiro-de-crioulo-salvador/3650520",
+   "nome": "Terreiro de Crioulo - Salvador",
+   "inicio": "2027-01-30 13:00:00",
+   "fim": "2027-01-30 22:30:00",
+   "local": "Pátio da Ordem Terceira ",
+   "complemento": "",
+   "endereco": "Rua da Ordem Terceira, 2",
+   "bairro": "Centro Histórico ",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "categoria": {
+    "id": 27,
+    "name": "musica",
+    "description": "Música",
+    "vertical": "ENTRETENIMENTO",
+    "slug": "musica"
+   },
+   "tipo": "NORMAL",
+   "online": null,
+   "cancelado": false,
+   "imagem": "https://images.sympla.com.br/6b09805f844a3.png",
+   "descricao": ""
+  }
+ ],
+ "bileto": [
+  {
+   "url": "https://bileto.sympla.com.br/event/128831",
+   "txt": "Festival de Verão de Salvador 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131218",
+   "txt": "Parque Inflável Turma da Mônica | Salvador"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/115825",
+   "txt": "Visita ao Museu da Misericórdia"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131971",
+   "txt": "Ballet de Kiev – World Ballet Tour apresenta O Lago dos Cisnes em Salvador"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131307",
+   "txt": "Sarau Du Brown | 10 JAN"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128560",
+   "txt": "Cartões BB Visa | Festival de Verão 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130559",
+   "txt": "O CÉU DA LÍNGUA COM GREGÓRIO DUVIVIER"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/129581",
+   "txt": "Réveillon Celebrate 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131424",
+   "txt": "Margareth Menezes: Maga Convida 2027"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/131784",
+   "txt": "OSBREGA Concerto do Amor – Volume 4"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/129188",
+   "txt": "Chico Chico"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/129609",
+   "txt": "STAND UP COM WÊLSON NUNES"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128755",
+   "txt": "João Bosco 80 Anos"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/130706",
+   "txt": "VICE VERSA - ARNALDO ANTUNES E ADRIANA CALCANHOTTO"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128551",
+   "txt": "TERAPIA, com Marcelo Serrado"
+  },
+  {
+   "url": "https://bileto.sympla.com.br/event/128557",
+   "txt": "STAND UP COM JHORDAN MATHEUS - TEMPORADA DE VERÃO"
+  }
+ ]
+}
