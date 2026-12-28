@@ -918,7 +918,7 @@
    "source_url": "https://agenda.salvador.br/eventos",
    "cidade": "Salvador",
    "tipo": "agenda",
-   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "status_acesso": "consulta manual (não respondeu à coleta automática em 28/12/2026)",
    "ultima_consulta": "2026-12-28T13:30:00-03:00"
   },
   {
@@ -958,7 +958,7 @@
    "source_url": "https://www.metro1.com.br/noticias/cultura",
    "cidade": "Salvador",
    "tipo": "imprensa",
-   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "status_acesso": "consulta manual (não respondeu à coleta automática em 28/12/2026)",
    "ultima_consulta": "2026-12-28T13:30:00-03:00"
   },
   {

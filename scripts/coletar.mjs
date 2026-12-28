@@ -150,12 +150,10 @@ const PAGINAS = [
   ["icba", "https://www.icba.com.br/", null],
   ["museucostapinto", "https://www.museucostapinto.com.br/", null],
   // fontes acrescentadas em 28/12/2026 (pedido do Pablo de ampliar as fontes)
-  ["agendasalvadorbr", "https://agenda.salvador.br/eventos", /agenda\.salvador\.br\/evento/],
   ["fever", "https://feverup.com/pt/salvador", /feverup\.com\/m\/\d+/],
   ["fgm-noticias", "https://fgm.salvador.ba.gov.br/", /fgm\.salvador\.ba\.gov\.br\/[a-z0-9-]{25,}\/?$/, "noticia"],
   ["imp-bnhall", "https://www.bahianoticias.com.br/bnhall/enjoy", /bahianoticias\.com\.br\/bnhall\/enjoy\/\d+-/, "noticia"],
   ["imp-muitainformacao", "https://muitainformacao.com.br/cultura/", /muitainformacao\.com\.br\/cultura\/[a-z0-9-]{25,}/, "noticia"],
-  ["imp-metro1", "https://www.metro1.com.br/noticias/cultura", /metro1\.com\.br\/noticias\/cultura\/\d+/, "noticia"],
   ["imp-bahiaba", "https://bahia.ba/entretenimento/", /bahia\.ba\/entretenimento\/[a-z0-9-]{20,}/, "noticia"],
   ["imp-ibahia", "https://www.ibahia.com/agenda-cultural", /ibahia\.com\/agenda-cultural\/[a-z0-9-]{20,}/, "noticia"],
   ["imp-aratuon", "https://aratuon.com.br/entretenimento/", /aratuon\.com\.br\/entretenimento\/[a-z0-9-]{20,}/, "noticia"],
