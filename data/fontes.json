@@ -9,7 +9,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -21,7 +21,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T07:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -33,7 +33,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -45,7 +45,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -57,7 +57,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "bloqueou acesso automático (HTTP 429)"
    }
   },
@@ -69,7 +69,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -81,7 +81,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -93,7 +93,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -105,7 +105,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -117,7 +117,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "sem resposta em 20s"
    }
   },
@@ -129,7 +129,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -141,8 +141,8 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -153,7 +153,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -165,7 +165,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -177,7 +177,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -189,7 +189,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -201,7 +201,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -213,7 +213,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -225,7 +225,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -237,7 +237,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -249,7 +249,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -261,7 +261,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -273,7 +273,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -285,7 +285,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -297,7 +297,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -309,7 +309,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -321,7 +321,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -333,7 +333,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -345,8 +345,8 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -357,7 +357,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -369,8 +369,8 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -381,8 +381,8 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -393,8 +393,8 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -405,7 +405,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -417,7 +417,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -429,7 +429,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -441,7 +441,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -453,7 +453,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -465,7 +465,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -477,7 +477,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -489,8 +489,8 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -501,7 +501,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -513,7 +513,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -525,7 +525,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -537,7 +537,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -549,7 +549,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -561,7 +561,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -573,7 +573,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -585,7 +585,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -597,7 +597,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -609,7 +609,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -621,7 +621,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -633,7 +633,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -645,7 +645,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -657,7 +657,7 @@
    "status_acesso": "ainda não consultada",
    "ultima_consulta": null,
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -669,7 +669,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -681,7 +681,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -693,7 +693,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -705,7 +705,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -717,7 +717,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -729,7 +729,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -741,8 +741,8 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "respondeu"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "erro HTTP 405"
    }
   },
   {
@@ -753,7 +753,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -765,7 +765,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
@@ -777,7 +777,7 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -789,8 +789,8 @@
    "status_acesso": "acessível (consulta manual pelo navegador)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -801,7 +801,7 @@
    "status_acesso": "lida como pista (perfil público; eventos confirmados na fonte oficial)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -813,7 +813,7 @@
    "status_acesso": "lida como pista (perfil público; eventos confirmados na fonte oficial)",
    "ultima_consulta": "2026-11-25T11:20:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "não verificada automaticamente (exige login)"
    }
   },
@@ -825,8 +825,8 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -837,8 +837,8 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -849,8 +849,8 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -861,8 +861,8 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -873,8 +873,8 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
    }
   },
   {
@@ -885,8 +885,8 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
-    "resultado": "falha de conexão"
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "bloqueou acesso automático (HTTP 403)"
    }
   },
   {
@@ -897,7 +897,7 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -909,7 +909,7 @@
    "status_acesso": "coleta automática filtra notícias de feira, festa, show e programação gratuita; conferir no navegador",
    "ultima_consulta": "2026-12-03T10:30:00-03:00",
    "consulta_automatica": {
-    "em": "2026-12-21T20:06:11.101Z",
+    "em": "2026-12-28T21:23:51.091Z",
     "resultado": "respondeu"
    }
   },
@@ -919,7 +919,11 @@
    "cidade": "Salvador",
    "tipo": "agenda",
    "status_acesso": "consulta manual (não respondeu à coleta automática em 28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Fever — Salvador",
@@ -927,7 +931,11 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Fundação Gregório de Mattos (Prefeitura) — notícias",
@@ -935,7 +943,11 @@
    "cidade": "Salvador",
    "tipo": "agenda pública (notícias oficiais)",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Bahia Notícias — Agenda BN Hall",
@@ -943,7 +955,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Portal M (Muita Informação) — Cultura",
@@ -951,7 +967,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Metro 1 — Cultura",
@@ -959,7 +979,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "consulta manual (não respondeu à coleta automática em 28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "erro HTTP 404"
+   }
   },
   {
    "source_name": "bahia.ba — Entretenimento",
@@ -967,7 +991,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "iBahia — Agenda Cultural",
@@ -975,7 +1003,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Aratu On — Entretenimento",
@@ -983,7 +1015,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "A Tarde — Cultura",
@@ -991,7 +1027,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "BNews — Entretenimento",
@@ -999,7 +1039,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "incluída na coleta semanal (28/12/2026)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Correio — Entretenimento",
@@ -1007,7 +1051,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "consulta manual (site pede login em parte das matérias)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Catraca Livre — Salvador",
@@ -1015,7 +1063,11 @@
    "cidade": "Salvador",
    "tipo": "imprensa",
    "status_acesso": "consulta manual",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "respondeu"
+   }
   },
   {
    "source_name": "Instagram — @teatrojorgeamado",
@@ -1023,7 +1075,11 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "consulta manual (página pública do Instagram)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   },
   {
    "source_name": "Instagram — @teatrofaresi",
@@ -1031,7 +1087,11 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "consulta manual (página pública do Instagram)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   },
   {
    "source_name": "Instagram — @candyallguethosquare",
@@ -1039,7 +1099,11 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "consulta manual (página pública do Instagram)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   },
   {
    "source_name": "Instagram — @amarujada",
@@ -1047,7 +1111,11 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "consulta manual (página pública do Instagram)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   },
   {
    "source_name": "Instagram — @trapichebarnabeoficial",
@@ -1055,7 +1123,11 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "consulta manual (página pública do Instagram)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   },
   {
    "source_name": "Instagram — @escoladeteatro.ufba",
@@ -1063,7 +1135,11 @@
    "cidade": "Salvador",
    "tipo": "rede social",
    "status_acesso": "consulta manual (página pública do Instagram)",
-   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+   "ultima_consulta": "2026-12-28T13:30:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "não verificada automaticamente (exige login)"
+   }
   },
   {
    "source_name": "Meu Bilhete",
@@ -1071,8 +1147,12 @@
    "cidade": "Salvador",
    "tipo": "bilheteria",
    "status_acesso": "consulta pelo navegador (página montada no navegador)",
-   "ultima_consulta": "2026-12-28T13:40:00-03:00"
+   "ultima_consulta": "2026-12-28T13:40:00-03:00",
+   "consulta_automatica": {
+    "em": "2026-12-28T21:23:51.091Z",
+    "resultado": "bloqueou acesso automático (HTTP 403)"
+   }
   }
  ],
- "ultima_checagem_automatica": "2026-12-21T20:06:11.101Z"
+ "ultima_checagem_automatica": "2026-12-28T21:23:51.091Z"
 }
