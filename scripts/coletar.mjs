@@ -149,10 +149,22 @@ const PAGINAS = [
   ["alianca", "https://www.afsalvador.org.br/", null],
   ["icba", "https://www.icba.com.br/", null],
   ["museucostapinto", "https://www.museucostapinto.com.br/", null],
+  // fontes acrescentadas em 28/12/2026 (pedido do Pablo de ampliar as fontes)
+  ["agendasalvadorbr", "https://agenda.salvador.br/eventos", /agenda\.salvador\.br\/evento/],
+  ["fever", "https://feverup.com/pt/salvador", /feverup\.com\/m\/\d+/],
+  ["fgm-noticias", "https://fgm.salvador.ba.gov.br/", /fgm\.salvador\.ba\.gov\.br\/[a-z0-9-]{25,}\/?$/, "noticia"],
+  ["imp-bnhall", "https://www.bahianoticias.com.br/bnhall/enjoy", /bahianoticias\.com\.br\/bnhall\/enjoy\/\d+-/, "noticia"],
+  ["imp-muitainformacao", "https://muitainformacao.com.br/cultura/", /muitainformacao\.com\.br\/cultura\/[a-z0-9-]{25,}/, "noticia"],
+  ["imp-metro1", "https://www.metro1.com.br/noticias/cultura", /metro1\.com\.br\/noticias\/cultura\/\d+/, "noticia"],
+  ["imp-bahiaba", "https://bahia.ba/entretenimento/", /bahia\.ba\/entretenimento\/[a-z0-9-]{20,}/, "noticia"],
+  ["imp-ibahia", "https://www.ibahia.com/agenda-cultural", /ibahia\.com\/agenda-cultural\/[a-z0-9-]{20,}/, "noticia"],
+  ["imp-aratuon", "https://aratuon.com.br/entretenimento/", /aratuon\.com\.br\/entretenimento\/[a-z0-9-]{20,}/, "noticia"],
+  ["imp-atarde", "https://atarde.com.br/cultura", /atarde\.com\.br\/(cultura|verao)\/[a-z0-9-]{20,}-\d{5,}/, "noticia"],
+  ["imp-bnews", "https://www.bnews.com.br/noticias/entretenimento", /bnews\.com\.br\/noticias\/entretenimento\/[a-z0-9-]{20,}\.html/, "noticia"],
 ];
 
 // títulos de notícia que costumam anunciar evento aberto ao público em Salvador
-const EVENTO = /feira|festival|festa|gratuit|show|programa[çc][ãa]o|exposi[çc]|mostra|cortejo|desfile|lavagem|samba|teatro|espet[áa]culo|cinema|sarau|concerto|natal|r[ée]veillon|ver[ãa]o|largo|pelourinho|apresenta[çc]|m[úu]sica|dan[çc]a|roda de|bloco|ensaio|caminhada|celebra/i;
+const EVENTO = /feira|festival|festa|gratuit|show|programa[çc][ãa]o|exposi[çc]|mostra|cortejo|desfile|lavagem|samba|teatro|espet[áa]culo|cinema|sarau|concerto|natal|r[ée]veillon|ver[ãa]o|largo|pelourinho|apresenta[çc]|m[úu]sica|dan[çc]a|roda de|bloco|ensaio|caminhada|celebra|agenda|fim de semana|final de semana|o que fazer|confira/i;
 const FORA = /seguran[çc]a|edital|licita|inscri[çc]|curso|capacita|vacina|obra|tr[âa]nsito|pol[íi]cia|reuni[ãa]o|semin[áa]rio/i;
 
 async function paginas() {

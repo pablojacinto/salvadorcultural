@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-25T11:20:00-03:00",
+ "atualizado_em": "2026-12-28T13:30:00-03:00",
  "fontes": [
   {
    "source_name": "Salvador da Bahia — agenda oficial",
@@ -912,6 +912,158 @@
     "em": "2026-12-21T20:06:11.101Z",
     "resultado": "respondeu"
    }
+  },
+  {
+   "source_name": "Agenda Salvador (agenda.salvador.br)",
+   "source_url": "https://agenda.salvador.br/eventos",
+   "cidade": "Salvador",
+   "tipo": "agenda",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Fever — Salvador",
+   "source_url": "https://feverup.com/pt/salvador",
+   "cidade": "Salvador",
+   "tipo": "bilheteria",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Fundação Gregório de Mattos (Prefeitura) — notícias",
+   "source_url": "https://fgm.salvador.ba.gov.br/",
+   "cidade": "Salvador",
+   "tipo": "agenda pública (notícias oficiais)",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Bahia Notícias — Agenda BN Hall",
+   "source_url": "https://www.bahianoticias.com.br/bnhall/enjoy",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Portal M (Muita Informação) — Cultura",
+   "source_url": "https://muitainformacao.com.br/cultura/",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Metro 1 — Cultura",
+   "source_url": "https://www.metro1.com.br/noticias/cultura",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "bahia.ba — Entretenimento",
+   "source_url": "https://bahia.ba/entretenimento/",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "iBahia — Agenda Cultural",
+   "source_url": "https://www.ibahia.com/agenda-cultural",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Aratu On — Entretenimento",
+   "source_url": "https://aratuon.com.br/entretenimento/",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "A Tarde — Cultura",
+   "source_url": "https://atarde.com.br/cultura",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "BNews — Entretenimento",
+   "source_url": "https://www.bnews.com.br/noticias/entretenimento",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "incluída na coleta semanal (28/12/2026)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Correio — Entretenimento",
+   "source_url": "https://www.correio24horas.com.br/entretenimento",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "consulta manual (site pede login em parte das matérias)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Catraca Livre — Salvador",
+   "source_url": "https://catracalivre.com.br/viagem-livre/",
+   "cidade": "Salvador",
+   "tipo": "imprensa",
+   "status_acesso": "consulta manual",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Instagram — @teatrojorgeamado",
+   "source_url": "https://www.instagram.com/teatrojorgeamado/",
+   "cidade": "Salvador",
+   "tipo": "rede social",
+   "status_acesso": "consulta manual (página pública do Instagram)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Instagram — @teatrofaresi",
+   "source_url": "https://www.instagram.com/teatrofaresi/",
+   "cidade": "Salvador",
+   "tipo": "rede social",
+   "status_acesso": "consulta manual (página pública do Instagram)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Instagram — @candyallguethosquare",
+   "source_url": "https://www.instagram.com/candyallguethosquare/",
+   "cidade": "Salvador",
+   "tipo": "rede social",
+   "status_acesso": "consulta manual (página pública do Instagram)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Instagram — @amarujada",
+   "source_url": "https://www.instagram.com/amarujada/",
+   "cidade": "Salvador",
+   "tipo": "rede social",
+   "status_acesso": "consulta manual (página pública do Instagram)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Instagram — @trapichebarnabeoficial",
+   "source_url": "https://www.instagram.com/trapichebarnabeoficial/",
+   "cidade": "Salvador",
+   "tipo": "rede social",
+   "status_acesso": "consulta manual (página pública do Instagram)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
+  },
+  {
+   "source_name": "Instagram — @escoladeteatro.ufba",
+   "source_url": "https://www.instagram.com/escoladeteatro.ufba/",
+   "cidade": "Salvador",
+   "tipo": "rede social",
+   "status_acesso": "consulta manual (página pública do Instagram)",
+   "ultima_consulta": "2026-12-28T13:30:00-03:00"
   }
  ],
  "ultima_checagem_automatica": "2026-12-21T20:06:11.101Z"

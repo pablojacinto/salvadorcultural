@@ -16,7 +16,8 @@ const PUBLICO = /^(pms-|secult|sdr-|car-|secom|funceb|ipac|tca|cms-)/;
 const selo = (t) => (GRATIS.test(t || "") ? "🆓 " : "");
 const titulo = (c) => (c.texto || "").split("\n").map((x) => x.trim()).find((x) => x.length > 8) || "";
 
-const publico = [], gratisOutros = [], outros = [];
+const IMPRENSA = /^imp-/;
+const publico = [], imprensa = [], gratisOutros = [], outros = [];
 const pags = await readdir("coleta/paginas").catch(() => []);
 for (const f of pags.sort()) {
   const p = JSON.parse(await readFile(`coleta/paginas/${f}`, "utf8"));
@@ -24,6 +25,7 @@ for (const f of pags.sort()) {
   if (!novos.length) continue;
   const linhas = novos.slice(0, 40).map((c) => `- [ ] ${selo(c.texto)}${titulo(c).slice(0, 90)} · ${c.url}`);
   if (PUBLICO.test(p.id)) publico.push(`\n### ${p.id} (${novos.length})\n`, ...linhas);
+  else if (IMPRENSA.test(p.id)) imprensa.push(`\n### ${p.id} (${novos.length})\n`, ...linhas);
   else {
     const g = novos.filter((c) => GRATIS.test(c.texto || ""));
     if (g.length) gratisOutros.push(...g.map((c) => `- [ ] 🆓 ${titulo(c).slice(0, 90)} · ${p.id} · ${c.url}`));
@@ -51,6 +53,7 @@ const topo = `Coleta automática de ${hoje}. Estes são **candidatos**: só entr
   + (fora.length ? `Fontes que não responderam ao robô: ${fora.join(", ")}.\n\n` : "");
 const secoes = [
   `## 1. Programação pública e gratuita (governo, prefeitura, feiras, largos)\n`, ...(publico.length ? publico : ["Nada novo."]),
+  `\n## 1b. Agendas da imprensa e guias (matérias de "o que fazer" com vários eventos)\n`, ...(imprensa.length ? imprensa : ["Nada novo."]),
   `\n## 2. Indício de entrada gratuita em outras fontes (${gratisOutros.length + symplaGratis.length})\n`, ...symplaGratis, ...gratisOutros,
   `\n## 3. Sympla (${sympla.length})\n`, ...sympla,
   ...(bileto.length ? [`\n## 4. Sympla Bileto (${bileto.length} links sem dados estruturados)\n`, ...bileto] : []),
