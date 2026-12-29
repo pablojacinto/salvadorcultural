@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T13:40:00-03:00",
+ "atualizado_em": "2026-12-28T21:20:00-03:00",
  "cidade": "Salvador, BA",
  "eventos": [
   {
@@ -6386,6 +6386,27 @@
    "fonte_url": "https://www.meubilhete.com.br/",
    "verificado_em": "2026-12-28T13:40:00-03:00",
    "imagem": "https://static-meubilhete.s3.dualstack.us-east-1.amazonaws.com/event/78d16fd4-fc4e-4b42-bb93-1bf68759c097-imageWeb.jpg"
+  },
+  {
+   "id": "2027-01-01-por-do-som-2027",
+   "titulo": "Pôr do Som 2027 — Daniela Mercury, com Liniker, Lazzo Matumbi e O Kannalha",
+   "categoria": "Festas populares e festivais",
+   "data": "2027-01-01",
+   "data_fim": null,
+   "horario": "A partir das 16h (Lazzo Matumbi às 17h)",
+   "local": "Farol da Barra",
+   "bairro": "Barra",
+   "cidade": "Salvador",
+   "descricao": "27ª edição do Pôr do Som, festa de Daniela Mercury no primeiro dia do ano. Convidados anunciados: Liniker, Lazzo Matumbi e O Kannalha. Informações da imprensa (Bahia Notícias e Portal M); ainda sem página oficial.",
+   "preco": "Gratuito (segundo a imprensa)",
+   "gratuito": true,
+   "noite": false,
+   "url": "https://www.bahianoticias.com.br/holofote/noticia/86638-daniela-mercury-anuncia-liniker-como-convidada-do-por-do-som-2027",
+   "fonte_nome": "Bahia Notícias (imprensa)",
+   "fonte_url": "https://www.bahianoticias.com.br/holofote/noticia/86638-daniela-mercury-anuncia-liniker-como-convidada-do-por-do-som-2027",
+   "verificado_em": "2026-12-28T21:20:00-03:00",
+   "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86638/IMAGEM_NOTICIA_9.jpg",
+   "imagem_credito": "Foto: Instagram, via Bahia Notícias"
   }
  ]
 }
