@@ -159,6 +159,8 @@ const PAGINAS = [
   ["imp-aratuon", "https://aratuon.com.br/entretenimento/", /aratuon\.com\.br\/entretenimento\/[a-z0-9-]{20,}/, "noticia"],
   ["imp-atarde", "https://atarde.com.br/cultura", /atarde\.com\.br\/(cultura|verao)\/[a-z0-9-]{20,}-\d{5,}/, "noticia"],
   ["imp-bnews", "https://www.bnews.com.br/noticias/entretenimento", /bnews\.com\.br\/noticias\/entretenimento\/[a-z0-9-]{20,}\.html/, "noticia"],
+  ["imp-atarde-verao", "https://atarde.com.br/verao", /atarde\.com\.br\/(verao|salvador|musica)\/[a-z0-9-]{20,}-\d{5,}/, "noticia"],
+  ["imp-bnholofote", "https://www.bahianoticias.com.br/holofote", /bahianoticias\.com\.br\/holofote\/noticia\/\d+-/, "noticia"],
 ];
 
 // títulos de notícia que costumam anunciar evento aberto ao público em Salvador
